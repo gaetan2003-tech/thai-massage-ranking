@@ -1,0 +1,64 @@
+# Decap CMS 設定
+# ★ repo の YOUR_GITHUB_USERNAME を、実際の GitHub ユーザー名（または Organization 名）に置き換えてください。
+# ★ OAuth プロキシ（Cloudflare Worker）を用意したら、下の base_url / auth_endpoint のコメントを外して
+#    Worker の URL に置き換えてください（手順は README.md 参照）。
+backend:
+  name: github
+  repo: gaetan2003-tech/thai-massage-ranking
+  branch: main
+  # base_url: https://YOUR-OAUTH-WORKER.workers.dev
+  # auth_endpoint: auth
+
+# 画像アップロード先（現状サイトでは未使用ですが、将来用に設定）
+media_folder: "images/uploads"
+public_folder: "/images/uploads"
+
+locale: ja
+
+collections:
+  - name: "ranking"
+    label: "ランキングデータ"
+    files:
+      - name: "shops_data"
+        label: "店舗一覧（data/shops.json）"
+        file: "data/shops.json"
+        fields:
+          - name: "shops"
+            label: "店舗リスト"
+            label_singular: "店舗"
+            widget: "list"
+            summary: "{{fields.rank}}位 {{fields.name}}（{{fields.area}}）"
+            fields:
+              - { name: "rank", label: "順位", widget: "number", value_type: "int", min: 1 }
+              - { name: "featured", label: "編集部おすすめ固定（1〜3位に固定表示）", widget: "boolean", default: false, required: false }
+              - { name: "name", label: "店名", widget: "string" }
+              - { name: "en", label: "読み・英名（店名の下に表示）", widget: "string", required: false }
+              - name: "region"
+                label: "エリア区分（絞り込み用）"
+                widget: "select"
+                options:
+                  - { label: "北海道", value: "hokkaido" }
+                  - { label: "関東（神奈川以外）", value: "kanto" }
+                  - { label: "神奈川・横浜", value: "kanagawa" }
+                  - { label: "中部", value: "chubu" }
+                  - { label: "近畿", value: "kansai" }
+                  - { label: "九州", value: "kyushu" }
+              - { name: "area", label: "エリア表示（例：神奈川・横浜駅西口）", widget: "string" }
+              - { name: "rating", label: "評価（例：4.9。集計なしは空欄）", widget: "number", value_type: "float", step: 0.01, required: false }
+              - { name: "reviews", label: "口コミ件数（集計なしは空欄）", widget: "number", value_type: "int", required: false }
+              - { name: "source", label: "評価出典（例：Google口コミ）", widget: "string" }
+              - { name: "point", label: "紹介文", widget: "text" }
+              - { name: "placeLabel", label: "住所ラベル（通常は空欄＝「住所」。出張店は「対応エリア」）", widget: "string", required: false }
+              - { name: "address", label: "住所／対応エリア", widget: "string" }
+              - { name: "hours", label: "営業時間", widget: "string", required: false }
+              - { name: "price", label: "料金", widget: "string", required: false }
+              - { name: "url", label: "店舗情報URL", widget: "string", required: false }
+          - name: "areaBest"
+            label: "エリア別・地元のイチオシ"
+            label_singular: "エリア"
+            widget: "list"
+            summary: "{{fields.city}}：{{fields.shop}}"
+            fields:
+              - { name: "city", label: "都市名", widget: "string" }
+              - { name: "shop", label: "イチオシ店名", widget: "string" }
+              - { name: "note", label: "ひとこと", widget: "text" }
