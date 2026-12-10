@@ -6,8 +6,8 @@ backend:
   name: github
   repo: gaetan2003-tech/thai-massage-ranking
   branch: main
-  # base_url: https://YOUR-OAUTH-WORKER.workers.dev
-  # auth_endpoint: auth
+  base_url: https://sveltia-cms-auth.gaetan2003.workers.dev
+　auth_endpoint: auth
 
 # 画像アップロード先（現状サイトでは未使用ですが、将来用に設定）
 media_folder: "images/uploads"
