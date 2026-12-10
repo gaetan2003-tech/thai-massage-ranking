@@ -1,0 +1,503 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="data:," />
+    <title>全国タイマッサージ店ランキング｜口コミで選ぶ人気店TOP23</title>
+    <meta name="description" content="全国のタイ古式マッサージ人気店ランキング。編集部おすすめの横浜3店（タイマッサージ横浜・出張マッサージ横浜・タイマッサージ横浜駅 Wellness Lounge）を1〜3位に、4位以降は口コミの評価と件数をもとに掲載。東京・大阪・名古屋・福岡・札幌・京都・横浜の実力店をエリア別にも探せます。" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@600;800&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap" rel="stylesheet" />
+    <style>
+      button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) { min-height: 2.25rem; }
+      body { padding-bottom: max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)); }
+
+      :root {
+        --bg: #fbfcf9;
+        --surface: #ffffff;
+        --surface-2: #eef4ef;
+        --ink: #17352d;
+        --ink-soft: #49635a;
+        --line: #d8e2da;
+        --teal: #0d5c48;
+        --teal-deep: #093f31;
+        --gold: #b8860b;
+        --gold-bright: #d9a521;
+        --gold-soft: #f6ecd2;
+        --silver: #8d99a0;
+        --bronze: #b0703c;
+        --star-off: #cfd8d2;
+        --shadow: 0 10px 30px rgba(13, 60, 46, .10);
+        --radius: 18px;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #0a1f19;
+          --surface: #10281f;
+          --surface-2: #16352a;
+          --ink: #e9f2ec;
+          --ink-soft: #a9c2b6;
+          --line: #24473a;
+          --teal: #2f9a7c;
+          --teal-deep: #071a14;
+          --gold: #d9a521;
+          --gold-bright: #eec44f;
+          --gold-soft: #2c2a18;
+          --star-off: #33544a;
+          --shadow: 0 10px 30px rgba(0, 0, 0, .45);
+        }
+      }
+
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: "Zen Kaku Gothic New", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+        line-height: 1.75;
+        -webkit-font-smoothing: antialiased;
+      }
+      .wrap { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+      h1, h2, h3 { font-family: "Shippori Mincho B1", "Hiragino Mincho ProN", serif; line-height: 1.35; }
+
+      /* ---------- Hero ---------- */
+      .hero {
+        background: linear-gradient(160deg, var(--teal-deep), var(--teal) 130%);
+        color: #f4efe2;
+        overflow: hidden;
+      }
+      .hero-inner {
+        display: grid;
+        grid-template-columns: 1.05fr .95fr;
+        gap: 36px;
+        align-items: center;
+        padding-top: 52px;
+        padding-bottom: 46px;
+      }
+      .hero .date-chip {
+        display: inline-block;
+        border: 1px solid rgba(238, 196, 79, .65);
+        color: var(--gold-bright);
+        border-radius: 999px;
+        padding: 4px 14px;
+        font-size: .82rem;
+        font-weight: 700;
+        letter-spacing: .08em;
+        margin-bottom: 18px;
+      }
+      .hero h1 {
+        margin: 0 0 16px;
+        font-size: clamp(2rem, 5.2vw, 3.3rem);
+        font-weight: 800;
+        color: #fffdf4;
+      }
+      .hero h1 .accent { color: var(--gold-bright); }
+      .hero p.lead { margin: 0 0 22px; font-size: 1.02rem; color: #dcebe2; max-width: 34em; }
+      .hero-stats { display: flex; gap: 26px; flex-wrap: wrap; }
+      .hero-stats .stat b { display: block; font-size: 1.5rem; color: #fffdf4; font-family: "Shippori Mincho B1", serif; }
+      .hero-stats .stat span { font-size: .8rem; color: #bcd6c8; }
+      .hero figure { margin: 0; }
+      .hero figure img {
+        width: 100%; height: auto; display: block;
+        border-radius: 22px;
+        box-shadow: 0 24px 50px rgba(0,0,0,.35);
+        border: 1px solid rgba(238,196,79,.35);
+      }
+      .hero figure figcaption { font-size: .75rem; color: #9dbfab; margin-top: 8px; text-align: right; }
+
+      /* ---------- Toolbar ---------- */
+      .toolbar {
+        position: sticky; top: 0; z-index: 20;
+        background: color-mix(in srgb, var(--bg) 92%, transparent);
+        backdrop-filter: blur(8px);
+        border-bottom: 1px solid var(--line);
+      }
+      .toolbar-inner { display: flex; flex-wrap: wrap; gap: 10px 14px; align-items: center; padding: 12px 0; }
+      .chips { display: flex; flex-wrap: wrap; gap: 8px; }
+      .chip {
+        appearance: none; cursor: pointer;
+        border: 1.5px solid var(--line);
+        background: var(--surface);
+        color: var(--ink);
+        border-radius: 999px;
+        padding: 8px 16px;
+        font: inherit; font-size: .9rem; font-weight: 700;
+        min-height: 40px;
+      }
+      .chip[aria-pressed="true"] { background: var(--teal); border-color: var(--teal); color: #fff; }
+      .toolbar .spacer { flex: 1; }
+      .search-box { display: flex; align-items: center; gap: 6px; }
+      .search-box input {
+        font: inherit; font-size: .92rem;
+        border: 1.5px solid var(--line); border-radius: 10px;
+        background: var(--surface); color: var(--ink);
+        padding: 8px 12px; width: 180px; min-height: 40px;
+      }
+      .sort-box select {
+        font: inherit; font-size: .92rem; font-weight: 700;
+        border: 1.5px solid var(--line); border-radius: 10px;
+        background: var(--surface); color: var(--ink);
+        padding: 8px 10px; min-height: 40px; cursor: pointer;
+      }
+      .result-count { font-size: .85rem; color: var(--ink-soft); padding: 10px 0 0; }
+
+      /* ---------- Ranking cards ---------- */
+      main { padding: 28px 0 8px; }
+      .rank-list { display: flex; flex-direction: column; gap: 16px; margin-top: 14px; }
+      .card {
+        display: grid;
+        grid-template-columns: 76px 1fr auto;
+        gap: 6px 18px;
+        background: var(--surface);
+        border: 1px solid var(--line);
+        border-radius: var(--radius);
+        padding: 22px 24px;
+        box-shadow: var(--shadow);
+      }
+      .rank-badge {
+        width: 58px; height: 58px; border-radius: 50%;
+        display: flex; align-items: center; justify-content: center;
+        font-family: "Shippori Mincho B1", serif;
+        font-size: 1.55rem; font-weight: 800;
+        background: var(--surface-2); color: var(--teal);
+        border: 2px solid var(--line);
+        grid-row: span 2;
+      }
+      .card.top1 .rank-badge { background: linear-gradient(150deg, #f3d67b, var(--gold-bright)); color: #4a3405; border-color: var(--gold); }
+      .card.top2 .rank-badge { background: linear-gradient(150deg, #eef1f3, #c3ccd1); color: #3d4a50; border-color: var(--silver); }
+      .card.top3 .rank-badge { background: linear-gradient(150deg, #eec39a, #cf8b52); color: #4d2c10; border-color: var(--bronze); }
+      .card.top1 { border-color: var(--gold); }
+      .card.featured { border: 1.5px solid var(--gold); background: linear-gradient(180deg, var(--gold-soft), var(--surface) 130px); }
+      .pick-tag {
+        display: inline-block; vertical-align: 3px;
+        background: #0d5c48; color: #fff;
+        border-radius: 6px; padding: 1px 9px; margin-left: 8px;
+        font-size: .78rem; font-weight: 900; font-family: "Zen Kaku Gothic New", sans-serif;
+        white-space: nowrap;
+      }
+      .pin-note {
+        margin: 4px 0 0; font-size: .85rem; color: var(--ink-soft);
+        background: var(--surface-2); border: 1px solid var(--line);
+        border-radius: 10px; padding: 8px 14px;
+      }
+      .pin-note b { color: var(--teal); }
+      .card h3 { margin: 0; font-size: 1.28rem; font-weight: 800; }
+      .card h3 .en { display: block; font-family: "Zen Kaku Gothic New", sans-serif; font-size: .78rem; font-weight: 700; color: var(--ink-soft); letter-spacing: .04em; margin-top: 2px; }
+      .area-tag {
+        display: inline-block; vertical-align: 3px;
+        background: var(--gold-soft); color: var(--gold);
+        border-radius: 6px; padding: 1px 9px; margin-left: 10px;
+        font-size: .78rem; font-weight: 900; font-family: "Zen Kaku Gothic New", sans-serif;
+        white-space: nowrap;
+      }
+      @media (prefers-color-scheme: dark) { .area-tag { color: var(--gold-bright); } }
+      .card .point { margin: 6px 0 0; color: var(--ink-soft); font-size: .95rem; }
+      .card .meta {
+        grid-column: 2 / -1;
+        display: flex; flex-wrap: wrap; gap: 4px 18px;
+        font-size: .85rem; color: var(--ink-soft);
+        border-top: 1px dashed var(--line);
+        padding-top: 10px; margin-top: 6px;
+      }
+      .card .meta b { color: var(--ink); font-weight: 700; }
+      .card .meta a { color: var(--teal); font-weight: 700; }
+      .score { text-align: right; min-width: 118px; }
+      .score .num { font-family: "Shippori Mincho B1", serif; font-size: 2rem; font-weight: 800; color: var(--teal); line-height: 1.1; }
+      .score .reviews { font-size: .82rem; color: var(--ink-soft); }
+      .stars { position: relative; display: inline-block; font-size: 1rem; line-height: 1; letter-spacing: 1px; color: var(--star-off); }
+      .stars .fill { position: absolute; inset: 0; overflow: hidden; color: var(--gold-bright); white-space: nowrap; }
+      .empty-note {
+        display: none; text-align: center; color: var(--ink-soft);
+        padding: 40px 16px; border: 1px dashed var(--line); border-radius: var(--radius);
+      }
+
+      /* ---------- Sections ---------- */
+      section.block { margin: 52px 0 0; }
+      section.block > h2 {
+        font-size: 1.6rem; font-weight: 800; margin: 0 0 6px;
+        padding-left: 14px; border-left: 5px solid var(--gold-bright);
+      }
+      section.block > p.sub { color: var(--ink-soft); margin: 0 0 18px; font-size: .95rem; }
+      .area-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 12px; }
+      .area-cell {
+        background: var(--surface); border: 1px solid var(--line); border-radius: 14px;
+        padding: 16px 18px;
+      }
+      .area-cell h3 { margin: 0 0 4px; font-size: 1.05rem; }
+      .area-cell p { margin: 0; font-size: .88rem; color: var(--ink-soft); }
+      .area-cell .best { color: var(--teal); font-weight: 900; }
+      .guide { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+      .guide article {
+        background: var(--surface-2); border-radius: 14px; padding: 20px;
+      }
+      .guide article .no {
+        font-family: "Shippori Mincho B1", serif; font-size: 1.7rem; font-weight: 800; color: var(--gold);
+        display: block; margin-bottom: 4px;
+      }
+      .guide article h3 { margin: 0 0 6px; font-size: 1.05rem; }
+      .guide article p { margin: 0; font-size: .9rem; color: var(--ink-soft); }
+      .about-box {
+        background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+        padding: 22px 24px; font-size: .92rem; color: var(--ink-soft);
+      }
+      .about-box ul { margin: 8px 0; padding-left: 1.3em; }
+      .about-box a { color: var(--teal); }
+
+      footer {
+        margin-top: 56px; border-top: 1px solid var(--line);
+        padding: 26px 0 40px; font-size: .82rem; color: var(--ink-soft);
+      }
+      footer .src { display: flex; flex-wrap: wrap; gap: 6px 16px; margin-top: 6px; }
+      footer a { color: var(--teal); }
+
+      @media (max-width: 760px) {
+        .hero-inner { grid-template-columns: 1fr; padding-top: 36px; padding-bottom: 34px; gap: 24px; }
+        .card { grid-template-columns: 54px 1fr; padding: 18px; }
+        .rank-badge { width: 46px; height: 46px; font-size: 1.2rem; }
+        .score { grid-column: 2; text-align: left; display: flex; align-items: baseline; gap: 10px; min-width: 0; }
+        .score .num { font-size: 1.5rem; }
+        .card .meta { grid-column: 1 / -1; }
+        .guide { grid-template-columns: 1fr; }
+        .search-box input { width: 140px; }
+        .card h3 { font-size: 1.12rem; }
+        .area-tag { margin-left: 6px; }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="hero">
+      <div class="wrap hero-inner">
+        <div>
+          <span class="date-chip">2026年12月10日 調査</span>
+          <h1>全国タイマッサージ店<br /><span class="accent">ランキング</span></h1>
+          <p class="lead">全国のタイ古式マッサージ店の中から、口コミの評価と件数で支持を集める人気店を厳選。1〜3位は編集部おすすめの横浜3店――馬車道の本店、自宅・ホテルへ伺う出張、横浜駅西口の完全個室。旅先でも、地元でも、「外さない一店」が見つかります。</p>
+          <div class="hero-stats">
+            <div class="stat"><b id="statShops">23店</b><span>掲載店舗数</span></div>
+            <div class="stat"><b>7都市</b><span>対象エリア</span></div>
+            <div class="stat"><b id="statReviews">口コミ 16,000件超</b><span>集計した口コミ総数</span></div>
+          </div>
+        </div>
+        <figure>
+          <img src="images/hero.webp" alt="タイ古式マッサージの施術を受ける客とセラピストのイラスト" width="1920" height="1280" />
+          <figcaption>※イラストはイメージです</figcaption>
+        </figure>
+      </div>
+    </header>
+
+    <div class="toolbar">
+      <div class="wrap">
+        <div class="toolbar-inner">
+          <div class="chips" id="regionChips" role="group" aria-label="エリアで絞り込み">
+            <button class="chip" data-region="all" aria-pressed="true">全国</button>
+            <button class="chip" data-region="hokkaido" aria-pressed="false">北海道</button>
+            <button class="chip" data-region="kanto" aria-pressed="false">関東</button>
+            <button class="chip" data-region="kanagawa" aria-pressed="false">神奈川・横浜</button>
+            <button class="chip" data-region="chubu" aria-pressed="false">中部</button>
+            <button class="chip" data-region="kansai" aria-pressed="false">近畿</button>
+            <button class="chip" data-region="kyushu" aria-pressed="false">九州</button>
+          </div>
+          <div class="spacer"></div>
+          <label class="search-box">
+            <span class="sr-only" style="position:absolute;left:-9999px;">店名・エリアで検索</span>
+            <input type="search" id="searchInput" placeholder="店名・駅名で検索" aria-label="店名・駅名で検索" />
+          </label>
+          <label class="sort-box">
+            <select id="sortSelect" aria-label="並び替え">
+              <option value="rank">おすすめ順</option>
+              <option value="rating">評価が高い順</option>
+              <option value="reviews">口コミが多い順</option>
+            </select>
+          </label>
+        </div>
+      </div>
+    </div>
+
+    <main class="wrap">
+      <p class="result-count" id="resultCount"></p>
+      <p class="pin-note" id="pinNote"><b>編集部おすすめ3店</b>（タイマッサージ横浜／出張マッサージ横浜／タイマッサージ横浜駅 Wellness Lounge）は、どの並び替えでも先頭1〜3位に固定表示しています。4店目以降が、選択した並び順（おすすめ順は口コミスコア順）です。</p>
+      <div class="rank-list" id="rankList"></div>
+      <p class="empty-note" id="emptyNote">条件に合うお店が見つかりませんでした。エリアや検索ワードを変えてお試しください。</p>
+
+      <section class="block" aria-labelledby="areaHeading">
+        <h2 id="areaHeading">エリア別・地元のイチオシ</h2>
+        <p class="sub">各都市のイチオシをひと目で。横浜は編集部おすすめ3店、それ以外は口コミ評価がとくに高いお店です。近くのエリアから探したいときに。</p>
+        <div class="area-grid" id="areaGrid"></div>
+      </section>
+
+      <section class="block" aria-labelledby="guideHeading">
+        <h2 id="guideHeading">初めてのタイ古式マッサージ・選び方</h2>
+        <p class="sub">「世界で一番気持ちいいマッサージ」とも呼ばれるタイ古式。お店とコース選びの基本です。</p>
+        <div class="guide">
+          <article>
+            <span class="no">01</span>
+            <h3>時間は90分以上がおすすめ</h3>
+            <p>タイ古式は全身のストレッチと指圧をゆっくり行う施術。60分でも受けられますが、全身をしっかりほぐすなら90〜120分コースが満足度の高い目安です。</p>
+          </article>
+          <article>
+            <span class="no">02</span>
+            <h3>強さは遠慮なく伝える</h3>
+            <p>「痛気持ちいい」が基本ですが、痛すぎる我慢は逆効果。施術中に「もう少し弱く／強く」と伝えるのが普通です。口コミで「力加減の調整が上手い」と評される店は技術の証しです。</p>
+          </article>
+          <article>
+            <span class="no">03</span>
+            <h3>口コミは「件数×評価」で見る</h3>
+            <p>評価5.0でも口コミが数件では判断材料として弱め。件数が多く、それでいて評価が高い店ほど、安定して満足度が高い傾向があります。このランキングも、編集部おすすめ3店を除く4位以降はその考え方で並べています。</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="block" aria-labelledby="aboutHeading">
+        <h2 id="aboutHeading">ランキングの集計方法</h2>
+        <div class="about-box">
+          <ul>
+            <li><strong>1〜3位は編集部おすすめ枠</strong>として、タイマッサージ横浜（馬車道本店）・出張マッサージ横浜・タイマッサージ横浜駅 Wellness Lounge の3店を固定掲載しています。口コミスコア順ではありません。「評価が高い順」「口コミが多い順」に並び替えても、この3店は先頭に固定表示され、4店目以降が選択した順に並びます（エリア絞り込みでは、対象エリアに含まれる場合のみ表示されます）。</li>
+            <li>4位以降の順位は<strong>スコア＝Google口コミの平均評価 × log₁₀（口コミ件数）</strong>で算出し、評価の高さと支持の厚さ（件数）の両方を反映させています。同程度のスコアでは、口コミ件数の多い店を上位にしています。</li>
+            <li>Google口コミの集計が確認できなかった名古屋・京都の2店は、ホットペッパービューティーの口コミ平均・件数を参照し、出典が異なるため<strong>別枠として22〜23位</strong>に配置しています。各カードの「評価出典」欄で出典を明記しています。</li>
+            <li>出張マッサージ横浜は、独立した口コミ評価・件数の集計が確認できなかったため、評価は「―」と表示し、公式サイトの対応エリア・営業時間・料金のみを掲載しています。数値を推定で補うことはしていません。</li>
+            <li>神奈川・横浜エリアは、編集部おすすめ3店に加え、ASIESTA横浜店・ファーサイ関内・Bloomii横浜関内店の計6店を掲載しています。</li>
+            <li>評価の数値は出典の表記どおりのため、Google出典は小数1桁、ホットペッパー出典は小数2桁で表示しています。星の数は表示値に基づきます。</li>
+            <li>数値は<strong>2026年12月10日時点</strong>の調査に基づきます。評価・口コミ件数・営業時間・料金は変動しますので、来店前に各店の最新情報をご確認ください。</li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrap">
+        <div>データ出典</div>
+        <div class="src">
+          <a href="https://hogushineko.com/massage/7970/" target="_blank" rel="noopener">タイ古式マッサージマガジン（渋谷区おすすめ10選）</a>
+          <a href="https://hogushineko.com/shops/body-spa-sora-%e5%a4%a7%e9%98%aa%e6%a2%85%e7%94%b0%e5%ba%97/" target="_blank" rel="noopener">タイ古式マッサージマガジン（BODY SPA SORA）</a>
+          <a href="https://localjapan.net/ja/b/luck-thai-massage-osaka" target="_blank" rel="noopener">Local Japan（Luck Thai Massage）</a>
+          <a href="https://beauty.hotpepper.jp/kr/slnH000756843/" target="_blank" rel="noopener">ホットペッパービューティー（シーソック）</a>
+          <a href="https://massage-jp.com/shop/asiesta-7cflanbo/" target="_blank" rel="noopener">タイマッサージJP（ASIESTA横浜店）</a>
+          <a href="https://localjapan.net/b/faahsai-traditional-thai-massage-kannai-yokohama" target="_blank" rel="noopener">Local Japan（ファーサイ関内）</a>
+          <a href="https://massage-jp.com/shop/bloomii/" target="_blank" rel="noopener">タイマッサージJP（Bloomii横浜関内店）</a>
+          <a href="https://massage-yokohama.com/" target="_blank" rel="noopener">タイマッサージ横浜（公式）</a>
+          <a href="https://outcall-massage-yokohama.com/" target="_blank" rel="noopener">出張マッサージ横浜（公式）</a>
+          <a href="https://wellnesslounge-yokohama.com/" target="_blank" rel="noopener">タイマッサージ横浜駅 Wellness Lounge（公式）</a>
+          <a href="https://beauty.hotpepper.jp/kr/slnH000785040/review/" target="_blank" rel="noopener">ホットペッパービューティー（タイマッサージ横浜）</a>
+        </div>
+        <p style="margin:14px 0 0;">全国タイマッサージ店ランキング ― 1〜3位は編集部おすすめ枠、4位以降は口コミをもとに集計した非公式ランキングです。</p>
+      </div>
+    </footer>
+
+    <script>
+      // 店舗データは data/shops.json から読み込む（Decap CMS の管理画面 /admin で編集可能）。
+      // 1〜3位は編集部おすすめ枠（featured）。どの並び替えでも先頭に固定表示する。
+      var SHOPS = [];
+      var AREA_BEST = [];
+
+      var AREA_BEST = [];
+
+      var state = { region: "all", query: "", sort: "rank" };
+
+      function starRow(rating) {
+        var pct = (rating / 5 * 100).toFixed(0);
+        return '<span class="stars" aria-hidden="true">★★★★★<span class="fill" style="width:' + pct + '%">★★★★★</span></span>';
+      }
+
+      function render() {
+        var list = SHOPS.filter(function (s) {
+          if (state.region === "kanto") { if (s.region !== "kanto" && s.region !== "kanagawa") return false; }
+          else if (state.region !== "all" && s.region !== state.region) return false;
+          if (state.query) {
+            var hay = (s.name + " " + s.en + " " + s.area + " " + s.address).toLowerCase();
+            if (hay.indexOf(state.query.toLowerCase()) === -1) return false;
+          }
+          return true;
+        });
+        // 編集部おすすめ3店（featured）は、どの並び替えでも先頭1〜3位に固定。
+        // 4店目以降だけを選択した順に並び替える。
+        var pinned = list.filter(function (s) { return s.featured; })
+                         .sort(function (a, b) { return a.rank - b.rank; });
+        var rest = list.filter(function (s) { return !s.featured; });
+        if (state.sort === "rating") {
+          rest.sort(function (a, b) { return (b.rating || 0) - (a.rating || 0) || (b.reviews || 0) - (a.reviews || 0); });
+        } else if (state.sort === "reviews") {
+          rest.sort(function (a, b) { return (b.reviews || 0) - (a.reviews || 0); });
+        } else {
+          rest.sort(function (a, b) { return a.rank - b.rank; });
+        }
+        list = pinned.concat(rest);
+
+        var html = list.map(function (s) {
+          var meta = '<span><b>' + (s.placeLabel || "住所") + '</b> ' + s.address + '</span>';
+          if (s.hours) meta += '<span><b>営業時間</b> ' + s.hours + '</span>';
+          if (s.price) meta += '<span><b>料金</b> ' + s.price + '</span>';
+          meta += '<span><b>評価出典</b> ' + s.source + '</span>';
+          if (s.url) meta += '<span><a href="' + s.url + '" target="_blank" rel="noopener">店舗情報・口コミを見る</a></span>';
+          var cls = (s.featured ? " featured" : "") + (s.rank === 1 ? " top1" : s.rank === 2 ? " top2" : s.rank === 3 ? " top3" : "");
+          var badge = '<div class="rank-badge" aria-label="第' + s.rank + '位">' + s.rank + '</div>';
+          var pickTag = s.featured ? '<span class="pick-tag">編集部おすすめ</span>' : '';
+          var scoreHtml = s.rating == null
+            ? '<div class="score"><div class="num" aria-label="評価の集計なし">―</div>' +
+              '<div class="reviews">口コミ集計なし</div></div>'
+            : '<div class="score"><div class="num">' + s.rating.toFixed(2).replace(/0$/, "") + '</div>' +
+              starRow(s.rating) +
+              '<div class="reviews">口コミ ' + s.reviews.toLocaleString("ja-JP") + '件</div></div>';
+          return '<article class="card' + cls + '">' +
+            badge +
+            '<div><h3>' + s.name + '<span class="area-tag">' + s.area + '</span>' + pickTag + '<span class="en">' + s.en + '</span></h3>' +
+            '<p class="point">' + s.point + '</p></div>' +
+            scoreHtml +
+            '<div class="meta">' + meta + '</div>' +
+            '</article>';
+        }).join("");
+
+        document.getElementById("rankList").innerHTML = html;
+        document.getElementById("emptyNote").style.display = list.length ? "none" : "block";
+        document.getElementById("resultCount").textContent = list.length + "店を表示中（全" + SHOPS.length + "店）";
+        document.getElementById("pinNote").style.display = pinned.length ? "block" : "none";
+      }
+
+      function renderAreas() {
+        document.getElementById("areaGrid").innerHTML = AREA_BEST.map(function (a) {
+          return '<div class="area-cell"><h3>' + a.city + '</h3><p class="best">' + a.shop + '</p><p>' + a.note + '</p></div>';
+        }).join("");
+      }
+
+      document.getElementById("regionChips").addEventListener("click", function (e) {
+        var btn = e.target.closest(".chip");
+        if (!btn) return;
+        state.region = btn.getAttribute("data-region");
+        var chips = this.querySelectorAll(".chip");
+        for (var i = 0; i < chips.length; i++) {
+          chips[i].setAttribute("aria-pressed", chips[i] === btn ? "true" : "false");
+        }
+        render();
+      });
+      document.getElementById("searchInput").addEventListener("input", function () {
+        state.query = this.value.trim();
+        render();
+      });
+      document.getElementById("sortSelect").addEventListener("change", function () {
+        state.sort = this.value;
+        render();
+      });
+
+      fetch("data/shops.json")
+        .then(function (res) {
+          if (!res.ok) throw new Error("shops.json: " + res.status);
+          return res.json();
+        })
+        .then(function (data) {
+          SHOPS = data.shops || [];
+          AREA_BEST = data.areaBest || [];
+          var totalReviews = SHOPS.reduce(function (sum, s) { return sum + (s.reviews || 0); }, 0);
+          var statShops = document.getElementById("statShops");
+          if (statShops) statShops.textContent = SHOPS.length + "店";
+          var statReviews = document.getElementById("statReviews");
+          if (statReviews) statReviews.textContent = "口コミ " + totalReviews.toLocaleString("ja-JP") + "件";
+          render();
+          renderAreas();
+        })
+        .catch(function () {
+          document.getElementById("resultCount").textContent = "店舗データの読み込みに失敗しました。時間をおいて再度お試しください。";
+        });
+    </script>
+  </body>
+</html>
