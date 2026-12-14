@@ -129,7 +129,10 @@ const html = `<!doctype html>
 <meta property="og:image" content="${SITE}/images/hero.webp" />
 <meta property="og:site_name" content="全国タイマッサージ店ランキング" />
 <meta name="twitter:card" content="summary_large_image" />
-<link rel="icon" href="data:," />
+<link rel="icon" href="/favicon.ico" sizes="48x48" />
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+<link rel="manifest" href="/site.webmanifest" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@600;800&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap" rel="stylesheet" />
@@ -274,7 +277,10 @@ const tokyoHtml = `<!doctype html>
 <meta property="og:image" content="${SITE}/images/hero.webp" />
 <meta property="og:site_name" content="全国タイマッサージ店ランキング" />
 <meta name="twitter:card" content="summary_large_image" />
-<link rel="icon" href="data:," />
+<link rel="icon" href="/favicon.ico" sizes="48x48" />
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+<link rel="manifest" href="/site.webmanifest" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@600;800&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap" rel="stylesheet" />
