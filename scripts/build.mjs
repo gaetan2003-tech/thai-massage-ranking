@@ -33,10 +33,18 @@ return "★".repeat(full) + "☆".repeat(5 - full);
 function shopCard(s, i) {
 const rank = i + 1;
 const medal = rank === 1? "🥇": rank === 2? "🥈": rank === 3? "🥉": "";
+const dualParts = [];
+if (s.hpRating != null) dualParts.push(`<b>ホットペッパービューティー</b> ★${Number(s.hpRating).toFixed(2)}（口コミ${Number(s.hpReviews).toLocaleString()}件）`);
+else if (s.hpNote) dualParts.push(`<b>ホットペッパービューティー</b> 掲載なし`);
+if (s.googleRating != null) dualParts.push(`<b>Google口コミ</b> ★${s.googleRating}（口コミ${Number(s.googleReviews).toLocaleString()}件）`);
 const ratingHtml =
 s.rating!= null
 ? `<span class="stars" aria-hidden="true">${stars(s.rating)}</span> <b>${s.rating}</b>（口コミ${Number(s.reviews).toLocaleString()}件・${esc(s.source)}）`
 : `口コミ評価は集計対象外（公式サイト情報のみ掲載）`;
+const dualHtml = dualParts.length ? `<p class="dual-ratings">${dualParts.join(" ／ ")}</p>` : "";
+const quotesHtml = (s.quotes && s.quotes.length)
+? `<div class="review-quotes">${s.quotes.map((q) => `<blockquote>「${esc(q.text)}」<cite>★${q.stars} ${esc(q.author)}${q.date ? "・" + esc(q.date) : ""}・${esc(q.platform)}</cite></blockquote>`).join("")}</div>`
+: "";
 return `
 <article class="shop" id="shop-${rank}">
 <div class="shop-head">
@@ -46,6 +54,8 @@ ${s.featured? '<span class="badge">編集部おすすめ</span>': ""}
 </div>
 <h3>${esc(s.name)}</h3>
 <p class="rating">${ratingHtml}</p>
+${dualHtml}
+${quotesHtml}
 <p>${esc(s.point)}</p>
 <dl>
 ${s.address? `<div><dt>住所</dt><dd>${esc(s.address)}</dd></div>`: ""}
@@ -163,6 +173,10 @@ main{padding:28px 0 8px}
 .shop h3{margin:.3em 0;font-size:1.35rem}
 .stars{color:var(--gold);letter-spacing:2px}
 .rating{margin:.2em 0;color:var(--ink-soft)}
+.dual-ratings{font-size:.92rem;color:var(--ink-soft);margin:.2em 0}
+.review-quotes{display:grid;gap:8px;margin:12px 0}
+.review-quotes blockquote{margin:0;background:var(--surface-2,#f6f1e7);border-left:4px solid var(--gold);border-radius:8px;padding:10px 14px;font-size:.94rem}
+.review-quotes cite{display:block;margin-top:4px;font-style:normal;font-size:.8rem;color:var(--ink-soft)}
 dl{margin:12px 0}
 dl div{display:flex;gap:14px;padding:6px 0;border-top:1px dashed var(--line)}
 dt{flex:0 0 5.5em;font-weight:700;color:var(--ink-soft)}
@@ -309,6 +323,10 @@ main{padding:28px 0 8px}
 .shop h3{margin:.3em 0;font-size:1.35rem}
 .stars{color:var(--gold);letter-spacing:2px}
 .rating{margin:.2em 0;color:var(--ink-soft)}
+.dual-ratings{font-size:.92rem;color:var(--ink-soft);margin:.2em 0}
+.review-quotes{display:grid;gap:8px;margin:12px 0}
+.review-quotes blockquote{margin:0;background:var(--surface-2,#f6f1e7);border-left:4px solid var(--gold);border-radius:8px;padding:10px 14px;font-size:.94rem}
+.review-quotes cite{display:block;margin-top:4px;font-style:normal;font-size:.8rem;color:var(--ink-soft)}
 dl{margin:12px 0}
 dl div{display:flex;gap:14px;padding:6px 0;border-top:1px dashed var(--line)}
 dt{flex:0 0 5.5em;font-weight:700;color:var(--ink-soft)}
