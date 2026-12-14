@@ -447,6 +447,7 @@
           if (s.price) meta += '<span><b>料金</b> ' + s.price + '</span>';
           meta += '<span><b>評価出典</b> ' + s.source + '</span>';
           if (s.url) meta += '<span><a href="' + s.url + '" target="_blank" rel="noopener">店舗情報・口コミを見る</a></span>';
+          if (s.mapUrl) meta += '<span><a href="' + s.mapUrl + '" target="_blank" rel="noopener">Googleマップで口コミを見る</a></span>';
           var cls = (s.featured ? " featured" : "") + (s.rank === 1 ? " top1" : s.rank === 2 ? " top2" : s.rank === 3 ? " top3" : "");
           var badge = '<div class="rank-badge" aria-label="第' + s.rank + '位">' + s.rank + '</div>';
           var pickTag = s.featured ? '<span class="pick-tag">編集部おすすめ</span>' : '';
