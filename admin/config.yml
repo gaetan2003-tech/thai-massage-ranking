@@ -6,8 +6,8 @@ backend:
   name: github
   repo: gaetan2003-tech/thai-massage-ranking
   branch: main
-  base_url: https://sveltia-cms-auth.gaetan2003.workers.dev
-　auth_endpoint: auth
+  # base_url: https://YOUR-OAUTH-WORKER.workers.dev
+  # auth_endpoint: auth
 
 # 画像アップロード先（現状サイトでは未使用ですが、将来用に設定）
 media_folder: "images/uploads"
@@ -53,6 +53,7 @@ collections:
               - { name: "hours", label: "営業時間", widget: "string", required: false }
               - { name: "price", label: "料金", widget: "string", required: false }
               - { name: "url", label: "店舗情報URL", widget: "string", required: false }
+              - { name: "mapUrl", label: "GoogleマップURL（任意）", widget: "string", required: false }
           - name: "areaBest"
             label: "エリア別・地元のイチオシ"
             label_singular: "エリア"
