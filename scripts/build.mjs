@@ -461,10 +461,94 @@ a{color:var(--teal)}
 mkdirSync(join(root, "about"), { recursive: true });
 writeFileSync(join(root, "about/index.html"), aboutHtml);
 
+
+// ---- English page ----
+const enTop = [...shops].sort((a,b)=>(a.rank??999)-(b.rank??999)).slice(0,10);
+const enCards = enTop.map((s,i)=>`
+<article class="shop">
+<div class="shop-head"><span class="rank">${i===0?"🥇":i===1?"🥈":i===2?"🥉":""} #${i+1}</span>${s.featured?'<span class="badge">Expert Pick</span>':""}<span class="area">${esc(s.area)}</span></div>
+<h3>${esc(s.name)}</h3>
+<p class="rating">${s.hpRating!=null?`<b>Hot Pepper Beauty</b> ★${Number(s.hpRating).toFixed(2)} (${Number(s.hpReviews).toLocaleString()} reviews) / `:""}${s.googleRating!=null?`<b>Google</b> ★${s.googleRating} (${Number(s.googleReviews).toLocaleString()} reviews)`:""}</p>
+<dl>
+${s.address?`<div><dt>Address</dt><dd>${esc(s.address)}</dd></div>`:""}
+${s.hours?`<div><dt>Hours</dt><dd>${esc(s.hours)}</dd></div>`:""}
+${s.price?`<div><dt>Price</dt><dd>${esc(s.price)}</dd></div>`:""}
+</dl>
+${s.url?`<p><a class="official" href="${esc(s.url)}" rel="noopener" target="_blank">Official site / Booking</a></p>`:""}
+${s.mapUrl?`<p><a class="official" href="${esc(s.mapUrl)}" rel="noopener" target="_blank">Google Maps & Reviews</a></p>`:""}
+</article>`).join("\n");
+const enHtml = `<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Best Thai Massage in Japan | Recommended Ranking by a 30-Year Expert</title>
+<meta name="description" content="The best Thai massage shops in Japan, ranked by reviews and hand-picked by an expert with 30 years of experience and about 400 shops visited. Yokohama, Tokyo, Osaka and more." />
+<link rel="canonical" href="${SITE}/en/" />
+<link rel="alternate" hreflang="ja" href="${SITE}/" />
+<link rel="alternate" hreflang="en" href="${SITE}/en/" />
+<link rel="alternate" hreflang="x-default" href="${SITE}/" />
+<link rel="icon" href="/favicon.ico" sizes="48x48" />
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+<link rel="manifest" href="/site.webmanifest" />
+<style>
+:root{--ink:#1d2b26;--ink-soft:#5a6b63;--teal:#0d5c48;--gold:#d9a521;--line:#e3e8e2;--surface-2:#f6f1e7}
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,"Segoe UI",sans-serif;color:var(--ink);line-height:1.7;background:#fbfcf9}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px}
+header{background:var(--teal);color:#fff;padding:40px 0 30px}
+header h1{margin:0;font-size:1.8rem;line-height:1.35}
+header p{margin:10px 0 0;opacity:.92}
+main{padding:28px 0 8px}
+h2{font-size:1.3rem;border-left:5px solid var(--gold);padding-left:10px;margin:34px 0 12px}
+.shop{background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin:14px 0}
+.shop-head{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.rank{font-weight:700;color:var(--teal)}
+.badge{background:var(--gold);color:#fff;border-radius:999px;padding:2px 10px;font-size:.8rem;font-weight:700}
+.area{color:var(--ink-soft);font-size:.9rem}
+.shop h3{margin:8px 0 4px;font-size:1.15rem}
+.rating{margin:4px 0}
+dl{display:grid;gap:4px;margin:10px 0}
+dl div{display:flex;gap:12px}dt{font-weight:700;min-width:70px;color:var(--ink-soft)}dd{margin:0}
+.official{color:var(--teal);font-weight:600}
+.box{background:var(--surface-2);border-radius:10px;padding:16px 20px}
+footer{border-top:1px solid var(--line);margin-top:44px;padding:24px 0 40px;color:var(--ink-soft);font-size:.9rem}
+a{color:var(--teal)}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<h1>Best Thai Massage in Japan</h1>
+<p>Recommended ranking by an expert with 30 years of experience and about 400 shops visited.</p>
+</div></header>
+<main><div class="wrap">
+<p>Looking for an authentic Thai massage in Japan? This ranking lists ${shops.length} popular shops nationwide, scored by review ratings and counts from Google and Hot Pepper Beauty. The top 3 are the expert's personal picks in Yokohama.</p>
+<h2>Top 10 Thai Massage Shops in Japan</h2>
+${enCards}
+<h2>About the Selector</h2>
+<div class="box"><p><strong>30 years of Thai massage experience.</strong> Visiting Thai massage shops across Japan since the age of 20, with about 400 shops experienced. The top 3 shops are fixed as the expert's picks based on technique, pressure control, service and atmosphere.</p></div>
+<h2>How the Ranking Works</h2>
+<ul>
+<li>#1–3 are the expert's picks (fixed placement, not score order).</li>
+<li>#4 and below are ranked by a score combining average rating and number of reviews.</li>
+<li>Ratings and review counts are shown from both Hot Pepper Beauty and Google where available. Prices and hours may change; please check each shop before visiting.</li>
+</ul>
+<p><a href="/">日本語版はこちら (Japanese version)</a></p>
+</div></main>
+<footer><div class="wrap">
+<p><a href="/">全国タイマッサージおすすめランキング</a>｜<a href="/en/">English</a>｜<a href="/about/">運営者情報</a></p>
+</div></footer>
+</body>
+</html>
+`;
+mkdirSync(join(root, "en"), { recursive: true });
+writeFileSync(join(root, "en/index.html"), enHtml);
+
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>${SITE}/</loc><lastmod>${today}</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
 <url><loc>${SITE}/yokohama/</loc><lastmod>${today}</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+<url><loc>${SITE}/en/</loc><lastmod>${today}</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
 <url><loc>${SITE}/about/</loc><lastmod>${today}</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
 <url><loc>${SITE}/tokyo/</loc><lastmod>${today}</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
 </urlset>
