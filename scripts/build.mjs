@@ -53,6 +53,7 @@ ${s.hours? `<div><dt>営業時間</dt><dd>${esc(s.hours)}</dd></div>`: ""}
 ${s.price? `<div><dt>料金目安</dt><dd>${esc(s.price)}</dd></div>`: ""}
 </dl>
 ${s.url? `<p><a class="official" href="${esc(s.url)}" rel="noopener" target="_blank">${esc(s.name)}の公式サイト・予約はこちら</a></p>`: ""}
+${s.mapUrl? `<p><a class="official" href="${esc(s.mapUrl)}" rel="noopener" target="_blank">${esc(s.name)}のGoogleマップ・口コミはこちら</a></p>`: ""}
 </article>`;
 }
 
