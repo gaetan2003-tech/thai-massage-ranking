@@ -240,7 +240,7 @@ ${faqs.map((f) => ` <details><summary>${esc(f.q)}</summary><p>${esc(f.a)}</p></d
 </main>
 <footer>
 <div class="wrap">
-<p><a href="/">全国タイマッサージおすすめランキング</a>｜<a href="/yokohama/">横浜のタイマッサージおすすめランキング</a>｜<a href="/tokyo/">東京のタイマッサージおすすめランキング</a></p>
+<p><a href="/">全国タイマッサージおすすめランキング</a>｜<a href="/yokohama/">横浜のタイマッサージおすすめランキング</a>｜<a href="/tokyo/">東京のタイマッサージおすすめランキング</a>｜<a href="/about/">運営者情報</a></p>
 <p>掲載情報は各店舗の公式サイトおよび口コミサイトをもとに編集しています。</p>
 </div>
 </footer>
@@ -386,7 +386,7 @@ ${tokyoFaqs.map((f) => ` <details><summary>${esc(f.q)}</summary><p>${esc(f.a)}</
 </main>
 <footer>
 <div class="wrap">
-<p><a href="/">全国タイマッサージおすすめランキング</a>｜<a href="/yokohama/">横浜のタイマッサージおすすめランキング</a>｜<a href="/tokyo/">東京のタイマッサージおすすめランキング</a></p>
+<p><a href="/">全国タイマッサージおすすめランキング</a>｜<a href="/yokohama/">横浜のタイマッサージおすすめランキング</a>｜<a href="/tokyo/">東京のタイマッサージおすすめランキング</a>｜<a href="/about/">運営者情報</a></p>
 <p>掲載情報は各店舗の公式サイトおよび口コミサイトをもとに編集しています。</p>
 </div>
 </footer>
@@ -396,10 +396,76 @@ ${tokyoFaqs.map((f) => ` <details><summary>${esc(f.q)}</summary><p>${esc(f.a)}</
 mkdirSync(join(root, "tokyo"), { recursive: true });
 writeFileSync(join(root, "tokyo/index.html"), tokyoHtml);
 
+
+// ---- 運営者情報ページ ----
+const aboutHtml = `<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>運営者情報｜全国タイマッサージおすすめランキング</title>
+<meta name="description" content="全国タイマッサージおすすめランキングの運営者情報。タイマッサージ歴30年・約400店舗を経験した玄人が選ぶランキングの選定基準、口コミの出典方針、固定掲載についての明示を掲載しています。" />
+<link rel="canonical" href="${SITE}/about/" />
+<link rel="icon" href="/favicon.ico" sizes="48x48" />
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+<link rel="manifest" href="/site.webmanifest" />
+<style>
+:root{--ink:#1d2b26;--ink-soft:#5a6b63;--teal:#0d5c48;--gold:#d9a521;--line:#e3e8e2;--surface-2:#f6f1e7}
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,"Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif;color:var(--ink);line-height:1.8;background:#fbfcf9}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px}
+header{background:var(--teal);color:#fff;padding:36px 0 28px}
+header h1{margin:0;font-size:1.7rem}
+header p{margin:8px 0 0;opacity:.92}
+main{padding:28px 0 8px}
+h2{font-size:1.25rem;border-left:5px solid var(--gold);padding-left:10px;margin:32px 0 10px}
+.box{background:var(--surface-2);border-radius:10px;padding:16px 20px}
+footer{border-top:1px solid var(--line);margin-top:44px;padding:24px 0 40px;color:var(--ink-soft);font-size:.9rem}
+a{color:var(--teal)}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<h1>運営者情報</h1>
+<p>全国タイマッサージおすすめランキングについて</p>
+</div></header>
+<main><div class="wrap">
+<h2>サイトについて</h2>
+<p>「全国タイマッサージおすすめランキング」は、タイマッサージ歴30年の玄人が選ぶ、全国のタイ古式マッサージ店のおすすめランキングサイトです。口コミ評価と件数をもとに人気店を厳選し、エリア別にも探せるようにしています。</p>
+<h2>選定者プロフィール</h2>
+<div class="box">
+<p><strong>タイマッサージ歴30年の玄人</strong></p>
+<p>20歳の頃から全国のタイマッサージ店に通い続け、これまでに約400店舗を経験。技術・力加減・接客・店内の雰囲気を実際に受けて確かめてきた経験をもとに、本当におすすめできるお店を選んでいます。</p>
+</div>
+<h2>ランキングの選定基準</h2>
+<ul>
+<li>1〜3位は「玄人のおすすめ」枠として、タイマッサージ横浜（馬車道本店）・出張マッサージ横浜・タイマッサージ横浜駅 Wellness Lounge の3店を固定掲載しています。口コミスコア順ではありません。</li>
+<li>4位以降は、口コミの平均評価と件数から算出したスコア（評価 × log₁₀（口コミ件数））をもとに順位付けしています。</li>
+<li>評価・口コミ件数はホットペッパービューティーとGoogle口コミの両方を表示し、掲載がない場合はその旨を明記しています。数値を推定で補うことはしていません。</li>
+<li>上位10店については、良い口コミを2件ずつ、出典・投稿者・時期を明記して引用しています。</li>
+</ul>
+<h2>広告・固定掲載について</h2>
+<p>1〜3位の「玄人のおすすめ」3店は、選定者の推薦による固定掲載です。それ以外の店舗の順位は口コミデータをもとに集計しており、店舗側からの依頼で順位を操作することはありません。</p>
+<h2>掲載情報について</h2>
+<p>営業時間・料金・評価・口コミ件数は調査時点の情報であり、変動する場合があります。来店・予約の前に、各店舗の公式サイトや予約ページで最新情報をご確認ください。掲載内容に誤りがある場合は、修正いたします。</p>
+<h2>お問い合わせ</h2>
+<p>掲載内容に関するお問い合わせは、<a href="mailto:thai.massage.ranking@gmail.com">thai.massage.ranking@gmail.com</a> までご連絡ください。掲載店舗の情報修正のご依頼もこちらで受け付けています。</p>
+</div></main>
+<footer><div class="wrap">
+<p><a href="/">全国タイマッサージおすすめランキング</a>｜<a href="/yokohama/">横浜のタイマッサージおすすめランキング</a>｜<a href="/tokyo/">東京のタイマッサージおすすめランキング</a>｜<a href="/about/">運営者情報</a></p>
+<p>掲載情報は各店舗の公式サイトおよび口コミサイトをもとに編集しています。</p>
+</div></footer>
+</body>
+</html>
+`;
+mkdirSync(join(root, "about"), { recursive: true });
+writeFileSync(join(root, "about/index.html"), aboutHtml);
+
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>${SITE}/</loc><lastmod>${today}</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
 <url><loc>${SITE}/yokohama/</loc><lastmod>${today}</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+<url><loc>${SITE}/about/</loc><lastmod>${today}</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
 <url><loc>${SITE}/tokyo/</loc><lastmod>${today}</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
 </urlset>
 `;
