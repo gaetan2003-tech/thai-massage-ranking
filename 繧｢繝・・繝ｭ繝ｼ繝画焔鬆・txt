@@ -1,0 +1,12 @@
+ファビコン（検索結果のロゴ）追加パッケージ
+全部リポジトリのトップ（一番上の階層）にアップロードします。
+ただし build.mjs だけは scripts フォルダの中です。
+
+1. scripts フォルダを開いてから「ファイルを追加」→ build.mjs
+2. トップに戻って「ファイルを追加」→ 残り全部
+   index.html / favicon.ico / favicon.svg /
+   apple-touch-icon.png / icon-192.png / icon-512.png /
+   site.webmanifest
+3. 「変更をコミット」で保存
+
+※ Google検索結果への反映は数日〜1週間ほどかかります。
