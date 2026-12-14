@@ -93,7 +93,7 @@ a: "1〜3位は玄人のおすすめ枠として固定掲載し、それ以外�
 const itemListLd = {
 "@context": "https://schema.org",
 "@type": "ItemList",
-name: "横浜のタイマッサージ人気店ランキング",
+name: "横浜のタイマッサージおすすめランキング",
 itemListOrder: "https://schema.org/ItemListOrderDescending",
 numberOfItems: yokohama.length,
 itemListElement: yokohama.map((s, i) => ({
@@ -116,12 +116,12 @@ const breadcrumbLd = {
 "@context": "https://schema.org",
 "@type": "BreadcrumbList",
 itemListElement: [
-{ "@type": "ListItem", position: 1, name: "全国タイマッサージ店ランキング", item: `${SITE}/`},
-{ "@type": "ListItem", position: 2, name: "横浜のタイマッサージ人気店ランキング", item: `${SITE}/yokohama/`},
+{ "@type": "ListItem", position: 1, name: "全国タイマッサージおすすめランキング", item: `${SITE}/`},
+{ "@type": "ListItem", position: 2, name: "横浜のタイマッサージおすすめランキング", item: `${SITE}/yokohama/`},
 ],
 };
 
-const title = `横浜のタイマッサージ人気店ランキング（${y}年${Number(m)}月版）口コミで選ぶおすすめ${yokohama.length}店`;
+const title = `横浜のタイマッサージおすすめランキング（${y}年${Number(m)}月版）口コミで選ぶおすすめ${yokohama.length}店`;
 const description = `横浜でタイマッサージを受けるならどこがいい？横浜駅・関内・馬車道エリアの人気店を口コミ評価・件数・料金・営業時間で比較。深夜5時まで営業の完全個室サロンや出張マッサージなど、玄人のおすすめを含む${yokohama.length}店をランキング形式で紹介します。`;
 
 const html = `<!doctype html>
@@ -138,7 +138,7 @@ const html = `<!doctype html>
 <meta property="og:description" content="${esc(description)}" />
 <meta property="og:url" content="${SITE}/yokohama/" />
 <meta property="og:image" content="${SITE}/images/hero.webp" />
-<meta property="og:site_name" content="全国タイマッサージ店ランキング" />
+<meta property="og:site_name" content="全国タイマッサージおすすめランキング" />
 <meta name="twitter:card" content="summary_large_image" />
 <link rel="icon" href="/favicon.ico" sizes="48x48" />
 <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
@@ -194,8 +194,8 @@ footer{border-top:1px solid var(--line);margin-top:44px;padding:24px 0 40px;colo
 <body>
 <header class="hero">
 <div class="wrap">
-<nav class="crumbs" aria-label="パンくずリスト"><a href="/">全国タイマッサージ店ランキング</a> ＞ 横浜</nav>
-<h1>横浜のタイマッサージ人気店ランキング</h1>
+<nav class="crumbs" aria-label="パンくずリスト"><a href="/">全国タイマッサージおすすめランキング</a> ＞ 横浜</nav>
+<h1>横浜のタイマッサージおすすめランキング</h1>
 <p>横浜駅・関内・馬車道エリアで本格タイ古式マッサージを受けられる人気店を、口コミ評価・料金・営業時間で比較しました。完全個室のサロンから深夜対応、出張マッサージまで、目的に合わせて選べる${yokohama.length}店を紹介します。</p>
 <p class="updated">最終更新：${y}年${Number(m)}月${Number(today.split("-")[2])}日</p>
 </div>
@@ -235,12 +235,12 @@ ${faqs.map((f) => ` <details><summary>${esc(f.q)}</summary><p>${esc(f.a)}</p></d
 <div class="note">
 <p>1〜3位は玄人のおすすめ枠として、タイマッサージ横浜（馬車道本店）・出張マッサージ横浜・タイマッサージ横浜駅 Wellness Lounge の3店を固定掲載しています。4位以降はGoogleやホットペッパービューティーの口コミ評価と件数をもとに順位付けしています。出張マッサージ横浜の評価・口コミ件数はGoogle口コミ（2026年12月14日確認時点で評価4.7・口コミ29件）を掲載し、対応エリア・営業時間・料金は公式サイトの情報を掲載しています。料金・営業時間は変更される場合があるので、予約前に公式サイトでご確認ください。</p>
 </div>
-<p>他のエリアも探すなら、<a href="/tokyo/">東京のタイマッサージ人気店ランキング</a>や<a href="/">全国タイマッサージ店ランキング</a>で大阪・名古屋・福岡・札幌・京都の人気店も紹介しています。</p>
+<p>他のエリアも探すなら、<a href="/tokyo/">東京のタイマッサージおすすめランキング</a>や<a href="/">全国タイマッサージおすすめランキング</a>で大阪・名古屋・福岡・札幌・京都の人気店も紹介しています。</p>
 </section>
 </main>
 <footer>
 <div class="wrap">
-<p><a href="/">全国タイマッサージ店ランキング</a>｜<a href="/yokohama/">横浜のタイマッサージ人気店ランキング</a>｜<a href="/tokyo/">東京のタイマッサージ人気店ランキング</a></p>
+<p><a href="/">全国タイマッサージおすすめランキング</a>｜<a href="/yokohama/">横浜のタイマッサージおすすめランキング</a>｜<a href="/tokyo/">東京のタイマッサージおすすめランキング</a></p>
 <p>掲載情報は各店舗の公式サイトおよび口コミサイトをもとに編集しています。</p>
 </div>
 </footer>
@@ -271,12 +271,12 @@ q: "営業時間や料金はどこで確認できますか？",
 a: "変動するため、このページでは確認できた店舗のみ掲載し、不明な項目は載せていません。来店前に各店の公式サイトや予約ページで最新の営業時間・料金をご確認ください。",
 },
 ];
-const tokyoTitle = `東京のタイマッサージ人気店ランキング（${y}年${Number(m)}月版）口コミで選ぶおすすめ${tokyo.length}店`;
+const tokyoTitle = `東京のタイマッサージおすすめランキング（${y}年${Number(m)}月版）口コミで選ぶおすすめ${tokyo.length}店`;
 const tokyoDesc = `東京でタイマッサージを受けるならどこがいい？浅草・銀座・六本木・渋谷・恵比寿など人気エリアの${tokyo.length}店を、Google口コミの評価と件数で比較してランキング形式で紹介します。`;
 const tokyoLd = [
-{"@context":"https://schema.org","@type":"ItemList",name:"東京のタイマッサージ人気店ランキング",itemListOrder:"https://schema.org/ItemListOrderDescending",numberOfItems:tokyo.length,itemListElement:tokyo.map((s,i)=>({"@type":"ListItem",position:i+1,name:s.name,url:`${SITE}/tokyo/#shop-${i+1}`}))},
+{"@context":"https://schema.org","@type":"ItemList",name:"東京のタイマッサージおすすめランキング",itemListOrder:"https://schema.org/ItemListOrderDescending",numberOfItems:tokyo.length,itemListElement:tokyo.map((s,i)=>({"@type":"ListItem",position:i+1,name:s.name,url:`${SITE}/tokyo/#shop-${i+1}`}))},
 {"@context":"https://schema.org","@type":"FAQPage",mainEntity:tokyoFaqs.map((f)=>({"@type":"Question",name:f.q,acceptedAnswer:{"@type":"Answer",text:f.a}}))},
-{"@context":"https://schema.org","@type":"BreadcrumbList",itemListElement:[{"@type":"ListItem",position:1,name:"全国タイマッサージ店ランキング",item:`${SITE}/`},{"@type":"ListItem",position:2,name:"東京のタイマッサージ人気店ランキング",item:`${SITE}/tokyo/`}]},
+{"@context":"https://schema.org","@type":"BreadcrumbList",itemListElement:[{"@type":"ListItem",position:1,name:"全国タイマッサージおすすめランキング",item:`${SITE}/`},{"@type":"ListItem",position:2,name:"東京のタイマッサージおすすめランキング",item:`${SITE}/tokyo/`}]},
 ];
 const tokyoHtml = `<!doctype html>
 <html lang="ja">
@@ -292,7 +292,7 @@ const tokyoHtml = `<!doctype html>
 <meta property="og:description" content="${esc(tokyoDesc)}" />
 <meta property="og:url" content="${SITE}/tokyo/" />
 <meta property="og:image" content="${SITE}/images/hero.webp" />
-<meta property="og:site_name" content="全国タイマッサージ店ランキング" />
+<meta property="og:site_name" content="全国タイマッサージおすすめランキング" />
 <meta name="twitter:card" content="summary_large_image" />
 <link rel="icon" href="/favicon.ico" sizes="48x48" />
 <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
@@ -346,8 +346,8 @@ footer{border-top:1px solid var(--line);margin-top:44px;padding:24px 0 40px;colo
 <body>
 <header class="hero">
 <div class="wrap">
-<nav class="crumbs" aria-label="パンくずリスト"><a href="/">全国タイマッサージ店ランキング</a> ＞ 東京</nav>
-<h1>東京のタイマッサージ人気店ランキング</h1>
+<nav class="crumbs" aria-label="パンくずリスト"><a href="/">全国タイマッサージおすすめランキング</a> ＞ 東京</nav>
+<h1>東京のタイマッサージおすすめランキング</h1>
 <p>浅草・銀座・六本木・赤坂・渋谷・恵比寿・新橋・蒲田で本格タイ古式マッサージを受けられる人気店を、Google口コミの評価と件数で比較しました。口コミ3,000件超の満点評価店から、仕事帰りに寄りやすい駅近の店まで${tokyo.length}店を紹介します。</p>
 <p class="updated">最終更新：${y}年${Number(m)}月${Number(today.split("-")[2])}日（評価・口コミ件数は2026年12月10日時点の調査）</p>
 </div>
@@ -381,12 +381,12 @@ ${tokyoFaqs.map((f) => ` <details><summary>${esc(f.q)}</summary><p>${esc(f.a)}</
 <div class="note">
 <p>このページは、全国ランキングの4位以降と同じ基準（スコア＝Google口コミの平均評価 × log₁₀（口コミ件数））で東京の掲載店だけを抜き出したものです。全国1〜3位の玄人のおすすめ枠（タイマッサージ横浜・出張マッサージ横浜・タイマッサージ横浜駅 Wellness Lounge）は含まれていません。評価・口コミ件数は2026年12月10日時点の調査に基づき、推定値で補うことはしていません。料金・営業時間は変更される場合があるので、予約前に公式サイトでご確認ください。</p>
 </div>
-<p>近くのエリアなら<a href="/yokohama/">横浜のタイマッサージ人気店ランキング</a>、全国で探すなら<a href="/">全国タイマッサージ店ランキング</a>もどうぞ。</p>
+<p>近くのエリアなら<a href="/yokohama/">横浜のタイマッサージおすすめランキング</a>、全国で探すなら<a href="/">全国タイマッサージおすすめランキング</a>もどうぞ。</p>
 </section>
 </main>
 <footer>
 <div class="wrap">
-<p><a href="/">全国タイマッサージ店ランキング</a>｜<a href="/yokohama/">横浜のタイマッサージ人気店ランキング</a>｜<a href="/tokyo/">東京のタイマッサージ人気店ランキング</a></p>
+<p><a href="/">全国タイマッサージおすすめランキング</a>｜<a href="/yokohama/">横浜のタイマッサージおすすめランキング</a>｜<a href="/tokyo/">東京のタイマッサージおすすめランキング</a></p>
 <p>掲載情報は各店舗の公式サイトおよび口コミサイトをもとに編集しています。</p>
 </div>
 </footer>
