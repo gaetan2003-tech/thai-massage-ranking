@@ -30,6 +30,12 @@ const fukuoka = shops
 const kyoto = shops
 .filter((s) => (s.area ?? "").startsWith("京都"))
 .sort((a, b) => (a.rank ?? 999) - (b.rank ?? 999));
+const sapporo = shops
+.filter((s) => (s.area ?? "").includes("札幌"))
+.sort((a, b) => (a.rank ?? 999) - (b.rank ?? 999));
+const kobe = shops
+.filter((s) => (s.area ?? "").includes("神戸"))
+.sort((a, b) => (a.rank ?? 999) - (b.rank ?? 999));
 const today = new Date().toISOString().slice(0, 10);
 const [y, m] = today.split("-");
 
@@ -248,12 +254,12 @@ ${faqs.map((f) => ` <details><summary>${esc(f.q)}</summary><p>${esc(f.a)}</p></d
 <div class="note">
 <p>1〜3位は玄人のおすすめ枠として、タイマッサージ横浜（馬車道本店）・出張マッサージ横浜・タイマッサージ横浜駅 Wellness Lounge の3店を固定掲載しています。4位以降はGoogleやホットペッパービューティーの口コミ評価と件数をもとに順位付けしています。出張マッサージ横浜の評価・口コミ件数はGoogle口コミ（2026年12月14日確認時点で評価4.7・口コミ29件）を掲載し、対応エリア・営業時間・料金は公式サイトの情報を掲載しています。料金・営業時間は変更される場合があるので、予約前に公式サイトでご確認ください。</p>
 </div>
-<p>他のエリアも探すなら、<a href="/tokyo/">東京のタイマッサージおすすめランキング</a>・<a href="/osaka/">大阪のタイマッサージおすすめランキング</a>・<a href="/nagoya/">名古屋のタイマッサージおすすめランキング</a>・<a href="/fukuoka/">福岡のタイマッサージおすすめランキング</a>・<a href="/kyoto/">京都のタイマッサージおすすめランキング</a>や<a href="/">全国タイマッサージおすすめランキング</a>で札幌の人気店も紹介しています。</p>
+<p>他のエリアも探すなら、<a href="/tokyo/">東京のタイマッサージおすすめランキング</a>・<a href="/osaka/">大阪のタイマッサージおすすめランキング</a>・<a href="/nagoya/">名古屋のタイマッサージおすすめランキング</a>・<a href="/fukuoka/">福岡のタイマッサージおすすめランキング</a>・<a href="/kyoto/">京都のタイマッサージおすすめランキング</a>・<a href="/sapporo/">札幌のタイマッサージおすすめランキング</a>・<a href="/kobe/">神戸のタイマッサージおすすめランキング</a>や<a href="/">全国タイマッサージおすすめランキング</a>もどうぞ。</p>
 </section>
 </main>
 <footer>
 <div class="wrap">
-<p><a href="/">全国タイマッサージおすすめランキング</a>｜<a href="/yokohama/">横浜のタイマッサージおすすめランキング</a>｜<a href="/tokyo/">東京のタイマッサージおすすめランキング</a>｜<a href="/osaka/">大阪のタイマッサージおすすめランキング</a>｜<a href="/nagoya/">名古屋のタイマッサージおすすめランキング</a>｜<a href="/fukuoka/">福岡のタイマッサージおすすめランキング</a>｜<a href="/kyoto/">京都のタイマッサージおすすめランキング</a>｜<a href="/about/">運営者情報</a></p>
+<p><a href="/">全国タイマッサージおすすめランキング</a>｜<a href="/yokohama/">横浜のタイマッサージおすすめランキング</a>｜<a href="/tokyo/">東京のタイマッサージおすすめランキング</a>｜<a href="/osaka/">大阪のタイマッサージおすすめランキング</a>｜<a href="/nagoya/">名古屋のタイマッサージおすすめランキング</a>｜<a href="/fukuoka/">福岡のタイマッサージおすすめランキング</a>｜<a href="/kyoto/">京都のタイマッサージおすすめランキング</a>｜<a href="/sapporo/">札幌のタイマッサージおすすめランキング</a>｜<a href="/kobe/">神戸のタイマッサージおすすめランキング</a>｜<a href="/about/">運営者情報</a></p>
 <p>掲載情報は各店舗の公式サイトおよび口コミサイトをもとに編集しています。</p>
 </div>
 </footer>
@@ -399,7 +405,7 @@ ${tokyoFaqs.map((f) => ` <details><summary>${esc(f.q)}</summary><p>${esc(f.a)}</
 </main>
 <footer>
 <div class="wrap">
-<p><a href="/">全国タイマッサージおすすめランキング</a>｜<a href="/yokohama/">横浜のタイマッサージおすすめランキング</a>｜<a href="/tokyo/">東京のタイマッサージおすすめランキング</a>｜<a href="/osaka/">大阪のタイマッサージおすすめランキング</a>｜<a href="/nagoya/">名古屋のタイマッサージおすすめランキング</a>｜<a href="/fukuoka/">福岡のタイマッサージおすすめランキング</a>｜<a href="/kyoto/">京都のタイマッサージおすすめランキング</a>｜<a href="/about/">運営者情報</a></p>
+<p><a href="/">全国タイマッサージおすすめランキング</a>｜<a href="/yokohama/">横浜のタイマッサージおすすめランキング</a>｜<a href="/tokyo/">東京のタイマッサージおすすめランキング</a>｜<a href="/osaka/">大阪のタイマッサージおすすめランキング</a>｜<a href="/nagoya/">名古屋のタイマッサージおすすめランキング</a>｜<a href="/fukuoka/">福岡のタイマッサージおすすめランキング</a>｜<a href="/kyoto/">京都のタイマッサージおすすめランキング</a>｜<a href="/sapporo/">札幌のタイマッサージおすすめランキング</a>｜<a href="/kobe/">神戸のタイマッサージおすすめランキング</a>｜<a href="/about/">運営者情報</a></p>
 <p>掲載情報は各店舗の公式サイトおよび口コミサイトをもとに編集しています。</p>
 </div>
 </footer>
@@ -546,7 +552,7 @@ ${osakaFaqs.map((f) => ` <details><summary>${esc(f.q)}</summary><p>${esc(f.a)}</
 </main>
 <footer>
 <div class="wrap">
-<p><a href="/">全国タイマッサージおすすめランキング</a>｜<a href="/yokohama/">横浜のタイマッサージおすすめランキング</a>｜<a href="/tokyo/">東京のタイマッサージおすすめランキング</a>｜<a href="/osaka/">大阪のタイマッサージおすすめランキング</a>｜<a href="/nagoya/">名古屋のタイマッサージおすすめランキング</a>｜<a href="/fukuoka/">福岡のタイマッサージおすすめランキング</a>｜<a href="/kyoto/">京都のタイマッサージおすすめランキング</a>｜<a href="/about/">運営者情報</a></p>
+<p><a href="/">全国タイマッサージおすすめランキング</a>｜<a href="/yokohama/">横浜のタイマッサージおすすめランキング</a>｜<a href="/tokyo/">東京のタイマッサージおすすめランキング</a>｜<a href="/osaka/">大阪のタイマッサージおすすめランキング</a>｜<a href="/nagoya/">名古屋のタイマッサージおすすめランキング</a>｜<a href="/fukuoka/">福岡のタイマッサージおすすめランキング</a>｜<a href="/kyoto/">京都のタイマッサージおすすめランキング</a>｜<a href="/sapporo/">札幌のタイマッサージおすすめランキング</a>｜<a href="/kobe/">神戸のタイマッサージおすすめランキング</a>｜<a href="/about/">運営者情報</a></p>
 <p>掲載情報は各店舗の公式サイトおよび口コミサイトをもとに編集しています。</p>
 </div>
 </footer>
@@ -694,7 +700,7 @@ ${nagoyaFaqs.map((f) => ` <details><summary>${esc(f.q)}</summary><p>${esc(f.a)}<
 </main>
 <footer>
 <div class="wrap">
-<p><a href="/">全国タイマッサージおすすめランキング</a>｜<a href="/yokohama/">横浜のタイマッサージおすすめランキング</a>｜<a href="/tokyo/">東京のタイマッサージおすすめランキング</a>｜<a href="/osaka/">大阪のタイマッサージおすすめランキング</a>｜<a href="/nagoya/">名古屋のタイマッサージおすすめランキング</a>｜<a href="/fukuoka/">福岡のタイマッサージおすすめランキング</a>｜<a href="/kyoto/">京都のタイマッサージおすすめランキング</a>｜<a href="/about/">運営者情報</a></p>
+<p><a href="/">全国タイマッサージおすすめランキング</a>｜<a href="/yokohama/">横浜のタイマッサージおすすめランキング</a>｜<a href="/tokyo/">東京のタイマッサージおすすめランキング</a>｜<a href="/osaka/">大阪のタイマッサージおすすめランキング</a>｜<a href="/nagoya/">名古屋のタイマッサージおすすめランキング</a>｜<a href="/fukuoka/">福岡のタイマッサージおすすめランキング</a>｜<a href="/kyoto/">京都のタイマッサージおすすめランキング</a>｜<a href="/sapporo/">札幌のタイマッサージおすすめランキング</a>｜<a href="/kobe/">神戸のタイマッサージおすすめランキング</a>｜<a href="/about/">運営者情報</a></p>
 <p>掲載情報は各店舗の公式サイトおよび口コミサイトをもとに編集しています。</p>
 </div>
 </footer>
@@ -843,7 +849,7 @@ ${fukuokaFaqs.map((f) => ` <details><summary>${esc(f.q)}</summary><p>${esc(f.a)}
 </main>
 <footer>
 <div class="wrap">
-<p><a href="/">全国タイマッサージおすすめランキング</a>｜<a href="/yokohama/">横浜のタイマッサージおすすめランキング</a>｜<a href="/tokyo/">東京のタイマッサージおすすめランキング</a>｜<a href="/osaka/">大阪のタイマッサージおすすめランキング</a>｜<a href="/fukuoka/">福岡のタイマッサージおすすめランキング</a>｜<a href="/fukuoka/">福岡のタイマッサージおすすめランキング</a>｜<a href="/kyoto/">京都のタイマッサージおすすめランキング</a>｜<a href="/about/">運営者情報</a></p>
+<p><a href="/">全国タイマッサージおすすめランキング</a>｜<a href="/yokohama/">横浜のタイマッサージおすすめランキング</a>｜<a href="/tokyo/">東京のタイマッサージおすすめランキング</a>｜<a href="/osaka/">大阪のタイマッサージおすすめランキング</a>｜<a href="/fukuoka/">福岡のタイマッサージおすすめランキング</a>｜<a href="/fukuoka/">福岡のタイマッサージおすすめランキング</a>｜<a href="/kyoto/">京都のタイマッサージおすすめランキング</a>｜<a href="/sapporo/">札幌のタイマッサージおすすめランキング</a>｜<a href="/kobe/">神戸のタイマッサージおすすめランキング</a>｜<a href="/about/">運営者情報</a></p>
 <p>掲載情報は各店舗の公式サイトおよび口コミサイトをもとに編集しています。</p>
 </div>
 </footer>
@@ -993,7 +999,7 @@ ${kyotoFaqs.map((f) => ` <details><summary>${esc(f.q)}</summary><p>${esc(f.a)}</
 </main>
 <footer>
 <div class="wrap">
-<p><a href="/">全国タイマッサージおすすめランキング</a>｜<a href="/yokohama/">横浜のタイマッサージおすすめランキング</a>｜<a href="/tokyo/">東京のタイマッサージおすすめランキング</a>｜<a href="/osaka/">大阪のタイマッサージおすすめランキング</a>｜<a href="/kyoto/">京都のタイマッサージおすすめランキング</a>｜<a href="/fukuoka/">福岡のタイマッサージおすすめランキング</a>｜<a href="/kyoto/">京都のタイマッサージおすすめランキング</a>｜<a href="/about/">運営者情報</a></p>
+<p><a href="/">全国タイマッサージおすすめランキング</a>｜<a href="/yokohama/">横浜のタイマッサージおすすめランキング</a>｜<a href="/tokyo/">東京のタイマッサージおすすめランキング</a>｜<a href="/osaka/">大阪のタイマッサージおすすめランキング</a>｜<a href="/kyoto/">京都のタイマッサージおすすめランキング</a>｜<a href="/fukuoka/">福岡のタイマッサージおすすめランキング</a>｜<a href="/kyoto/">京都のタイマッサージおすすめランキング</a>｜<a href="/sapporo/">札幌のタイマッサージおすすめランキング</a>｜<a href="/kobe/">神戸のタイマッサージおすすめランキング</a>｜<a href="/about/">運営者情報</a></p>
 <p>掲載情報は各店舗の公式サイトおよび口コミサイトをもとに編集しています。</p>
 </div>
 </footer>
@@ -1002,6 +1008,308 @@ ${kyotoFaqs.map((f) => ` <details><summary>${esc(f.q)}</summary><p>${esc(f.a)}</
 `;
 mkdirSync(join(root, "kyoto"), { recursive: true });
 writeFileSync(join(root, "kyoto/index.html"), kyotoHtml);
+
+
+
+
+
+// ---- 札幌ページ ----
+const sapporoFaqs = [
+{
+q: "札幌でタイマッサージを受けるなら、どのエリアが便利ですか？",
+a: "すすきの・大通など中心部に加え、東札幌・北18条など地元で通いやすいエリアにも掲載店があります。観光ならすすきの・大通、普段使いなら自宅近くの駅で選ぶのがおすすめです。",
+},
+{
+q: "タイ古式マッサージは初めてでも大丈夫ですか？",
+a: "大丈夫です。タイ古式マッサージは服を着たまま受けられる施術で、ストレッチと指圧を組み合わせた「二人で行うヨガ」とも呼ばれます。強さは調整してもらえるので、初めての方は60分コースから試すのがおすすめです。",
+},
+{
+q: "このランキングの順位はどうやって決めていますか？",
+a: "全国ランキングの4位以降と同じ基準（スコア＝口コミの平均評価 × log₁₀（口コミ件数））で、札幌の掲載店だけを抜き出して並べています。1〜3位の玄人のおすすめ枠（横浜3店）はこのページには含まれていません。評価・口コミ件数は2026年12月10日〜18日時点の調査に基づき、推定値で補うことはしていません。",
+},
+{
+q: "営業時間や料金はどこで確認できますか？",
+a: "変動するため、このページでは確認できた店舗のみ掲載し、不明な項目は載せていません。来店前に各店の公式サイトや予約ページで最新の営業時間・料金をご確認ください。",
+},
+];
+const sapporoTitle = `札幌のタイマッサージおすすめランキング（${y}年${Number(m)}月版）口コミで選ぶおすすめ${sapporo.length}店`;
+const sapporoDesc = `札幌でタイマッサージを受けるならどこがいい？すすきの・大通・東札幌など人気エリアの${sapporo.length}店を、ホットペッパービューティーとGoogle口コミの評価・件数で比較してランキング形式で紹介します。`;
+const sapporoLd = [
+{"@context":"https://schema.org","@type":"ItemList",name:"札幌のタイマッサージおすすめランキング",itemListOrder:"https://schema.org/ItemListOrderDescending",numberOfItems:sapporo.length,itemListElement:sapporo.map((s,i)=>({"@type":"ListItem",position:i+1,name:s.name,url:`${SITE}/sapporo/#shop-${i+1}`}))},
+{"@context":"https://schema.org","@type":"FAQPage",mainEntity:sapporoFaqs.map((f)=>({"@type":"Question",name:f.q,acceptedAnswer:{"@type":"Answer",text:f.a}}))},
+{"@context":"https://schema.org","@type":"BreadcrumbList",itemListElement:[{"@type":"ListItem",position:1,name:"全国タイマッサージおすすめランキング",item:`${SITE}/`},{"@type":"ListItem",position:2,name:"札幌のタイマッサージおすすめランキング",item:`${SITE}/sapporo/`}]},
+];
+const sapporoHtml = `<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<title>${esc(sapporoTitle)}</title>
+<meta name="description" content="${esc(sapporoDesc)}" />
+<link rel="canonical" href="${SITE}/sapporo/" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="${esc(sapporoTitle)}" />
+<meta property="og:description" content="${esc(sapporoDesc)}" />
+<meta property="og:url" content="${SITE}/sapporo/" />
+<meta property="og:image" content="${SITE}/images/hero.webp" />
+<meta property="og:site_name" content="全国タイマッサージおすすめランキング" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="icon" href="/favicon.ico" sizes="48x48" />
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+<link rel="manifest" href="/site.webmanifest" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@600;800&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap" rel="stylesheet" />
+${sapporoLd.map((o)=>`<script type="application/ld+json">${JSON.stringify(o)}</script>`).join("\n")}
+<style>
+:root{--bg:#fbfcf9;--surface:#fff;--surface-2:#eef4ef;--ink:#17352d;--ink-soft:#49635a;--line:#d8e2da;--teal:#0d5c48;--teal-deep:#093f31;--gold:#b8860b;--gold-soft:#f6ecd2;--shadow:0 10px 30px rgba(13,60,46,.10);--radius:18px}
+@media(prefers-color-scheme:dark){:root{--bg:#0a1f19;--surface:#10281f;--surface-2:#16352a;--ink:#e9f2ec;--ink-soft:#a9c2b6;--line:#24473a;--teal:#2f9a7c;--teal-deep:#071a14;--gold:#d9a521;--gold-soft:#2c2a18;--shadow:0 10px 30px rgba(0,0,0,.45)}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Zen Kaku Gothic New","Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif;line-height:1.8;-webkit-font-smoothing:antialiased}
+.wrap{max-width:880px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:"Shippori Mincho B1","Hiragino Mincho ProN",serif;line-height:1.4}
+a{color:var(--teal)}
+.hero{background:linear-gradient(160deg,var(--teal-deep),var(--teal) 130%);color:#f4efe2;padding:44px 0 36px}
+.hero h1{margin:.2em 0 .4em;font-size:clamp(1.5rem,4.5vw,2.2rem)}
+.hero p{margin:0;color:#dcebe2}
+.crumbs{font-size:.85rem;margin-bottom:8px}
+.crumbs a{color:#bfe0d2}
+.updated{font-size:.85rem;color:#bfe0d2;margin-top:10px}
+main{padding:28px 0 8px}
+.shop{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:22px;margin:18px 0}
+.shop-head{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.rank{font-weight:900;font-size:1.15rem;color:var(--gold)}
+.badge{background:var(--gold-soft);color:var(--gold);border:1px solid var(--gold);border-radius:999px;padding:0 10px;font-size:.8rem;font-weight:700}
+.area{color:var(--ink-soft);font-size:.9rem}
+.shop h3{margin:.3em 0;font-size:1.35rem}
+.stars{color:var(--gold);letter-spacing:2px}
+.rating{margin:.2em 0;color:var(--ink-soft)}
+.dual-ratings{font-size:.92rem;color:var(--ink-soft);margin:.2em 0}
+.review-quotes{display:grid;gap:8px;margin:12px 0}
+.review-quotes blockquote{margin:0;background:var(--surface-2,#f6f1e7);border-left:4px solid var(--gold);border-radius:8px;padding:10px 14px;font-size:.94rem}
+.review-quotes cite{display:block;margin-top:4px;font-style:normal;font-size:.8rem;color:var(--ink-soft)}
+dl{margin:12px 0}
+dl div{display:flex;gap:14px;padding:6px 0;border-top:1px dashed var(--line)}
+dt{flex:0 0 5.5em;font-weight:700;color:var(--ink-soft)}
+dd{margin:0}
+.official{display:inline-block;background:var(--teal);color:#fff;text-decoration:none;font-weight:700;border-radius:999px;padding:8px 18px}
+section{margin:36px 0}
+.faq details{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin:10px 0}
+.faq summary{font-weight:700;cursor:pointer}
+.note{background:var(--surface-2);border-radius:14px;padding:16px 20px;font-size:.92rem}
+footer{border-top:1px solid var(--line);margin-top:44px;padding:24px 0 40px;color:var(--ink-soft);font-size:.9rem}
+.toc{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px 22px}
+.toc ol{margin:.4em 0;padding-left:1.4em}
+</style>
+</head>
+<body>
+<header class="hero">
+<div class="wrap">
+<nav class="crumbs" aria-label="パンくずリスト"><a href="/">全国タイマッサージおすすめランキング</a> ＞ 札幌</nav>
+<h1>札幌のタイマッサージおすすめランキング</h1>
+<p>すすきの・大通・東札幌・北18条で本格タイ古式マッサージを受けられる人気店を、ホットペッパービューティーとGoogle口コミの評価・件数で比較しました。口コミ370件超の受賞歴ある店から、深夜1時まで営業する中心部の店まで${sapporo.length}店を紹介します。</p>
+<p class="updated">最終更新：${y}年${Number(m)}月${Number(today.split("-")[2])}日（評価・口コミ件数は2026年12月10日〜18日時点の調査）</p>
+</div>
+</header>
+<main class="wrap">
+<div class="toc">
+<b>札幌タイマッサージ ランキング早見表</b>
+<ol>
+${sapporo.map((s, i) => ` <li><a href="#shop-${i + 1}">${esc(s.name)}</a>（${esc(s.area)}${s.rating != null ? `・評価${s.rating}／口コミ${Number(s.reviews).toLocaleString()}件` : ""}）</li>`).join("\n")}
+</ol>
+</div>
+<section aria-label="ランキング">
+<h2>札幌タイマッサージ おすすめランキング</h2>
+${sapporo.map(shopCard).join("\n")}
+</section>
+<section>
+<h2>札幌でタイマッサージ店を選ぶポイント</h2>
+<h3>エリアで選ぶ：すすきの・大通</h3>
+<p>すすきの・大通は観光や買い物の合間に寄りやすく、東札幌・北18条は地元で通いやすい完全個室店があります。</p>
+<h3>営業時間で選ぶ：深夜1時まで開いているお店も</h3>
+<p>札幌には深夜1時まで営業する中心部の店があり、観光や飲み会の後でも利用できます。遅い時間に行きたい方は、営業時間の欄をチェックしてから予約するのがおすすめです。</p>
+<h3>口コミ評価と件数をあわせて見る</h3>
+<p>評価が高いだけでなく、口コミの件数が多いお店ほど安定した満足度が期待できます。このページでは評価と件数を両方明記しているので、バランスを見て選んでください。</p>
+</section>
+<section class="faq">
+<h2>札幌のタイマッサージ よくある質問</h2>
+${sapporoFaqs.map((f) => ` <details><summary>${esc(f.q)}</summary><p>${esc(f.a)}</p></details>`).join("\n")}
+</section>
+<section>
+<h2>選定者プロフィール</h2>
+<p><strong>タイマッサージ歴30年の玄人が選ぶランキングです。</strong>20歳の頃から全国のタイマッサージ店に通い続け、これまでに約400店舗を経験。技術・力加減・接客・店内の雰囲気を実際に受けて確かめてきた玄人が、特におすすめしたい3店を「玄人のおすすめ」として1〜3位に固定掲載しています。</p>
+<h2>ランキングの集計方法</h2>
+<div class="note">
+<p>このページは、全国ランキングの4位以降と同じ基準（スコア＝口コミの平均評価 × log₁₀（口コミ件数））で札幌の掲載店だけを抜き出したものです。全国1〜3位の玄人のおすすめ枠（タイマッサージ横浜・出張マッサージ横浜・タイマッサージ横浜駅 Wellness Lounge）は含まれていません。評価・口コミ件数は2026年12月10日〜18日時点の調査に基づき、ホットペッパービューティーとGoogle口コミの両方を表示し、掲載がない場合・集計確認中の場合はその旨を明記しています。推定値で補うことはしていません。料金・営業時間は変更される場合があるので、予約前に公式サイトでご確認ください。</p>
+</div>
+<p>他のエリアなら<a href="/yokohama/">横浜のタイマッサージおすすめランキング</a>・<a href="/tokyo/">東京のタイマッサージおすすめランキング</a>・<a href="/osaka/">大阪のタイマッサージおすすめランキング</a>・<a href="/nagoya/">名古屋のタイマッサージおすすめランキング</a>・<a href="/fukuoka/">福岡のタイマッサージおすすめランキング</a>・<a href="/kyoto/">京都のタイマッサージおすすめランキング</a>・<a href="/kobe/">神戸のタイマッサージおすすめランキング</a>、全国で探すなら<a href="/">全国タイマッサージおすすめランキング</a>もどうぞ。</p>
+</section>
+</main>
+<footer>
+<div class="wrap">
+<p><a href="/">全国タイマッサージおすすめランキング</a>｜<a href="/yokohama/">横浜のタイマッサージおすすめランキング</a>｜<a href="/tokyo/">東京のタイマッサージおすすめランキング</a>｜<a href="/osaka/">大阪のタイマッサージおすすめランキング</a>｜<a href="/nagoya/">名古屋のタイマッサージおすすめランキング</a>｜<a href="/fukuoka/">福岡のタイマッサージおすすめランキング</a>｜<a href="/kyoto/">京都のタイマッサージおすすめランキング</a>｜<a href="/sapporo/">札幌のタイマッサージおすすめランキング</a>｜<a href="/kobe/">神戸のタイマッサージおすすめランキング</a>｜<a href="/about/">運営者情報</a></p>
+<p>掲載情報は各店舗の公式サイトおよび口コミサイトをもとに編集しています。</p>
+</div>
+</footer>
+</body>
+</html>
+`;
+mkdirSync(join(root, "sapporo"), { recursive: true });
+writeFileSync(join(root, "sapporo/index.html"), sapporoHtml);
+
+
+
+
+
+
+// ---- 神戸ページ ----
+const kobeFaqs = [
+{
+q: "神戸でタイマッサージを受けるなら、どのエリアが便利ですか？",
+a: "三宮・元町など中心部に加え、深江など地元で通いやすいエリアにも掲載店があります。観光や買い物なら三宮・元町、普段使いなら自宅近くの駅で選ぶのがおすすめです。",
+},
+{
+q: "タイ古式マッサージは初めてでも大丈夫ですか？",
+a: "大丈夫です。タイ古式マッサージは服を着たまま受けられる施術で、ストレッチと指圧を組み合わせた「二人で行うヨガ」とも呼ばれます。強さは調整してもらえるので、初めての方は60分コースから試すのがおすすめです。",
+},
+{
+q: "このランキングの順位はどうやって決めていますか？",
+a: "全国ランキングの4位以降と同じ基準（スコア＝口コミの平均評価 × log₁₀（口コミ件数））で、神戸の掲載店だけを抜き出して並べています。1〜3位の玄人のおすすめ枠（横浜3店）はこのページには含まれていません。評価・口コミ件数は2026年12月10日〜18日時点の調査に基づき、推定値で補うことはしていません。",
+},
+{
+q: "営業時間や料金はどこで確認できますか？",
+a: "変動するため、このページでは確認できた店舗のみ掲載し、不明な項目は載せていません。来店前に各店の公式サイトや予約ページで最新の営業時間・料金をご確認ください。",
+},
+];
+const kobeTitle = `神戸のタイマッサージおすすめランキング（${y}年${Number(m)}月版）口コミで選ぶおすすめ${kobe.length}店`;
+const kobeDesc = `神戸でタイマッサージを受けるならどこがいい？三宮・元町・深江など人気エリアの${kobe.length}店を、ホットペッパービューティーとGoogle口コミの評価・件数で比較してランキング形式で紹介します。`;
+const kobeLd = [
+{"@context":"https://schema.org","@type":"ItemList",name:"神戸のタイマッサージおすすめランキング",itemListOrder:"https://schema.org/ItemListOrderDescending",numberOfItems:kobe.length,itemListElement:kobe.map((s,i)=>({"@type":"ListItem",position:i+1,name:s.name,url:`${SITE}/kobe/#shop-${i+1}`}))},
+{"@context":"https://schema.org","@type":"FAQPage",mainEntity:kobeFaqs.map((f)=>({"@type":"Question",name:f.q,acceptedAnswer:{"@type":"Answer",text:f.a}}))},
+{"@context":"https://schema.org","@type":"BreadcrumbList",itemListElement:[{"@type":"ListItem",position:1,name:"全国タイマッサージおすすめランキング",item:`${SITE}/`},{"@type":"ListItem",position:2,name:"神戸のタイマッサージおすすめランキング",item:`${SITE}/kobe/`}]},
+];
+const kobeHtml = `<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<title>${esc(kobeTitle)}</title>
+<meta name="description" content="${esc(kobeDesc)}" />
+<link rel="canonical" href="${SITE}/kobe/" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="${esc(kobeTitle)}" />
+<meta property="og:description" content="${esc(kobeDesc)}" />
+<meta property="og:url" content="${SITE}/kobe/" />
+<meta property="og:image" content="${SITE}/images/hero.webp" />
+<meta property="og:site_name" content="全国タイマッサージおすすめランキング" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="icon" href="/favicon.ico" sizes="48x48" />
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+<link rel="manifest" href="/site.webmanifest" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@600;800&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap" rel="stylesheet" />
+${kobeLd.map((o)=>`<script type="application/ld+json">${JSON.stringify(o)}</script>`).join("\n")}
+<style>
+:root{--bg:#fbfcf9;--surface:#fff;--surface-2:#eef4ef;--ink:#17352d;--ink-soft:#49635a;--line:#d8e2da;--teal:#0d5c48;--teal-deep:#093f31;--gold:#b8860b;--gold-soft:#f6ecd2;--shadow:0 10px 30px rgba(13,60,46,.10);--radius:18px}
+@media(prefers-color-scheme:dark){:root{--bg:#0a1f19;--surface:#10281f;--surface-2:#16352a;--ink:#e9f2ec;--ink-soft:#a9c2b6;--line:#24473a;--teal:#2f9a7c;--teal-deep:#071a14;--gold:#d9a521;--gold-soft:#2c2a18;--shadow:0 10px 30px rgba(0,0,0,.45)}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Zen Kaku Gothic New","Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif;line-height:1.8;-webkit-font-smoothing:antialiased}
+.wrap{max-width:880px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:"Shippori Mincho B1","Hiragino Mincho ProN",serif;line-height:1.4}
+a{color:var(--teal)}
+.hero{background:linear-gradient(160deg,var(--teal-deep),var(--teal) 130%);color:#f4efe2;padding:44px 0 36px}
+.hero h1{margin:.2em 0 .4em;font-size:clamp(1.5rem,4.5vw,2.2rem)}
+.hero p{margin:0;color:#dcebe2}
+.crumbs{font-size:.85rem;margin-bottom:8px}
+.crumbs a{color:#bfe0d2}
+.updated{font-size:.85rem;color:#bfe0d2;margin-top:10px}
+main{padding:28px 0 8px}
+.shop{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:22px;margin:18px 0}
+.shop-head{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.rank{font-weight:900;font-size:1.15rem;color:var(--gold)}
+.badge{background:var(--gold-soft);color:var(--gold);border:1px solid var(--gold);border-radius:999px;padding:0 10px;font-size:.8rem;font-weight:700}
+.area{color:var(--ink-soft);font-size:.9rem}
+.shop h3{margin:.3em 0;font-size:1.35rem}
+.stars{color:var(--gold);letter-spacing:2px}
+.rating{margin:.2em 0;color:var(--ink-soft)}
+.dual-ratings{font-size:.92rem;color:var(--ink-soft);margin:.2em 0}
+.review-quotes{display:grid;gap:8px;margin:12px 0}
+.review-quotes blockquote{margin:0;background:var(--surface-2,#f6f1e7);border-left:4px solid var(--gold);border-radius:8px;padding:10px 14px;font-size:.94rem}
+.review-quotes cite{display:block;margin-top:4px;font-style:normal;font-size:.8rem;color:var(--ink-soft)}
+dl{margin:12px 0}
+dl div{display:flex;gap:14px;padding:6px 0;border-top:1px dashed var(--line)}
+dt{flex:0 0 5.5em;font-weight:700;color:var(--ink-soft)}
+dd{margin:0}
+.official{display:inline-block;background:var(--teal);color:#fff;text-decoration:none;font-weight:700;border-radius:999px;padding:8px 18px}
+section{margin:36px 0}
+.faq details{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin:10px 0}
+.faq summary{font-weight:700;cursor:pointer}
+.note{background:var(--surface-2);border-radius:14px;padding:16px 20px;font-size:.92rem}
+footer{border-top:1px solid var(--line);margin-top:44px;padding:24px 0 40px;color:var(--ink-soft);font-size:.9rem}
+.toc{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px 22px}
+.toc ol{margin:.4em 0;padding-left:1.4em}
+</style>
+</head>
+<body>
+<header class="hero">
+<div class="wrap">
+<nav class="crumbs" aria-label="パンくずリスト"><a href="/">全国タイマッサージおすすめランキング</a> ＞ 神戸</nav>
+<h1>神戸のタイマッサージおすすめランキング</h1>
+<p>三宮・元町・深江で本格タイ古式マッサージを受けられる人気店を、ホットペッパービューティーとGoogle口コミの評価・件数で比較しました。口コミ530件超の認定セラピスト在籍店から、深夜0時まで営業する三宮の店まで${kobe.length}店を紹介します。</p>
+<p class="updated">最終更新：${y}年${Number(m)}月${Number(today.split("-")[2])}日（評価・口コミ件数は2026年12月10日〜18日時点の調査）</p>
+</div>
+</header>
+<main class="wrap">
+<div class="toc">
+<b>神戸タイマッサージ ランキング早見表</b>
+<ol>
+${kobe.map((s, i) => ` <li><a href="#shop-${i + 1}">${esc(s.name)}</a>（${esc(s.area)}${s.rating != null ? `・評価${s.rating}／口コミ${Number(s.reviews).toLocaleString()}件` : ""}）</li>`).join("\n")}
+</ol>
+</div>
+<section aria-label="ランキング">
+<h2>神戸タイマッサージ おすすめランキング</h2>
+${kobe.map(shopCard).join("\n")}
+</section>
+<section>
+<h2>神戸でタイマッサージ店を選ぶポイント</h2>
+<h3>エリアで選ぶ：三宮・元町</h3>
+<p>三宮は乗り換えや買い物のついで、元町は観光や商店街散策の前後に寄りやすいエリアです。深江は地元で通いやすい店があります。</p>
+<h3>営業時間で選ぶ：深夜0時まで開いているお店も</h3>
+<p>神戸には深夜0時まで営業する三宮の店があり、仕事帰りや飲み会の後でも利用できます。遅い時間に行きたい方は、営業時間の欄をチェックしてから予約するのがおすすめです。</p>
+<h3>口コミ評価と件数をあわせて見る</h3>
+<p>評価が高いだけでなく、口コミの件数が多いお店ほど安定した満足度が期待できます。このページでは評価と件数を両方明記しているので、バランスを見て選んでください。</p>
+</section>
+<section class="faq">
+<h2>神戸のタイマッサージ よくある質問</h2>
+${kobeFaqs.map((f) => ` <details><summary>${esc(f.q)}</summary><p>${esc(f.a)}</p></details>`).join("\n")}
+</section>
+<section>
+<h2>選定者プロフィール</h2>
+<p><strong>タイマッサージ歴30年の玄人が選ぶランキングです。</strong>20歳の頃から全国のタイマッサージ店に通い続け、これまでに約400店舗を経験。技術・力加減・接客・店内の雰囲気を実際に受けて確かめてきた玄人が、特におすすめしたい3店を「玄人のおすすめ」として1〜3位に固定掲載しています。</p>
+<h2>ランキングの集計方法</h2>
+<div class="note">
+<p>このページは、全国ランキングの4位以降と同じ基準（スコア＝口コミの平均評価 × log₁₀（口コミ件数））で神戸の掲載店だけを抜き出したものです。全国1〜3位の玄人のおすすめ枠（タイマッサージ横浜・出張マッサージ横浜・タイマッサージ横浜駅 Wellness Lounge）は含まれていません。評価・口コミ件数は2026年12月10日〜18日時点の調査に基づき、ホットペッパービューティーとGoogle口コミの両方を表示し、掲載がない場合・集計確認中の場合はその旨を明記しています。推定値で補うことはしていません。料金・営業時間は変更される場合があるので、予約前に公式サイトでご確認ください。</p>
+</div>
+<p>他のエリアなら<a href="/yokohama/">横浜のタイマッサージおすすめランキング</a>・<a href="/tokyo/">東京のタイマッサージおすすめランキング</a>・<a href="/osaka/">大阪のタイマッサージおすすめランキング</a>・<a href="/nagoya/">名古屋のタイマッサージおすすめランキング</a>・<a href="/fukuoka/">福岡のタイマッサージおすすめランキング</a>・<a href="/kyoto/">京都のタイマッサージおすすめランキング</a>・<a href="/sapporo/">札幌のタイマッサージおすすめランキング</a>、全国で探すなら<a href="/">全国タイマッサージおすすめランキング</a>もどうぞ。</p>
+</section>
+</main>
+<footer>
+<div class="wrap">
+<p><a href="/">全国タイマッサージおすすめランキング</a>｜<a href="/yokohama/">横浜のタイマッサージおすすめランキング</a>｜<a href="/tokyo/">東京のタイマッサージおすすめランキング</a>｜<a href="/osaka/">大阪のタイマッサージおすすめランキング</a>｜<a href="/nagoya/">名古屋のタイマッサージおすすめランキング</a>｜<a href="/fukuoka/">福岡のタイマッサージおすすめランキング</a>｜<a href="/kyoto/">京都のタイマッサージおすすめランキング</a>｜<a href="/sapporo/">札幌のタイマッサージおすすめランキング</a>｜<a href="/kobe/">神戸のタイマッサージおすすめランキング</a>｜<a href="/about/">運営者情報</a></p>
+<p>掲載情報は各店舗の公式サイトおよび口コミサイトをもとに編集しています。</p>
+</div>
+</footer>
+</body>
+</html>
+`;
+mkdirSync(join(root, "kobe"), { recursive: true });
+writeFileSync(join(root, "kobe/index.html"), kobeHtml);
+
 
 
 
@@ -1062,7 +1370,7 @@ a{color:var(--teal)}
 <p>掲載内容に関するお問い合わせは、<a href="mailto:thai.massage.ranking@gmail.com">thai.massage.ranking@gmail.com</a> までご連絡ください。掲載店舗の情報修正のご依頼もこちらで受け付けています。</p>
 </div></main>
 <footer><div class="wrap">
-<p><a href="/">全国タイマッサージおすすめランキング</a>｜<a href="/yokohama/">横浜のタイマッサージおすすめランキング</a>｜<a href="/tokyo/">東京のタイマッサージおすすめランキング</a>｜<a href="/osaka/">大阪のタイマッサージおすすめランキング</a>｜<a href="/nagoya/">名古屋のタイマッサージおすすめランキング</a>｜<a href="/fukuoka/">福岡のタイマッサージおすすめランキング</a>｜<a href="/kyoto/">京都のタイマッサージおすすめランキング</a>｜<a href="/about/">運営者情報</a></p>
+<p><a href="/">全国タイマッサージおすすめランキング</a>｜<a href="/yokohama/">横浜のタイマッサージおすすめランキング</a>｜<a href="/tokyo/">東京のタイマッサージおすすめランキング</a>｜<a href="/osaka/">大阪のタイマッサージおすすめランキング</a>｜<a href="/nagoya/">名古屋のタイマッサージおすすめランキング</a>｜<a href="/fukuoka/">福岡のタイマッサージおすすめランキング</a>｜<a href="/kyoto/">京都のタイマッサージおすすめランキング</a>｜<a href="/sapporo/">札幌のタイマッサージおすすめランキング</a>｜<a href="/kobe/">神戸のタイマッサージおすすめランキング</a>｜<a href="/about/">運営者情報</a></p>
 <p>掲載情報は各店舗の公式サイトおよび口コミサイトをもとに編集しています。</p>
 </div></footer>
 </body>
@@ -1165,6 +1473,8 @@ const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
 <url><loc>${SITE}/nagoya/</loc><lastmod>${today}</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
 <url><loc>${SITE}/fukuoka/</loc><lastmod>${today}</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
 <url><loc>${SITE}/kyoto/</loc><lastmod>${today}</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+<url><loc>${SITE}/sapporo/</loc><lastmod>${today}</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+<url><loc>${SITE}/kobe/</loc><lastmod>${today}</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
 </urlset>
 `;
 writeFileSync(join(root, "sitemap.xml"), sitemap);
@@ -1174,4 +1484,4 @@ join(root, "robots.txt"),
 `User-agent: *\nAllow: /\nDisallow: /admin/\n\nSitemap: ${SITE}/sitemap.xml\n`
 );
 
-console.log(`generated yokohama/index.html (${yokohama.length} shops), tokyo/index.html (${tokyo.length} shops), osaka/index.html (${osaka.length} shops), nagoya/index.html (${nagoya.length} shops), fukuoka/index.html (${fukuoka.length} shops), kyoto/index.html (${kyoto.length} shops), sitemap.xml, robots.txt`);
+console.log(`generated yokohama/index.html (${yokohama.length} shops), tokyo/index.html (${tokyo.length} shops), osaka/index.html (${osaka.length} shops), nagoya/index.html (${nagoya.length} shops), fukuoka/index.html (${fukuoka.length} shops), kyoto/index.html (${kyoto.length} shops), sapporo/index.html (${sapporo.length} shops), kobe/index.html (${kobe.length} shops), sitemap.xml, robots.txt`);
