@@ -38,10 +38,12 @@ collections:
                 widget: "select"
                 options:
                   - { label: "北海道", value: "hokkaido" }
+                  - { label: "東北", value: "tohoku" }
                   - { label: "関東（神奈川以外）", value: "kanto" }
                   - { label: "神奈川・横浜", value: "kanagawa" }
                   - { label: "中部", value: "chubu" }
                   - { label: "近畿", value: "kansai" }
+                  - { label: "中国", value: "chugoku" }
                   - { label: "九州", value: "kyushu" }
               - { name: "area", label: "エリア表示（例：神奈川・横浜駅西口）", widget: "string" }
               - { name: "rating", label: "評価（例：4.9。集計なしは空欄）", widget: "number", value_type: "float", step: 0.01, required: false }
