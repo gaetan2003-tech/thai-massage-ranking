@@ -1,0 +1,93 @@
+<!doctype html><html lang=ja><meta charset=utf-8><meta name=referrer content=no-referrer><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src https://api.github.com; base-uri 'none'; form-action 'none'"><meta name=viewport content="width=device-width,initial-scale=1"><meta name=robots content=noindex><meta name=description content="全国タイマッサージランキング 店舗情報の編集と公開"><title>店舗管理｜全国タイマッサージランキング</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f6f5;color:#163936;font:14px/1.6 "Yu Gothic UI",sans-serif}header{background:#103c37;color:white}header div,main{max-width:1130px;margin:auto;padding:20px 4%}header div,.row,nav{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}header b{font-size:16px}small{color:#627673}header small{color:#c5e4db}h1{font-size:27px;margin:10px 0}button,input,select,textarea{font:inherit;color:inherit;padding:10px 13px;background:white;border:1px solid #cedbd7;border-radius:9px;max-width:100%}button{cursor:pointer;font-weight:bold}button:disabled{opacity:.5;cursor:default}button:hover{background:#e6f1ed}.green{background:#096b58;color:white;border-color:transparent}.green:hover{background:#095145}section,aside{background:white;border:1px solid #dfe8e4;border-radius:15px;margin:18px 0;overflow:hidden}aside{padding:14px 20px;color:#536965}nav{padding:16px}#search{flex:1;min-width:155px}.item{display:grid;grid-template-columns:60px 3fr 1.4fr 1fr 1fr 65px;align-items:center;gap:12px;padding:14px 18px;border-top:1px solid #e6ece9;overflow-wrap:anywhere}.head{background:#edf3f0;color:#516864;font-size:12px}.pin{color:#926009;background:#fff4d9;text-align:center;border-radius:6px}.item small{display:block}.item button{padding:6px}dialog{width:min(730px,96%);max-height:94dvh;border:0;border-radius:16px;color:inherit;padding:0}dialog::backdrop{background:#102f2db0}form{padding:20px}h2{margin:0;font-size:20px}.fields{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:15px 0}.wide{grid-column:1/-1}label{min-width:0;font-weight:bold}label>*{width:100%;font-weight:400;display:block}footer{position:sticky;bottom:0;background:white;padding:12px 0}#status{color:#99600c}em{font-style:normal;color:#a47316}p{margin:6px 0}
+@media(max-width:730px){.head{display:none}.item:not(.head){grid-template-columns:45px 1fr 1fr 48px;gap:6px;padding:12px;font-size:13px}.item b{grid-column:2/4}.item .area{grid-column:2/4}.item .hp{grid-column:2}.item button{grid-column:4;grid-row:1/3}.fields{grid-template-columns:1fr}nav{gap:6px;padding:10px}input,select,textarea{font-size:16px}header b{font-size:14px}}
+</style>
+<header><div><b>♛　全国タイマッサージランキング</b><small>店舗管理　 /　 GitHub</small></div></header>
+<main><aside id=gate><h1>店舗管理</h1><p>編集にはランキングサイトの書き込み権限が必要です。</p><button id=login class=green>GitHubでログイン</button><p id=msg role=status></p><a href="/admin/">従来の管理画面</a></aside><div id=panel hidden><div class=row><h1>店舗管理</h1><div><button id=read>ログアウト</button>  <button id=save class=green>保存して公開</button></div></div>
+<aside><b id=summary></b>　<span id=status role=status></span><br><small id=origin></small><p>1〜3位は固定です。「一覧に反映」で編集を続けられます。「保存して公開」でGitHubに保存し、サイトの更新を開始します。新エリアのページ作成は別作業です。</p></aside>
+<section><nav><input type=search id=search aria-label=店舗検索 placeholder="店名・エリア・住所を検索"><select id=filter aria-label=都道府県></select><span id=count></span><button class=green id=add>＋ 店舗追加</button></nav>
+<div class="item head"><span>順位</span><span>店舗名・営業時間</span><span>エリア</span><span>ホットペッパー</span><span>Google</span><span>操作</span></div><div id=list></div></section></div></main>
+<dialog id=modal><form id=editor><h2 id=heading></h2><p>評価・件数は確認した数値のみ入力。紹介文やエリア別おすすめ内の数値は自動更新されません。</p><div class=fields id=fields></div><footer class=row><button type=button id=cancel>キャンセル</button><button class=green>一覧に反映</button></footer></form></dialog>
+
+<script>'use strict';(()=>{
+const $=id=>document.getElementById(id), node=(tag,t='',c='')=>{let a=document.createElement(tag);a.textContent=t;a.className=c;return a};
+let data,dirty=false,originName="",current;
+const pref=x=>x.area.split(/[・ 　]/)[0],shops=()=>data.shops;
+function draw(){$("save").disabled=!dirty;
+let filters=[...new Set(shops().map(pref))].sort((a,b)=>a.localeCompare(b,'ja')),old=$('filter').value;
+$('filter').replaceChildren(new Option('全都道府県',''),...filters.map(t=>new Option(t,t)));if(filters.includes(old))$('filter').value=old;
+$('summary').textContent=shops().length+' 店舗　 /　 '+filters.length+' 都道府県';$('origin').textContent=originName;
+$('status').textContent=dirty?'未公開の変更があります':'';
+let q=$('search').value.trim().toLowerCase(),box=$('list');box.replaceChildren();
+for(let x of [...shops()].sort((a,b)=>a.rank-b.rank)){
+if(($('filter').value&&pref(x)!=$('filter').value)||![x.name,x.en,x.area,x.address].join(' ').toLowerCase().includes(q))continue;
+let r=node('div','','item'),b=node('b',x.name),btn=node('button','編集');b.append(node('small',x.hours||''));btn.onclick=()=>edit(x);
+function score(k,l){let v=x[k+'Rating'],n=x[k+'Reviews'],s=node('span','',''+k);s.append(node('em',v==null?'—':'★ '+v),node('small',l+' '+(n==null?'—':n+'件')));return s}
+r.append(node('span',x.rank+'位',x.rank<=3?'pin':''),b,node('span',x.area,'area'),score('hp','HPB'),score('google','Google'),btn);box.append(r)}
+$('count').textContent=box.childElementCount+'件';if(!box.childElementCount)box.append(node('aside','該当する店舗がありません。'))
+}
+const schema={name:'店舗名',en:'別表記・読み',area:'エリア（例 東京・新宿）',region:'地域コード',address:'住所',hours:'営業時間',price:'料金',source:'代表評価の出典',hpRating:'ホットペッパー評価',hpReviews:'口コミ件数（HPB）',googleRating:'Google評価',googleReviews:'口コミ件数（Google）',hpNote:'HPB補足',googleNote:'Google補足',url:'店舗URL',mapUrl:'地図URL',hpUrl:'ホットペッパーURL',point:'紹介文'};
+function edit(x){
+current=x;$('heading').textContent=x?x.rank+'位　店舗編集':'店舗追加（末尾に追加）';$('fields').replaceChildren();
+for(let [k,t] of Object.entries(schema)){
+let l=node('label',t,['address','price','point'].includes(k)?'wide':''),i=node(k==='point'?'textarea':['source','region'].includes(k)?'select':'input');i.name=k;
+if(i.tagName==='SELECT'){i.add(new Option('選択してください',''));for(let v of new Set(shops().map(s=>s[k].trim())))i.add(new Option(v.trim(),v))}
+if(/Rating|Reviews/.test(k)){i.type='number';i.min=0;i.step=k.endsWith('Rating')?'0.01':'1';i.max=k.endsWith('Rating')?5:99999999}
+if(/url$/i.test(k)){i.type='url';i.pattern='https://.+'}
+if(k==='point')i.rows=5;i.required=['name','area','region','source'].includes(k);i.value=k==='source'?(x?.source??'').trim():x?.[k]??'';if(k==='name'&&x?.rank<=3)i.readOnly=true;l.append(i);$('fields').append(l)}
+$('modal').showModal();$('modal').scrollTop=0}
+$('editor').onsubmit=e=>{e.preventDefault();let y=current?{...current}:{rank:shops().length+1,featured:false,quotes:[],placeLabel:''};
+for(let [k,v] of new FormData(e.target)){if(v===(k==='source'?(y.source??'').trim():String(y[k]??'')))continue;v=v.trim();if(/[<>"\x60\\]/.test(v))return alert("タグ・二重引用符・バックスラッシュ・バッククォートは使用できません");if(!v)delete y[k];else y[k]=/Rating|Reviews/.test(k)?Number(v):v}
+if(!y.name||!y.area)return alert('店舗名とエリアを入力してください');
+let key=y.source.includes('Google')?'google':'hp';
+if(!current||y.source!==current.source||['Rating','Reviews'].some(z=>y[key+z]!==current[key+z])){
+if(y[key+'Rating']==null||y[key+'Reviews']==null)return alert('代表評価の出典に対応する評価と件数が必要です');y.rating=y[key+'Rating'];y.reviews=y[key+'Reviews']}
+if(!current&&shops().some(x=>x.name===y.name&&x.area===y.area))return alert('同じ店名とエリアが登録済みです');if(current)shops()[shops().indexOf(current)]=y;else shops().push(y);dirty=true;$('modal').close();resetView()};
+function resetView(){$('search').value=$('filter').value='';draw()}
+$('cancel').onclick=()=>$('modal').close();$('add').onclick=()=>edit(null);$('search').oninput=$('filter').onchange=draw;
+const auth='https://sveltia-cms-auth.gaetan2003.workers.dev',api='https://api.github.com/repos/gaetan2003-tech/thai-massage-ranking',path='/contents/data/shops.json';
+let token='',popup,sha,original,busy=false;
+if(window.self!==window.top||location.origin!=='https://thai-massage-ranking.com'){$('login').disabled=true;$('msg').textContent='本番サイトで開いてください';return}
+const msg=t=>$('msg').textContent=t;
+$('login').onclick=()=>{
+ popup=window.open(auth+'/auth?provider=github&site_id=thai-massage-ranking.com&scope=public_repo','_blank','popup,width=640,height=750');
+ msg(popup?'GitHubで認証してください。認証画面を閉じた場合はもう一度ログインしてください。':'ポップアップを許可して再度お試しください。')
+};
+async function request(url,body){
+ const r=await fetch(api+url,{method:body?'PUT':'GET',cache:'no-store',redirect:'error',headers:{Authorization:'Bearer '+token,Accept:'application/vnd.github+json',...(body?{'Content-Type':'application/json'}:{})},body:body?JSON.stringify(body):undefined});
+ if(!r.ok)throw Error(({401:'認証期限が切れました。',403:'書き込み権限またはAPIの利用制限を確認してください。',409:'他の変更が先に保存されました。再読み込みし、変更をやり直してください。',422:'GitHubが更新を受け付けませんでした。'})[r.status]||'GitHubへの接続に失敗しました（'+r.status+'）');return r.json()
+}
+window.addEventListener('message',async e=>{
+ if(!popup||e.source!==popup||e.origin!==auth||typeof e.data!=='string')return;
+ if(e.data==='authorizing:github'){popup.postMessage(e.data,auth);return}
+ if(!e.data.startsWith('authorization:github:'))return;
+ popup.close();popup=null;$('login').disabled=true;
+ try{
+ const pre='authorization:github:success:';
+ if(!e.data.startsWith(pre))throw Error('ログインできませんでした。');
+ token=JSON.parse(e.data.slice(pre.length)).token;if(!token)throw Error('認証をやり直してください。');
+ msg('最新の店舗情報を取得しています…');
+ if(!(await request('')).permissions?.push)throw Error('このアカウントには編集権限がありません。');
+ const file=await request(path+'?ref=main');
+ data=JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(file.content),c=>c.charCodeAt(0))));
+ if(!Array.isArray(data.areaBest)||!Array.isArray(data.shops)||data.shops.length<3||[...shops()].sort((a,b)=>a.rank-b.rank).some((x,i)=>x.rank!==i+1||!x.name||!x.area||!x.source||!x.region))throw Error('店舗データを読み込めません。従来の管理画面で確認してください。');
+ sha=file.sha;original=structuredClone(data);originName='GitHub 最新取得時点　'+sha.slice(0,7);draw();$('gate').hidden=true;$('panel').hidden=false
+ }catch(err){token='';msg(err.message)}finally{$('login').disabled=false}
+});
+$('read').onclick=()=>{if(!dirty||confirm('未保存の変更を破棄して管理画面からログアウトしますか？')){token='';dirty=false;location.reload()}};
+$('save').onclick=async()=>{
+ if(!dirty||busy)return;
+ const changes=shops().filter((x,i)=>JSON.stringify(x)!==JSON.stringify(original.shops[i]));
+ if(!changes.length){dirty=false;draw();return}
+ if(!confirm('以下の'+changes.length+'店舗を本番に反映しますか？\n'+changes.map(x=>x.rank+'位 '+x.name).join('\n')))return;
+ busy=true;$('panel').inert=true;$('status').textContent='保存中…';
+ try{
+ const bytes=new TextEncoder().encode(JSON.stringify(data,null,2)+'\n');let raw='';for(const c of bytes)raw+=String.fromCharCode(c);
+ const result=await request(path,{message:'店舗情報を更新（'+changes.length+'店舗）',content:btoa(raw),branch:'main',sha});
+ sha=result.content.sha;original=structuredClone(data);dirty=false;originName='GitHub 保存済み　'+sha.slice(0,7);draw();$('status').textContent='保存しました。公開反映には時間がかかります。';
+ }catch(err){$('status').textContent='保存を確認できません。'+err.message}
+ finally{busy=false;$('panel').inert=false}
+};
+window.onbeforeunload=e=>{if(dirty){e.preventDefault();e.returnValue=''}};
+})();</script></html>
