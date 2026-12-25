@@ -13,7 +13,7 @@ const shops = data.shops;
 // data/shops.json の並び順は管理画面の保存で変わることがあるため、
 // 横浜ページは必ず rank（順位）順に並べ替える。
 const yokohama = shops
-.filter((s) => s.region === "kanagawa")
+.filter((s) => /^(神奈川県)?横浜市/.test(s.address || ""))
 .sort((a, b) => (a.rank ?? 999) - (b.rank ?? 999));
 const tokyo = shops
 .filter((s) => (s.area ?? "").startsWith("東京"))
@@ -209,7 +209,7 @@ ${s.address? `<div><dt>住所</dt><dd>${esc(s.address)}</dd></div>`: ""}
 ${s.hours? `<div><dt>営業時間</dt><dd>${esc(s.hours)}</dd></div>`: ""}
 ${s.price? `<div><dt>料金目安</dt><dd>${esc(s.price)}</dd></div>`: ""}
 </dl>
-${s.url? `<p><a class="official" href="${esc(s.url)}" rel="noopener" target="_blank">${esc(s.name)}の公式サイト・予約はこちら</a></p>`: ""}
+${s.url? `<p><a class="official" href="${esc(s.url)}" rel="noopener" target="_blank">${esc(s.name)}の店舗情報・予約はこちら</a></p>`: ""}
 ${s.mapUrl? `<p><a class="official" href="${esc(s.mapUrl)}" rel="noopener" target="_blank">${esc(s.name)}のGoogleマップ・口コミはこちら</a></p>`: ""}
 </article>`;
 }
@@ -225,7 +225,7 @@ a: "大丈夫です。タイ古式マッサージは服を着たまま受けら�
 },
 {
 q: "横浜のタイマッサージの相場はどれくらいですか？",
-a: "お店によりますが、60分で6,000円〜11,000円程度が目安です。完全個室や深夜営業のお店はやや高め、チェーン店は比較的リーズナブルな傾向があります。各店舗の料金目安はランキング内の店舗情報に記載しています。",
+a: "関内のファーサイは60分5,500円、横浜駅のASIESTAは60分7,700円です。出張サービスは交通費や追加料金の有無も確認しましょう。",
 },
 {
 q: "深夜でも受けられるタイマッサージはありますか？",
@@ -280,6 +280,8 @@ const html = `<!doctype html>
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(description)}" />
 <link rel="canonical" href="${SITE}/yokohama/" />
+<link rel="alternate" hreflang="ja" href="${SITE}/yokohama/">
+<link rel="alternate" hreflang="en" href="${SITE}/en/yokohama/">
 <meta property="og:type" content="article" />
 <meta property="og:title" content="${esc(title)}" />
 <meta property="og:description" content="${esc(description)}" />
@@ -350,9 +352,11 @@ ${sideDecorCss}${likeBtnCss}
 </header>
 <main class="wrap">
 <div class="toc">
-<b>横浜タイマッサージ ランキング早見表</b>
+<a href="/en/yokohama/" lang="en">English · Thai massage in Yokohama →</a>
+<h2>横浜のタイ古式マッサージ 料金・営業時間早見表</h2>
+<p>来店型と出張型を分けて比較できます。時間の異なるコースは換算していません。</p>
 <ol>
-${yokohama.map((s, i) => ` <li><a href="#shop-${i + 1}">${esc(s.name)}</a>（${esc(s.area)}${s.rating!= null? `・評価${s.rating}／口コミ${Number(s.reviews).toLocaleString()}件`: ""}）</li>`).join("\n")}
+${yokohama.map((s,i)=>`<li style="padding:10px 0;border-bottom:1px solid #ddd"><a href="#shop-${i+1}">${esc(s.name)}</a><br>${esc(s.area.includes("出張")?"出張・横浜市内":"来店・"+s.area.replace("神奈川・",""))} ｜ ${esc(s.hours||"時間要確認")}<br><strong>${esc(s.price||"料金要確認")}</strong><br><small>${esc(s.source)}　${esc(s.rating)}（${esc(s.reviews)}件）</small></li>`).join("")}
 </ol>
 </div>
 
@@ -362,7 +366,7 @@ ${yokohama.map(shopCard).join("\n")}
 </section>
 
 <section>
-<h2>横浜でタイマッサージ店を選ぶポイント</h2>
+<h2>横浜でタイマッサージ店を選ぶポイント</h2><p><a href="/guide/60-or-90/">60分と90分、どちらを選ぶ？ 差額と所要時間を比べる</a></p>
 <h3>エリアで選ぶ：横浜駅・関内・馬車道</h3>
 <p>横浜駅周辺は乗り換えや買い物のついでに立ち寄りやすく、店舗数も豊富です。関内・馬車道エリアは完全個室の落ち着いたサロンが集まり、仕事帰りにゆっくり過ごしたい方に向いています。自宅やホテルから出たくない日は、出張マッサージなら移動なしで本格タイ古式を受けられます。</p>
 <h3>営業時間で選ぶ：深夜まで開いているお店も</h3>
@@ -383,7 +387,7 @@ ${faqs.map((f) => ` <details><summary>${esc(f.q)}</summary><p>${esc(f.a)}</p></d
 <div class="note">
 <p>1〜3位は玄人のおすすめ枠として、タイマッサージ横浜（馬車道本店）・出張マッサージ横浜・タイマッサージ横浜駅 Wellness Lounge の3店を固定掲載しています。4位以降はGoogleやホットペッパービューティーの口コミ評価と件数をもとに順位付けしています。出張マッサージ横浜の評価・口コミ件数はGoogle口コミ（2026年12月14日確認時点で評価4.7・口コミ29件）を掲載し、対応エリア・営業時間・料金は公式サイトの情報を掲載しています。料金・営業時間は変更される場合があるので、予約前に公式サイトでご確認ください。</p>
 </div>
-<p>他のエリアも探すなら、<a href="/tokyo/">東京のタイマッサージおすすめランキング</a>・<a href="/osaka/">大阪のタイマッサージおすすめランキング</a>・<a href="/nagoya/">名古屋のタイマッサージおすすめランキング</a>・<a href="/fukuoka/">福岡のタイマッサージおすすめランキング</a>・<a href="/kyoto/">京都のタイマッサージおすすめランキング</a>・<a href="/sapporo/">札幌のタイマッサージおすすめランキング</a>・<a href="/kobe/">神戸のタイマッサージおすすめランキング</a>・<a href="/sendai/">仙台のタイマッサージおすすめランキング</a>・<a href="/hiroshima/">広島のタイマッサージおすすめランキング</a>・<a href="/saitama/">さいたまのタイマッサージおすすめランキング</a>・<a href="/shizuoka/">静岡のタイマッサージおすすめランキング</a>・<a href="/okayama/">岡山のタイマッサージおすすめランキング</a>・<a href="/kumamoto/">熊本のタイマッサージおすすめランキング</a>・<a href="/niigata/">新潟のタイマッサージおすすめランキング</a>・<a href="/kagoshima/">鹿児島のタイマッサージおすすめランキング</a>や<a href="/">全国タイマッサージおすすめランキング</a>もどうぞ。</p>
+<p>他のエリアも探すなら、<a href="/kawasaki/">川崎</a>・<a href="/chiba/">千葉市</a>・<a href="/tokyo/">東京のタイマッサージおすすめランキング</a>・<a href="/osaka/">大阪のタイマッサージおすすめランキング</a>・<a href="/nagoya/">名古屋のタイマッサージおすすめランキング</a>・<a href="/fukuoka/">福岡のタイマッサージおすすめランキング</a>・<a href="/kyoto/">京都のタイマッサージおすすめランキング</a>・<a href="/sapporo/">札幌のタイマッサージおすすめランキング</a>・<a href="/kobe/">神戸のタイマッサージおすすめランキング</a>・<a href="/sendai/">仙台のタイマッサージおすすめランキング</a>・<a href="/hiroshima/">広島のタイマッサージおすすめランキング</a>・<a href="/saitama/">さいたまのタイマッサージおすすめランキング</a>・<a href="/shizuoka/">静岡のタイマッサージおすすめランキング</a>・<a href="/okayama/">岡山のタイマッサージおすすめランキング</a>・<a href="/kumamoto/">熊本のタイマッサージおすすめランキング</a>・<a href="/niigata/">新潟のタイマッサージおすすめランキング</a>・<a href="/kagoshima/">鹿児島のタイマッサージおすすめランキング</a>や<a href="/">全国タイマッサージおすすめランキング</a>もどうぞ。</p>
 </section>
 </main>
 <footer>
@@ -2748,18 +2752,115 @@ writeFileSync(join(root, "about/index.html"), aboutHtml);
 
 
 // ---- English page ----
+
+// City guides reuse the ranking card, fonts and mobile layout.
+function guide(path, lang, title, summary, content, links="") {
+ const styles = html.match(/<style>[\s\S]*?<\/style>/)[0];
+ const directory = join(root,path);
+ mkdirSync(directory,{recursive:true});
+ const home=lang==="ja"?'<a href="/">全国タイマッサージランキング</a>':'<a href="/en/">Thai massage in Japan</a>';
+ writeFileSync(join(directory,"index.html"),`<!doctype html>
+<html lang="${lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${esc(title)}</title><meta name="description" content="${esc(summary)}">
+<link rel="canonical" href="${SITE}/${path}/">${links}<link rel="icon" href="/favicon.svg">
+${styles}<style>body{overflow-wrap:anywhere}.shop-head{flex-wrap:wrap}.routes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:14px;margin:20px 0}.routes a{display:block;border-top:4px solid #bc9139;padding:16px;background:white;border-radius:12px;box-shadow:0 3px 14px #14362a12;text-decoration:none;color:#165748}.routes small{display:block;color:#504937;margin-top:6px}header a{color:inherit}.hero h1{margin:8px 0 16px;text-wrap:balance}.hero{padding:30px 0}.eyebrow{letter-spacing:.12em;font-size:13px;font-weight:700;color:var(--gold)}</style>
+</head><body><header class="hero"><div class="wrap"><nav class="crumbs">${home}</nav><h1>${esc(title)}</h1><p>${esc(summary)}</p></div></header>
+<main class="wrap">${content}</main><footer><div class="wrap">${home}</div></footer>${likeScript}</body></html>`);
+}
+for(const [slug,city,intro,tips] of [
+ ["kawasaki","川崎","川崎駅の東口・西口から行けるタイ古式マッサージを比較。駅の出口と最終受付を先に確認すると、移動や帰りの予定を立てやすくなります。",
+ [["西口から歩く","ラゾーナ側ならタイヴィレッジ西口店が徒歩2分。東口の同名店と予約先を取り違えないようにしましょう。"],["地下街から向かう","小川町のシリサラはアゼリア36番出口、東田町のランナーは38番出口が目印。深夜は出口の利用時間も確認を。"]]],
+ ["chiba","千葉市","千葉中央・稲毛・幕張本郷でタイ古式マッサージを探す方へ。駅近の店舗や朝から予約できる店を、利用条件の違いも含めて比較します。",
+ [["千葉中央駅の近く","チバソムは朝9時から。シスターは60分と90分の両方を掲載しています。再来限定と通常メニューを区別して選びましょう。"],["稲毛と幕張本郷","稲毛東と園生町では最寄りの交通機関が異なります。幕張本郷の予約なら、海浜幕張との駅名の違いにもご注意ください。"]]]
+]){
+ const list=shops.filter(s=>slug==="kawasaki"?/^(神奈川県)?川崎市/.test(s.address):/^(千葉県)?千葉市/.test(s.address)).sort((a,b)=>a.rank-b.rank);
+ guide(slug,"ja",`${city}のタイ古式マッサージおすすめ${list.length}店｜料金・アクセス比較`,intro,
+ `<section><h2>${city}で通いやすい店を選ぶ</h2>${tips.map(([t,p])=>`<h3>${t}</h3><p>${p}</p>`).join("")}</section>
+ <h2>料金と営業時間の早見表</h2><nav class="routes">${list.map((s,i)=>`<a href="#shop-${i+1}"><b>${i+1}　${esc(s.name)}</b><small>${esc(s.price||"料金要確認")}</small><small>${esc(s.hours||"営業時間要確認")}</small></a>`).join("")}</nav>
+ <h2>${city}のタイマッサージランキング</h2><p>全国順位から市内の店舗を抽出しています。ホットペッパービューティーの評価と件数は2026年12月25日調査。最新料金と予約条件は各店舗のリンク先でご確認ください。</p>
+ ${list.map(shopCard).join("")}
+ <p><a href="/about/">選定基準</a> ・ <a href="/yokohama/">横浜</a> ・ <a href="/tokyo/">東京</a> ・ <a href="/${slug==="chiba"?"kawasaki":"chiba"}/">${slug==="chiba"?"川崎":"千葉市"}</a></p>`);
+}
+const locations = {
+  "タイマッサージ横浜": [
+    "Thai Massage Yokohama",
+    "Bashamichi · private room",
+    "2 min from Bashamichi Station or 9 min from Kannai. YtBAY 305 & 407, 4-35 Motohamacho, Naka-ku."
+  ],
+  "出張マッサージ横浜": [
+    "Yokohama Mobile Thai Massage",
+    "Outcall only",
+    "Home or hotel visits in central Yokohama. Check your hotel’s visitor policy and confirm any travel fee before booking."
+  ],
+  "タイマッサージ横浜駅 Wellness Lounge": [
+    "Wellness Lounge",
+    "Yokohama Station · private room",
+    "10 min from the west exit. East Side 803, 1-6-2 Sengencho, Nishi-ku."
+  ],
+  "ASIESTA 横浜店": [
+    "ASIESTA Yokohama",
+    "Yokohama Station",
+    "5 min from Yokohama Station. 9F, 2-12-5 Minamisaiwai, Nishi-ku. Choose the Thai massage menu when booking."
+  ],
+  "タイ古式マッサージ ファーサイ 関内": [
+    "Faahsai",
+    "Kannai",
+    "Near Kannai Station. Hagoromo Building 3F, 3-63 Hagoromocho, Naka-ku."
+  ],
+  "横浜マッサージ Bloomii 横浜関内店": [
+    "Bloomii",
+    "Kannai area · private room",
+    "L-Flat 201, 2-26-3 Eirakucho, Minami-ku. Check the map before leaving the station."
+  ]
+};
+
+const priceEN = s => (s.price||"Ask for price").replaceAll("出張 ","").replaceAll("タイ古式","").replaceAll("分"," min").replace(/([0-9,]+)円〜/g,"from ¥$1").replace(/([0-9,]+)円/g,"¥$1").replaceAll("／"," / ").replace("（60 minは要確認）"," (ask about 60 min)");
+const hoursEN = s => (s.hours||"Ask for hours").replace("（受付 "," (booking ").replace("）",")").replaceAll("〜","–").replaceAll("翌","next day ");
+guide("en/yokohama","en","Thai Massage in Yokohama | Prices, Stations and Opening Hours",
+"Compare Thai massage near Yokohama, Bashamichi and Kannai stations, or arrange a hotel visit. Check the session length and the last booking time before you go.",
+`<a href="/yokohama/" lang="ja">日本語で見る</a>
+<h2>Choose by location</h2>
+<p>For a short walk from the station, start with Bashamichi. For a late appointment, compare the closing time with the last available start time. A 90-minute price is for the full session.</p>
+<nav class="routes">${yokohama.map((s,i)=>`<a href="#shop-${i+1}"><b>${esc(locations[s.name]?.[0]||s.name)}</b><small>${esc(locations[s.name]?.[1]||s.area)}</small><small>${esc(priceEN(s))}</small></a>`).join("")}</nav>
+<h2>Where to book</h2><p>The first three listings are the editor’s fixed picks. The remaining shops follow the national review ranking. English-speaking staff are not guaranteed. Show the Japanese shop name or use the map to confirm the address.</p>
+${yokohama.map((s,i)=>{
+ const [name,area,address]=locations[s.name]||[s.name,s.area,s.address];
+ return `<article class="shop" id="shop-${i+1}"><div class="eyebrow">${esc(area)}</div><h3>${i+1}. ${esc(name)}</h3>
+ <p lang="ja">${esc(s.name)}</p><p>${esc(address)}</p>
+ <p><b>Hours</b>　${esc(hoursEN(s))}<br><b>Price</b>　${esc(priceEN(s))}</p>
+ <p>${s.hpRating!=null?`Hot Pepper Beauty ${esc(s.hpRating)}/5 (${esc(s.hpReviews)} reviews) · `:""}Google ${s.googleRating!=null?`${esc(s.googleRating)}/5 (${esc(s.googleReviews)} reviews)`:"pending"}</p>
+ <a class="official" href="${esc(s.featured?s.url:s.hpUrl?.replace("/review/","/")||s.url)}">Check booking options ↗</a> ${s.mapUrl?`<a href="${esc(s.mapUrl)}">Google Maps</a>`:""}</article>`
+}).join("")}
+<h2>Before you book</h2><p>Confirm the total in yen, your preferred start time and whether changing time is included. For mobile service, provide the hotel name only to the booking desk and confirm where to meet.</p>`,
+`<link rel="alternate" hreflang="ja" href="${SITE}/yokohama/"><link rel="alternate" hreflang="en" href="${SITE}/en/yokohama/">`);
+
+guide("guide/60-or-90","ja","タイ古式マッサージは60分と90分、どちらを選ぶ？",
+"初めての店で迷ったら、次の予定までの時間と、30分延ばすときの差額を見てみましょう。横浜・川崎・千葉市の実際のメニューで比較します。",
+`<section><h2>予定から逆算してみる</h2>
+<p>例えば、14時に予約し、15時30分に駅で待ち合わせるとします。90分コースでは施術だけで待ち合わせ時刻です。60分なら残りは30分。受付・着替え・支払い・駅までの移動がその時間に収まるか、お店に確認しましょう。</p>
+<p>一方、午後を空けていて、重点的に受けたい箇所が複数ある日は、90分でどのように時間を配分できるか聞いてみてください。長さだけでは施術内容は決まりません。</p></section>
+<section><h2>30分追加するといくら変わる？</h2>
+<p>2026年12月25日にホットペッパービューティーの通常メニューを確認した3店の例です。初回クーポンと再来限定料金は含めていません。</p>
+<nav class="routes"><a href="https://beauty.hotpepper.jp/kr/slnH000359016/coupon/">横浜・関内　ファーサイ<small>60分 5,500円 → 90分 7,500円</small>差額 2,000円</a>
+<a href="https://beauty.hotpepper.jp/kr/slnH000813727/coupon/">川崎　シリサラ<small>60分 5,500円 → 90分 8,000円</small>差額 2,500円</a>
+<a href="https://beauty.hotpepper.jp/kr/slnH000295801/coupon/">千葉中央　シスター<small>60分 3,800円 → 90分 6,000円</small>差額 2,200円</a></nav>
+<p>関内と川崎の例では60分は同額でも、90分では500円の差が出ます。予約後の延長料金がこの差額と同じとは限りません。長めを希望するなら最初から90分で取った場合の総額を確認しましょう。</p></section>
+<section><h2>予約前に聞いておくと便利なこと</h2>
+<p>「15時半に駅に着きたいのですが、14時から60分のコースで間に合いますか。足湯や着替えはコース時間に含まれますか」と伝えると、退店の目安まで確認できます。</p>
+<p>エリアで比較する　<a href="/yokohama/">横浜</a> ・ <a href="/kawasaki/">川崎</a> ・ <a href="/chiba/">千葉市</a></p><a href="/guide/">初めての方向けガイドに戻る</a></section>`);
+
 const enTop = [...shops].sort((a,b)=>(a.rank??999)-(b.rank??999)).slice(0,10);
 const enCards = enTop.map((s,i)=>`
 <article class="shop">
-<div class="shop-head"><span class="rank">${i===0?"🥇":i===1?"🥈":i===2?"🥉":""} #${i+1}</span>${s.featured?'<span class="badge">Expert Pick</span>':""}<span class="area">${esc(s.area)}</span><button type="button" class="like-btn" data-shop="${esc(s.name)}" aria-pressed="false" aria-label="Like ${esc(s.name)}" title="Like (saved on this device)"><span class="heart" aria-hidden="true">♡</span>Like</button></div>
-<h3>${esc(s.name)}</h3>
+<div class="shop-head"><span class="rank">${i===0?"🥇":i===1?"🥈":i===2?"🥉":""} #${i+1}</span>${s.featured?'<span class="badge">Expert Pick</span>':""}<span class="area">${esc((locations[s.name]?.[1]) || s.area)}</span><button type="button" class="like-btn" data-shop="${esc(s.name)}" aria-pressed="false" aria-label="Like ${esc(s.name)}" title="Like (saved on this device)"><span class="heart" aria-hidden="true">♡</span>Like</button></div>
+<h3>${esc(locations[s.name]?.[0]||s.name)}</h3>
 <p class="rating">${s.hpRating!=null?`<b>Hot Pepper Beauty</b> ★${Number(s.hpRating).toFixed(2)} (${Number(s.hpReviews).toLocaleString()} reviews) / `:""}${s.googleRating!=null?`<b>Google</b> ★${s.googleRating} (${Number(s.googleReviews).toLocaleString()} reviews)`:""}</p>
 <dl>
-${s.address?`<div><dt>Address</dt><dd>${esc(s.address)}</dd></div>`:""}
-${s.hours?`<div><dt>Hours</dt><dd>${esc(s.hours)}</dd></div>`:""}
-${s.price?`<div><dt>Price</dt><dd>${esc(s.price)}</dd></div>`:""}
+${s.address?`<div><dt>Address</dt><dd>${esc((locations[s.name]?.[2]) || s.address)}</dd></div>`:""}
+${s.hours?`<div><dt>Hours</dt><dd>${esc((locations[s.name] && hoursEN(s)) || s.hours)}</dd></div>`:""}
+${s.price?`<div><dt>Price</dt><dd>${esc((locations[s.name] && priceEN(s)) || s.price)}</dd></div>`:""}
 </dl>
-${s.url?`<p><a class="official" href="${esc(s.url)}" rel="noopener" target="_blank">Official site / Booking</a></p>`:""}
+${s.url?`<p><a class="official" href="${esc(s.url)}" rel="noopener" target="_blank">Shop details / Booking</a></p>`:""}
 ${s.mapUrl?`<p><a class="official" href="${esc(s.mapUrl)}" rel="noopener" target="_blank">Google Maps & Reviews</a></p>`:""}
 </article>`).join("\n");
 const enHtml = `<!doctype html>
@@ -2809,7 +2910,7 @@ ${sideDecorCss}${likeBtnCss}
 </div></header>
 <main><div class="wrap">
 <p>Looking for an authentic Thai massage in Japan? This ranking lists ${shops.length} popular shops nationwide, scored by review ratings and counts from Google and Hot Pepper Beauty. The top 3 are the expert's personal picks in Yokohama.</p>
-<h2>Top 10 Thai Massage Shops in Japan</h2>
+<p><a href="/en/yokohama/">Thai Massage in Yokohama: compare prices, stations and late-night hours →</a></p><h2>Top 10 Thai Massage Shops in Japan</h2>
 ${enCards}
 <h2>About the Selector</h2>
 <div class="box"><p><strong>30 years of Thai massage experience.</strong> Visiting Thai massage shops across Japan since the age of 20, with about 400 shops experienced. The top 3 shops are fixed as the expert's picks based on technique, pressure control, service and atmosphere.</p></div>
@@ -3197,7 +3298,7 @@ ${sideDecorCss}
 </html>
 `;
 mkdirSync(join(root, "guide"), { recursive: true });
-writeFileSync(join(root, "guide/index.html"), guideHtml);
+writeFileSync(join(root, "guide/index.html"), guideHtml.replace("</main>",'<p style="text-align:center"><a href="/guide/60-or-90/">60分と90分の選び方と料金差を実例で比較 →</a></p></main>'));
 
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
@@ -3222,6 +3323,10 @@ const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
 <url><loc>${SITE}/kagoshima/</loc><lastmod>${today}</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
 <url><loc>${SITE}/guide/</loc><lastmod>${today}</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
 <url><loc>${SITE}/listing/</loc><lastmod>${today}</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
+<url><loc>${SITE}/kawasaki/</loc></url>
+<url><loc>${SITE}/chiba/</loc></url>
+<url><loc>${SITE}/en/yokohama/</loc></url>
+<url><loc>${SITE}/guide/60-or-90/</loc></url>
 </urlset>
 `;
 writeFileSync(join(root, "sitemap.xml"), sitemap);
