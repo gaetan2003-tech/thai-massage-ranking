@@ -60,6 +60,12 @@ collections:
               - { name: "hours", label: "営業時間", widget: "string", required: false }
               - { name: "price", label: "料金", widget: "string", required: false }
               - { name: "url", label: "店舗情報URL", widget: "string", required: false }
+              - { name: "lineUrl", label: "LINE URL（任意）", widget: "string", required: false }
+              - { name: "instagramUrl", label: "Instagram URL（任意）", widget: "string", required: false }
+              - { name: "xUrl", label: "X（旧Twitter） URL（任意）", widget: "string", required: false }
+              - { name: "youtubeUrl", label: "YouTube（動画またはチャンネル） URL（任意）", widget: "string", required: false }
+              - { name: "tiktokUrl", label: "TikTok URL（任意）", widget: "string", required: false }
+              - { name: "facebookUrl", label: "Facebook URL（任意）", widget: "string", required: false }
               - { name: "mapUrl", label: "GoogleマップURL（任意）", widget: "string", required: false }
               - { name: "hpRating", label: "ホットペッパー評価（例：4.72。掲載なしは空欄）", widget: "number", value_type: "float", step: 0.01, required: false }
               - { name: "hpReviews", label: "ホットペッパー口コミ件数（掲載なしは空欄）", widget: "number", value_type: "int", required: false }

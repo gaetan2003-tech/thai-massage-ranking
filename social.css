@@ -1,0 +1,8 @@
+.shop-social{display:flex;flex-wrap:wrap;align-items:center;gap:8px;grid-column:1/-1;clear:both;margin:12px 0}
+.shop-social a[class],.shop-social button[data-video]{display:inline-flex;align-items:center;gap:7px;min-height:40px;padding:6px 14px;margin:0;box-sizing:border-box;border:1px solid #c2d9ce;border-radius:22px;background:#fff;color:#134e40;text-decoration:none;font:650 14px/1.5 system-ui,sans-serif;cursor:pointer}
+.shop-social a.lineUrl{background:#067641;color:white;border-color:#067641}
+.shop-social a.instagramUrl:before{content:"";width:14px;height:14px;border-radius:5px;background:radial-gradient(circle,#fff 20%,transparent 23% 36%,#fff 39% 46%,transparent 49%),linear-gradient(40deg,#ed8f24,#ce1459,#663cbb)}
+.shop-social button[data-video]{color:#a71616}
+.shop-social a[class]:hover,.shop-social button[data-video]:hover{border-color:#ac7c18;box-shadow:0 2px 6px #18372c24}
+.shop-social iframe{flex:0 0 100%;width:100%;max-width:100%;aspect-ratio:16/9;border:none;border-radius:12px}
+@media(max-width:600px){.shop-social{gap:6px}.shop-social a[class],.shop-social button[data-video]{min-height:44px;padding:5px 11px}}

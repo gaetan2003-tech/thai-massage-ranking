@@ -1,3 +1,4 @@
+import shopSocial from '../social.js';
 import {shopAnchor,buildBanners} from './banners.mjs';
 import shopCoupon from '../coupons.js';
 import {buildAreas} from './areas.mjs';
@@ -216,6 +217,7 @@ ${s.featured? '<span class="badge">玄人のおすすめ</span>': ""}
 <h3>${esc(s.name)}</h3>
 ${shopPhotos(s,false)}
 ${shopCoupon(s)}
+${shopSocial(s)}
 <p class="rating">${ratingHtml}</p>
 ${dualHtml}
 ${quotesHtml}
@@ -2855,6 +2857,7 @@ ${yokohama.map((s,i)=>{
  return `<article class="shop" id="shop-${i+1}"><div class="eyebrow">${esc(area)}</div><h3>${i+1}. ${esc(name)}</h3>
 ${shopPhotos(s,true)}
 ${shopCoupon(s,"en")}
+${shopSocial(s)}
  <p lang="ja">${esc(s.name)}</p><p>${esc(address)}</p>
  <p><b>Hours</b>　${esc(hoursEN(s))}<br><b>Price</b>　${esc(priceEN(s))}</p>
  <p>${s.hpRating!=null?`Hot Pepper Beauty ${esc(s.hpRating)}/5 (${esc(s.hpReviews)} reviews) · `:""}Google ${s.googleRating!=null?`${esc(s.googleRating)}/5 (${esc(s.googleReviews)} reviews)`:"pending"}</p>
@@ -2885,6 +2888,7 @@ const enCards = enTop.map((s,i)=>`
 <h3>${esc(locations[s.name]?.[0]||s.name)}</h3>
 ${shopPhotos(s,true)}
 ${shopCoupon(s,"en")}
+${shopSocial(s)}
 <p class="rating">${s.hpRating!=null?`<b>Hot Pepper Beauty</b> ★${Number(s.hpRating).toFixed(2)} (${Number(s.hpReviews).toLocaleString()} reviews) / `:""}${s.googleRating!=null?`<b>Google</b> ★${s.googleRating} (${Number(s.googleReviews).toLocaleString()} reviews)`:""}</p>
 <dl>
 ${s.address?`<div><dt>Address</dt><dd>${esc((locations[s.name]?.[2]) || s.address)}</dd></div>`:""}
@@ -3367,6 +3371,14 @@ const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
 ${generate({root,SITE,esc,enTop,yokohama,locations})}
 </urlset>
 `;
+// Only load social assets on generated pages containing social links.
+for(const slug of [...Object.keys(cities),'en','en/yokohama']){
+  const file=join(root,slug,'index.html');
+  const page=readFileSync(file,'utf8');
+  if(page.includes('class="shop-social"')){
+    writeFileSync(file,page.replace('</head>', '<link rel="stylesheet" href="/social.css"><script defer src="/social.js"></script></head>'));
+  }
+}
 buildAreas(root,cities,sitemap,esc);
 buildBanners(root,cities,esc);
 writeFileSync(join(root, "sitemap.xml"), sitemap);

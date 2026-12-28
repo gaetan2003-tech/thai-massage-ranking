@@ -1,3 +1,4 @@
+import shopSocial from '../social.js';
 import shopCoupon from '../coupons.js';
 import {copy} from './translations.mjs';
 import photos from '../shop-photos.js';
@@ -37,12 +38,15 @@ export function generate({root,SITE,esc,enTop,yokohama,locations}){
  ${detail(w[1],k>=0?fmt(s.price):/^全身タイ古式\d+分 [\d,]+円（/.test(s.price)?fmt(s.price.split('（')[0].slice(2)):s.price)}
  <p class="scores">${scores}</p>
  ${shopCoupon(s,l)}
+${shopSocial(s)}
  ${btn(link,w[7])} ${k===1?'':btn(s.mapUrl,w[8])}</article>`;
  }).join('\n');
  const schema={'@context':'https://schema.org','@type':'ItemList',name:title,itemListElement:list.map((s,i)=>({'@type':'ListItem',position:i+1,name:s.name,url:url+'#shop-'+(i+1)}))};
  const dir=join(root,path(l,y));mkdirSync(dir,{recursive:true});
  writeFileSync(join(dir,'index.html'),`<!doctype html>
-<html lang="${l}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="${l}"><head>
+<link rel="stylesheet" href="/social.css"><script defer src="/social.js"></script>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${title}</title><meta name="description" content="${desc}">
 <link rel="canonical" href="${url}">${tags(SITE,y)}
 <link rel="stylesheet" href="/coupons.css"><script defer src="/coupons.js"></script>

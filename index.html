@@ -363,7 +363,8 @@
       @media (prefers-reduced-motion: reduce) { .like-btn.pop .heart { animation: none; } }
     </style>
   <link rel="stylesheet" href="/shop-photos.css">
-<link rel="stylesheet" href="/coupons.css"><script src="/coupons.js"></script>
+<link rel="stylesheet" href="/coupons.css"><link rel="stylesheet" href="/social.css"><script src="/social.js"></script>
+<script src="/coupons.js"></script>
 <script src="/shop-photos.js"></script>
 </head>
   <body>
@@ -687,7 +688,7 @@
             '<div><h3>' + s.name + '<span class="area-tag">' + s.area + '</span>' + pickTag + '<span class="en">' + s.en + '</span></h3>' +
             '<p class="point">' + s.point + '</p></div>' +
             scoreHtml +
-            '<div class="meta">' + meta + likeBtnHtml(s) + '</div>' + (typeof shopCoupon==='function'?shopCoupon(s):'') + dualHtml(s) + quotesHtml(s) +
+            '<div class="meta">' + meta + likeBtnHtml(s) + '</div>' + (typeof shopCoupon==='function'?shopCoupon(s):'') + (typeof shopSocial==='function'?shopSocial(s):'') + dualHtml(s) + quotesHtml(s) +
             '</article>';
         }).join("");
 
