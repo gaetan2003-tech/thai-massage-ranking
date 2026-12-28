@@ -1,3 +1,4 @@
+import {tags,nav,generate} from './languages.mjs';
 import shopPhotos from '../shop-photos.js';
 // SEO用静的ページ生成スクリプト
 // data/shops.json から横浜ページ・sitemap.xml・robots.txt を生成する。
@@ -282,8 +283,7 @@ const html = `<!doctype html>
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(description)}" />
 <link rel="canonical" href="${SITE}/yokohama/" />
-<link rel="alternate" hreflang="ja" href="${SITE}/yokohama/">
-<link rel="alternate" hreflang="en" href="${SITE}/en/yokohama/">
+${tags(SITE,true)}
 <meta property="og:type" content="article" />
 <meta property="og:title" content="${esc(title)}" />
 <meta property="og:description" content="${esc(description)}" />
@@ -356,7 +356,7 @@ ${sideDecorCss}${likeBtnCss}
 </header>
 <main class="wrap">
 <div class="toc">
-<a href="/en/yokohama/" lang="en">English · Thai massage in Yokohama →</a>
+${nav("ja",true)}
 <h2>横浜のタイ古式マッサージ 料金・営業時間早見表</h2>
 <p>来店型と出張型を分けて比較できます。時間の異なるコースは換算していません。</p>
 <ol>
@@ -2829,7 +2829,7 @@ const priceEN = s => (s.price||"Ask for price").replaceAll("出張 ","").replace
 const hoursEN = s => (s.hours||"Ask for hours").replace("（受付 "," (booking ").replace("）",")").replaceAll("〜","–").replaceAll("翌","next day ");
 guide("en/yokohama","en","Thai Massage in Yokohama | Prices, Stations and Opening Hours",
 "Compare Thai massage near Yokohama, Bashamichi and Kannai stations, or arrange a hotel visit. Check the session length and the last booking time before you go.",
-`<a href="/yokohama/" lang="ja">日本語で見る</a>
+`${nav("en",true)}
 <h2>Choose by location</h2>
 <p>For a short walk from the station, start with Bashamichi. For a late appointment, compare the closing time with the last available start time. A 90-minute price is for the full session.</p>
 <nav class="routes">${yokohama.map((s,i)=>`<a href="#shop-${i+1}"><b>${esc(locations[s.name]?.[0]||s.name)}</b><small>${esc(locations[s.name]?.[1]||s.area)}</small><small>${esc(priceEN(s))}</small></a>`).join("")}</nav>
@@ -2844,7 +2844,7 @@ ${shopPhotos(s,true)}
  <a class="official" href="${esc(s.featured?s.url:s.hpUrl?.replace("/review/","/")||s.url)}">Check booking options ↗</a> ${s.mapUrl?`<a href="${esc(s.mapUrl)}">Google Maps</a>`:""}</article>`
 }).join("")}
 <h2>Before you book</h2><p>Confirm the total in yen, your preferred start time and whether changing time is included. For mobile service, provide the hotel name only to the booking desk and confirm where to meet.</p>`,
-`<link rel="alternate" hreflang="ja" href="${SITE}/yokohama/"><link rel="alternate" hreflang="en" href="${SITE}/en/yokohama/">`);
+`${tags(SITE,true)}`);
 
 guide("guide/60-or-90","ja","タイ古式マッサージは60分と90分、どちらを選ぶ？",
 "初めての店で迷ったら、次の予定までの時間と、30分延ばすときの差額を見てみましょう。横浜・川崎・千葉市の実際のメニューで比較します。",
@@ -2884,9 +2884,7 @@ const enHtml = `<!doctype html>
 <title>Best Thai Massage in Japan | Recommended Ranking by a 30-Year Expert</title>
 <meta name="description" content="The best Thai massage shops in Japan, ranked by reviews and hand-picked by an expert with 30 years of experience and about 400 shops visited. Yokohama, Tokyo, Osaka and more." />
 <link rel="canonical" href="${SITE}/en/" />
-<link rel="alternate" hreflang="ja" href="${SITE}/" />
-<link rel="alternate" hreflang="en" href="${SITE}/en/" />
-<link rel="alternate" hreflang="x-default" href="${SITE}/" />
+${tags(SITE)}
 <link rel="icon" href="/favicon.ico" sizes="48x48" />
 <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
 <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
@@ -2919,6 +2917,7 @@ ${sideDecorCss}${likeBtnCss}
 <script src="/shop-photos.js" defer></script>
 </head>
 <body>
+${nav("en")}
 <header><div class="wrap">
 <h1>Best Thai Massage in Japan</h1>
 <p>Recommended ranking by an expert with 30 years of experience and about 400 shops visited.</p>
@@ -3344,6 +3343,7 @@ const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
 <url><loc>${SITE}/guide/60-or-90/</loc></url>
 <url><loc>${SITE}/naha/</loc></url>
 <url><loc>${SITE}/kanazawa/</loc></url>
+${generate({root,SITE,esc,enTop,yokohama,locations})}
 </urlset>
 `;
 writeFileSync(join(root, "sitemap.xml"), sitemap);

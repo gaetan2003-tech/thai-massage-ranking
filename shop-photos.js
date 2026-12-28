@@ -1,4 +1,4 @@
-function shopPhotos(shop, english = false) {
+function shopPhotos(shop, english = false, locale) {
   const photos = new Map([
     ['タイマッサージ横浜', [
       ['bashamichi','馬車道の施術室','Bashamichi treatment room'],
@@ -16,9 +16,9 @@ function shopPhotos(shop, english = false) {
   const pair = photos.get(shop.name);
   if (!shop.featured || !pair) return '';
   return '<div class="shop-photos">'+pair.map(([file,ja,en])=>{
-    const label=english?en:ja;
+    const label=locale?.captions[file] || (english?en:ja);
     const src='/images/interiors/'+file+'.webp';
-    return `<a href="${src}" target="_blank" rel="noopener" aria-label="${label} · ${english?'Open photo':'写真を拡大'}"><img src="${src}" alt="${shop.name}｜${label}" width="840" height="${file.startsWith('bashamichi')?560:file.startsWith('wellness')?631:630}" loading="lazy" decoding="async"><span>${label}</span></a>`;
+    return `<a href="${src}" target="_blank" rel="noopener" aria-label="${label} · ${locale?.open || (english?'Open photo':'写真を拡大')}"><img src="${src}" alt="${shop.name}｜${label}" width="840" height="${file.startsWith('bashamichi')?560:file.startsWith('wellness')?631:630}" loading="lazy" decoding="async"><span>${label}</span></a>`;
   }).join('')+'</div>';
 }
 if(typeof module!=='undefined') module.exports=shopPhotos;
@@ -33,7 +33,7 @@ else document.addEventListener('click',event=>{
   photo.alt=link.querySelector('img').alt;
   const close=document.createElement('button');
   close.textContent='×';
-  close.setAttribute('aria-label',document.documentElement.lang==='en'?'Close':'閉じる');
+  close.setAttribute('aria-label',document.body.dataset.close || (document.documentElement.lang==='en'?'Close':'閉じる'));
   const caption=document.createElement('div');
   caption.textContent=photo.alt;
   dialog.append(photo,caption,close);
