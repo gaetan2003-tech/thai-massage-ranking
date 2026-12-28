@@ -246,6 +246,34 @@
         padding-left: 14px; border-left: 5px solid var(--gold-bright);
       }
       section.block > p.sub { color: var(--ink-soft); margin: 0 0 18px; font-size: .95rem; }
+      .area-links { margin-block: 22px 18px; }
+      .area-links h2 { display:flex; align-items:center; gap:12px; font-size:1.18rem; margin:0 0 12px; }
+      .area-links h2::before { content:""; width:4px; height:1.1em; background:var(--gold); border-radius:3px; }
+      .area-links h2 span { font-size:.78rem; color:var(--ink-soft); font-weight:500; }
+      .area-links nav { border:1px solid var(--line); background:var(--surface); border-radius:16px; padding:0 20px; }
+      .district { display:grid; grid-template-columns:132px 1fr; align-items:center; padding:8px 0; }
+      .district + .district { border-top:1px solid var(--line); }
+      .district [hidden] { display:none; }
+      .district h3,.district button { margin:0; color:var(--ink); font-size:.94rem; font-weight:750; }
+      .city-list { display:flex; flex-wrap:wrap; gap:6px 9px; }
+      .city-list a { display:inline-flex; align-items:center; justify-content:center; gap:8px; min-height:36px; padding:4px 14px; background:var(--surface-2); color:var(--ink); border:1px solid transparent; border-radius:22px; text-decoration:none; font-size:.92rem; font-weight:700; }
+      .city-list span { font-size:.75rem; font-weight:500; color:var(--ink-soft); }
+      .city-list a:is(:hover,:focus-visible) { background:#0d5c48; color:white; border-color:var(--gold-bright); }
+      .city-list a:is(:hover,:focus-visible) span { color:#ffe7ab; }
+      @media(max-width:700px) {
+        .area-links nav { padding:0 14px; }
+        .district { display:block; padding:0; }
+        .district h3 { padding-top:10px; }
+        .district button { display:grid; grid-template-columns:6em 1fr 20px; align-items:center; text-align:left; font-family:inherit; background:transparent; padding:10px 0; border:0; width:100%; cursor:pointer; min-height:48px; gap:6px; }
+        .district button::after { content:""; width:8px; height:8px; border:solid var(--gold); border-width:0 2px 2px 0; transform:rotate(45deg); justify-self:center; }
+        .district button[aria-expanded=true]::after { transform:rotate(225deg); }
+        .district small span { display:inline-block; white-space:nowrap; }
+        .district small span:not(:last-child)::after { content:"・"; }
+        .district small { color:var(--ink-soft); font-size:.75rem; line-height:1.6; font-weight:500; }
+        .district button[aria-expanded=true] small { visibility:hidden; }
+        .city-list { padding:0 0 12px; gap:6px; }
+        .city-list a { min-height:44px; padding:4px 12px; }
+      }
       .area-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 12px; }
       .area-cell {
         background: var(--surface); border: 1px solid var(--line); border-radius: 14px;
@@ -360,69 +388,88 @@
     </header>
 
     <section class="wrap area-links" aria-labelledby="areaLinksTitle">
-      <style>
-        .area-links { padding-top: 22px; }
-        .area-links h2 { margin: 0 0 4px; font-size: 1.2rem; letter-spacing: .04em; color: var(--ink); }
-        .area-links h2::before { content: ""; display: inline-block; width: 22px; height: 3px; margin-right: 10px; vertical-align: middle; border-radius: 2px; background: linear-gradient(90deg, var(--gold), var(--gold-bright)); }
-        .area-links-lead { margin: 0 0 14px; font-size: .85rem; color: var(--ink-soft); }
-        .area-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
-        .area-links .area-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
-        @media (min-width: 760px) { .area-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
-        @media (max-width: 340px) { .area-grid { grid-template-columns: minmax(0, 1fr); } }
-        /* エリアごとの色分け（宝石トーン12色） */
-        .area-links .area-card:nth-child(1)  { --ac: #0d7a5f; } /* 横浜 エメラルド */
-        .area-links .area-card:nth-child(2)  { --ac: #3457c9; } /* 東京 サファイア */
-        .area-links .area-card:nth-child(3)  { --ac: #c93a4b; } /* 大阪 ルビー */
-        .area-links .area-card:nth-child(4)  { --ac: #b8860b; } /* 名古屋 ゴールド */
-        .area-links .area-card:nth-child(5)  { --ac: #0e7c86; } /* 福岡 ターコイズ */
-        .area-links .area-card:nth-child(6)  { --ac: #7b4bb7; } /* 京都 紫 */
-        .area-links .area-card:nth-child(7)  { --ac: #2b7bbb; } /* 札幌 スカイ */
-        .area-links .area-card:nth-child(8)  { --ac: #c24d7e; } /* 神戸 ローズ */
-        .area-links .area-card:nth-child(9)  { --ac: #5b8c2a; } /* 仙台 グリーン */
-        .area-links .area-card:nth-child(10) { --ac: #d1601f; } /* 広島 オレンジ */
-        .area-links .area-card:nth-child(11) { --ac: #b03a8c; } /* さいたま マゼンタ */
-        .area-links .area-card:nth-child(12) { --ac: #1f7a8c; } /* 静岡 ティール */
-        .area-links .area-card:nth-child(13) { --ac: #8c6a1f; } /* 岡山 ブロンズ */
-        .area-links .area-card:nth-child(14) { --ac: #a63d2a; } /* 熊本 テラコッタ */
-        .area-links .area-card:nth-child(15) { --ac: #5b7a3a; } /* 新潟 モスグリーン */
-        .area-links .area-card:nth-child(16) { --ac: #7a3a5b; } /* 鹿児島 プラム */
-        .area-links .area-card { --ac: var(--teal); position: relative; overflow: hidden; display: flex; flex-direction: column; gap: 3px; padding: 16px 16px 13px; border: 1.5px solid color-mix(in srgb, var(--ac) 45%, var(--surface)); border-radius: 14px; background: linear-gradient(180deg, color-mix(in srgb, var(--ac) 13%, var(--surface)), var(--surface) 78%); color: var(--ink); text-decoration: none; box-shadow: 0 2px 8px rgba(13, 92, 72, .07); transition: transform .15s ease, box-shadow .15s ease, border-color .15s ease; }
-        .area-links .area-card::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 5px; background: linear-gradient(90deg, var(--ac), color-mix(in srgb, var(--ac) 55%, var(--gold-bright))); }
-        .area-links .area-card:hover, .area-links .area-card:focus-visible { transform: translateY(-3px); border-color: var(--ac); box-shadow: 0 10px 22px color-mix(in srgb, var(--ac) 32%, transparent); }
-        .area-card-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
-        .area-links .area-card-name { font-weight: 800; font-size: 1.02rem; line-height: 1.35; color: color-mix(in srgb, var(--ac) 82%, var(--ink)); }
-        .area-links .area-card-arrow { flex: none; display: inline-flex; align-items: center; justify-content: center; width: 24px; height: 24px; border-radius: 50%; background: var(--ac); color: #fff; font-size: .8rem; font-weight: 800; }
-        .area-card-sub { font-size: .74rem; line-height: 1.5; color: var(--ink-soft); }
-        .area-links .area-card-count { align-self: flex-start; margin-top: 6px; padding: 2px 10px; border-radius: 999px; background: var(--ac); color: #fff; font-size: .72rem; font-weight: 800; letter-spacing: .03em; }
-        @media (prefers-color-scheme: dark) {
-          .area-links .area-card-name { color: color-mix(in srgb, var(--ac) 45%, #ffffff); }
-          .area-links .area-card { background: linear-gradient(180deg, color-mix(in srgb, var(--ac) 24%, var(--surface)), var(--surface) 80%); }
-        }
-      </style>
-      <h2 id="areaLinksTitle">エリア別タイマッサージランキング</h2>
-      <p class="area-links-lead">お近くのエリアから、口コミで選ぶおすすめ店をチェックできます。</p>
-      <nav class="area-grid" aria-label="エリア別タイマッサージランキング">
-        <a class="area-card" href="/yokohama/"><span class="area-card-top"><span class="area-card-name">横浜のタイマッサージ</span><span class="area-card-arrow" aria-hidden="true">→</span></span><span class="area-card-sub">横浜駅・関内・馬車道</span><span class="area-card-count">おすすめ6店</span></a>
-        <a class="area-card" href="/kawasaki/"><span class="area-card-top"><span class="area-card-name">川崎のタイマッサージ</span><span class="area-card-arrow" aria-hidden="true">→</span></span><span class="area-card-sub">川崎駅東口・西口・小川町</span><span class="area-card-count">おすすめ5店</span></a>
-        <a class="area-card" href="/chiba/"><span class="area-card-top"><span class="area-card-name">千葉市のタイマッサージ</span><span class="area-card-arrow" aria-hidden="true">→</span></span><span class="area-card-sub">千葉中央・稲毛・幕張本郷</span><span class="area-card-count">おすすめ5店</span></a>
-        <a class="area-card" href="/naha/"><span class="area-card-top"><span class="area-card-name">那覇のタイマッサージ</span><span class="area-card-arrow" aria-hidden="true">→</span></span><span class="area-card-sub">旭橋・県庁前・おもろまち</span><span class="area-card-count">おすすめ5店</span></a>
-        <a class="area-card" href="/kanazawa/"><span class="area-card-top"><span class="area-card-name">金沢のタイマッサージ</span><span class="area-card-arrow" aria-hidden="true">→</span></span><span class="area-card-sub">金沢駅・西金沢・金沢東インター</span><span class="area-card-count">おすすめ5店</span></a>
-        <a class="area-card" href="/tokyo/"><span class="area-card-top"><span class="area-card-name">東京のタイマッサージ</span><span class="area-card-arrow" aria-hidden="true">→</span></span><span class="area-card-sub">浅草・銀座・六本木・渋谷</span><span class="area-card-count">おすすめ11店</span></a>
-        <a class="area-card" href="/osaka/"><span class="area-card-top"><span class="area-card-name">大阪のタイマッサージ</span><span class="area-card-arrow" aria-hidden="true">→</span></span><span class="area-card-sub">梅田・心斎橋・難波・本町</span><span class="area-card-count">おすすめ10店</span></a>
-        <a class="area-card" href="/nagoya/"><span class="area-card-top"><span class="area-card-name">名古屋のタイマッサージ</span><span class="area-card-arrow" aria-hidden="true">→</span></span><span class="area-card-sub">名駅・栄・錦・上前津</span><span class="area-card-count">おすすめ6店</span></a>
-        <a class="area-card" href="/fukuoka/"><span class="area-card-top"><span class="area-card-name">福岡のタイマッサージ</span><span class="area-card-arrow" aria-hidden="true">→</span></span><span class="area-card-sub">天神・博多・中洲・千早</span><span class="area-card-count">おすすめ5店</span></a>
-        <a class="area-card" href="/kyoto/"><span class="area-card-top"><span class="area-card-name">京都のタイマッサージ</span><span class="area-card-arrow" aria-hidden="true">→</span></span><span class="area-card-sub">河原町・四条烏丸・京都駅</span><span class="area-card-count">おすすめ6店</span></a>
-        <a class="area-card" href="/sapporo/"><span class="area-card-top"><span class="area-card-name">札幌のタイマッサージ</span><span class="area-card-arrow" aria-hidden="true">→</span></span><span class="area-card-sub">すすきの・大通・東札幌</span><span class="area-card-count">おすすめ5店</span></a>
-        <a class="area-card" href="/kobe/"><span class="area-card-top"><span class="area-card-name">神戸のタイマッサージ</span><span class="area-card-arrow" aria-hidden="true">→</span></span><span class="area-card-sub">三宮・元町・深江</span><span class="area-card-count">おすすめ5店</span></a>
-        <a class="area-card" href="/sendai/"><span class="area-card-top"><span class="area-card-name">仙台のタイマッサージ</span><span class="area-card-arrow" aria-hidden="true">→</span></span><span class="area-card-sub">仙台駅前・一番町・錦町</span><span class="area-card-count">おすすめ5店</span></a>
-        <a class="area-card" href="/hiroshima/"><span class="area-card-top"><span class="area-card-name">広島のタイマッサージ</span><span class="area-card-arrow" aria-hidden="true">→</span></span><span class="area-card-sub">紙屋町・本通・段原</span><span class="area-card-count">おすすめ5店</span></a>
-        <a class="area-card" href="/saitama/"><span class="area-card-top"><span class="area-card-name">さいたまのタイマッサージ</span><span class="area-card-arrow" aria-hidden="true">→</span></span><span class="area-card-sub">大宮・浦和</span><span class="area-card-count">おすすめ5店</span></a>
-        <a class="area-card" href="/shizuoka/"><span class="area-card-top"><span class="area-card-name">静岡のタイマッサージ</span><span class="area-card-arrow" aria-hidden="true">→</span></span><span class="area-card-sub">静岡駅・新静岡・用宗・浜松</span><span class="area-card-count">おすすめ5店</span></a>
-        <a class="area-card" href="/okayama/"><span class="area-card-top"><span class="area-card-name">岡山のタイマッサージ</span><span class="area-card-arrow" aria-hidden="true">→</span></span><span class="area-card-sub">岡山駅前・倉敷・北区</span><span class="area-card-count">おすすめ5店</span></a>
-        <a class="area-card" href="/kumamoto/"><span class="area-card-top"><span class="area-card-name">熊本のタイマッサージ</span><span class="area-card-arrow" aria-hidden="true">→</span></span><span class="area-card-sub">上通・水前寺・京町</span><span class="area-card-count">おすすめ5店</span></a>
-        <a class="area-card" href="/niigata/"><span class="area-card-top"><span class="area-card-name">新潟のタイマッサージ</span><span class="area-card-arrow" aria-hidden="true">→</span></span><span class="area-card-sub">新潟駅前・古町・弁天橋</span><span class="area-card-count">おすすめ5店</span></a>
-        <a class="area-card" href="/kagoshima/"><span class="area-card-top"><span class="area-card-name">鹿児島のタイマッサージ</span><span class="area-card-arrow" aria-hidden="true">→</span></span><span class="area-card-sub">天文館・鹿児島中央・鴨池</span><span class="area-card-count">おすすめ5店</span></a>
+      <!-- areas:start -->
+      <h2 id="areaLinksTitle">エリアから探す <span>全国20エリア</span></h2>
+      <nav aria-label="エリア別タイマッサージランキング">
+        <div class="district">
+          <h3>北海道・東北</h3>
+          <button type="button" hidden aria-expanded="false" aria-controls="cities-0">北海道・東北<small><span>札幌</span><span>仙台</span></small></button>
+          <div class="city-list" id="cities-0">
+            <a href="/sapporo/" aria-label="札幌のタイマッサージ 5店">札幌<span>5店</span></a>
+            <a href="/sendai/" aria-label="仙台のタイマッサージ 5店">仙台<span>5店</span></a>
+          </div>
+        </div>
+        <div class="district">
+          <h3>関東</h3>
+          <button type="button" hidden aria-expanded="false" aria-controls="cities-1">関東<small><span>横浜</span><span>東京</span><span>さいたま</span><span>川崎</span><span>千葉市</span></small></button>
+          <div class="city-list" id="cities-1">
+            <a href="/yokohama/" aria-label="横浜のタイマッサージ 6店">横浜<span>6店</span></a>
+            <a href="/tokyo/" aria-label="東京のタイマッサージ 11店">東京<span>11店</span></a>
+            <a href="/saitama/" aria-label="さいたまのタイマッサージ 5店">さいたま<span>5店</span></a>
+            <a href="/kawasaki/" aria-label="川崎のタイマッサージ 5店">川崎<span>5店</span></a>
+            <a href="/chiba/" aria-label="千葉市のタイマッサージ 5店">千葉市<span>5店</span></a>
+          </div>
+        </div>
+        <div class="district">
+          <h3>中部・北陸</h3>
+          <button type="button" hidden aria-expanded="false" aria-controls="cities-2">中部・北陸<small><span>名古屋</span><span>静岡</span><span>新潟</span><span>金沢</span></small></button>
+          <div class="city-list" id="cities-2">
+            <a href="/nagoya/" aria-label="名古屋のタイマッサージ 6店">名古屋<span>6店</span></a>
+            <a href="/shizuoka/" aria-label="静岡のタイマッサージ 5店">静岡<span>5店</span></a>
+            <a href="/niigata/" aria-label="新潟のタイマッサージ 5店">新潟<span>5店</span></a>
+            <a href="/kanazawa/" aria-label="金沢のタイマッサージ 5店">金沢<span>5店</span></a>
+          </div>
+        </div>
+        <div class="district">
+          <h3>関西</h3>
+          <button type="button" hidden aria-expanded="false" aria-controls="cities-3">関西<small><span>大阪</span><span>京都</span><span>神戸</span></small></button>
+          <div class="city-list" id="cities-3">
+            <a href="/osaka/" aria-label="大阪のタイマッサージ 10店">大阪<span>10店</span></a>
+            <a href="/kyoto/" aria-label="京都のタイマッサージ 6店">京都<span>6店</span></a>
+            <a href="/kobe/" aria-label="神戸のタイマッサージ 5店">神戸<span>5店</span></a>
+          </div>
+        </div>
+        <div class="district">
+          <h3>中国・四国</h3>
+          <button type="button" hidden aria-expanded="false" aria-controls="cities-4">中国・四国<small><span>広島</span><span>岡山</span></small></button>
+          <div class="city-list" id="cities-4">
+            <a href="/hiroshima/" aria-label="広島のタイマッサージ 5店">広島<span>5店</span></a>
+            <a href="/okayama/" aria-label="岡山のタイマッサージ 5店">岡山<span>5店</span></a>
+          </div>
+        </div>
+        <div class="district">
+          <h3>九州・沖縄</h3>
+          <button type="button" hidden aria-expanded="false" aria-controls="cities-5">九州・沖縄<small><span>福岡</span><span>熊本</span><span>鹿児島</span><span>那覇</span></small></button>
+          <div class="city-list" id="cities-5">
+            <a href="/fukuoka/" aria-label="福岡のタイマッサージ 5店">福岡<span>5店</span></a>
+            <a href="/kumamoto/" aria-label="熊本のタイマッサージ 5店">熊本<span>5店</span></a>
+            <a href="/kagoshima/" aria-label="鹿児島のタイマッサージ 5店">鹿児島<span>5店</span></a>
+            <a href="/naha/" aria-label="那覇のタイマッサージ 5店">那覇<span>5店</span></a>
+          </div>
+        </div>
       </nav>
+      <!-- areas:end -->
+      <script>
+        (() => {
+          const rows = document.querySelectorAll('.area-links .district');
+          const mobile = matchMedia('(max-width: 700px)');
+          for (const row of rows) {
+            const button = row.querySelector('button');
+            const list = row.querySelector('.city-list');
+            function sync() {
+              button.hidden = !mobile.matches;
+              row.querySelector('h3').hidden = mobile.matches;
+              list.hidden = mobile.matches && button.getAttribute('aria-expanded') !== 'true';
+            }
+            button.addEventListener('click', () => {
+              button.setAttribute('aria-expanded', String(list.hidden));
+              sync();
+            });
+            mobile.addEventListener('change', sync);
+            sync();
+          }
+        })();
+      </script>
     </section>
 
     <div class="toolbar">

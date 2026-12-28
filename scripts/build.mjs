@@ -1,3 +1,4 @@
+import {buildAreas} from './areas.mjs';
 import {tags,nav,generate} from './languages.mjs';
 import shopPhotos from '../shop-photos.js';
 // SEO用静的ページ生成スクリプト
@@ -62,6 +63,14 @@ const niigata = shops
 const kagoshima = shops
 .filter((s) => (s.area ?? "").startsWith("鹿児島"))
 .sort((a, b) => (a.rank ?? 999) - (b.rank ?? 999));
+const cities = {
+  sapporo:['札幌',sapporo], sendai:['仙台',sendai],
+  yokohama:['横浜',yokohama], tokyo:['東京',tokyo], saitama:['さいたま',saitama],
+  nagoya:['名古屋',nagoya], shizuoka:['静岡',shizuoka], niigata:['新潟',niigata],
+  osaka:['大阪',osaka], kyoto:['京都',kyoto], kobe:['神戸',kobe],
+  hiroshima:['広島',hiroshima], okayama:['岡山',okayama],
+  fukuoka:['福岡',fukuoka], kumamoto:['熊本',kumamoto], kagoshima:['鹿児島',kagoshima]
+};
 const today = new Date().toISOString().slice(0, 10);
 const [y, m] = today.split("-");
 
@@ -2785,6 +2794,7 @@ for(const [slug,city,intro,tips] of [
 ]){
  const cityPattern={kawasaki:/^(神奈川県)?川崎市/,chiba:/^(千葉県)?千葉市/,naha:/^(沖縄県)?那覇市/,kanazawa:/^(石川県)?金沢市/};
  const list=shops.filter(s=>cityPattern[slug].test(s.address)).sort((a,b)=>a.rank-b.rank);
+ cities[slug]=[city,list];
  guide(slug,"ja",`${city}のタイ古式マッサージおすすめ${list.length}店｜料金・アクセス比較`,intro,
  `<section><h2>${city}で通いやすい店を選ぶ</h2>${tips.map(([t,p])=>`<h3>${t}</h3><p>${p}</p>`).join("")}</section>
  <h2>料金と営業時間の早見表</h2><nav class="routes">${list.map((s,i)=>`<a href="#shop-${i+1}"><b>${i+1}　${esc(s.name)}</b><small>${esc(s.price||"料金要確認")}</small><small>${esc(s.hours||"営業時間要確認")}</small></a>`).join("")}</nav>
@@ -3346,6 +3356,7 @@ const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
 ${generate({root,SITE,esc,enTop,yokohama,locations})}
 </urlset>
 `;
+buildAreas(root,cities,sitemap,esc);
 writeFileSync(join(root, "sitemap.xml"), sitemap);
 
 writeFileSync(
