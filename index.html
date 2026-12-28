@@ -11,6 +11,7 @@
     <title>全国タイマッサージおすすめランキング｜口コミで選ぶ人気店TOP114</title>
     <meta name="description" content="全国のタイ古式マッサージおすすめランキング。玄人のおすすめの横浜3店（タイマッサージ横浜・出張マッサージ横浜・タイマッサージ横浜駅 Wellness Lounge）を1〜3位に、4位以降は口コミの評価と件数をもとに掲載。東京・大阪・名古屋・福岡・札幌・京都・神戸・仙台・広島・さいたま・静岡・岡山・熊本・新潟・鹿児島・横浜の実力店をエリア別にも探せます。" />
     <link rel="canonical" href="https://thai-massage-ranking.com/" />
+<link rel="preload" as="image" imagesrcset="images/hero-480.webp 480w, images/hero-768.webp 768w, images/hero-1080.webp 1080w, images/hero-1440.webp 1440w" imagesizes="(max-width: 760px) calc(100vw - 40px), (max-width: 1080px) calc(47.5vw - 36px), 477px" fetchpriority="high">
 <link rel="stylesheet" href="/languages.css">
 <link rel="alternate" hreflang="ja" href="https://thai-massage-ranking.com/">
 <link rel="alternate" hreflang="en" href="https://thai-massage-ranking.com/en/">
@@ -29,7 +30,7 @@
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"全国タイマッサージおすすめランキング","url":"https://thai-massage-ranking.com/"}</script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@600;800&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@800&family=Zen+Kaku+Gothic+New:wght@400;700;900&display=optional" rel="stylesheet" media="print" onload="this.media='all'" />
     <style>
       button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) { min-height: 2.25rem; }
       body { padding-bottom: max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)); }
@@ -63,6 +64,7 @@
           --teal: #2f9a7c;
           --teal-deep: #071a14;
           --gold: #d9a521;
+          --number-color: #eec44f;
           --gold-bright: #eec44f;
           --gold-soft: #2c2a18;
           --star-off: #33544a;
@@ -208,7 +210,7 @@
       .card h3 .en { display: block; font-family: "Zen Kaku Gothic New", sans-serif; font-size: .78rem; font-weight: 700; color: var(--ink-soft); letter-spacing: .04em; margin-top: 2px; }
       .area-tag {
         display: inline-block; vertical-align: 3px;
-        background: var(--gold-soft); color: var(--gold);
+        background: var(--gold-soft); color: #795607;
         border-radius: 6px; padding: 1px 9px; margin-left: 10px;
         font-size: .78rem; font-weight: 900; font-family: "Zen Kaku Gothic New", sans-serif;
         white-space: nowrap;
@@ -291,7 +293,7 @@
         background: var(--surface-2); border-radius: 14px; padding: 20px;
       }
       .guide article .no {
-        font-family: "Shippori Mincho B1", serif; font-size: 1.7rem; font-weight: 800; color: var(--gold);
+        font-family: "Shippori Mincho B1", serif; font-size: 1.7rem; font-weight: 800; color: var(--number-color, #795607);
         display: block; margin-bottom: 4px;
       }
       .guide article h3 { margin: 0 0 6px; font-size: 1.05rem; }
@@ -367,9 +369,9 @@
       @media (prefers-reduced-motion: reduce) { .like-btn.pop .heart { animation: none; } }
     </style>
   <link rel="stylesheet" href="/shop-photos.css">
-<link rel="stylesheet" href="/coupons.css"><link rel="stylesheet" href="/social.css"><script src="/shop-link.js"></script><script src="/social.js"></script>
-<script src="/coupons.js"></script>
-<script src="/shop-photos.js"></script>
+<link rel="stylesheet" href="/coupons.css"><link rel="stylesheet" href="/social.css"><script defer src="/shop-link.js"></script><script defer src="/social.js"></script>
+<script defer src="/coupons.js"></script>
+<script defer src="/shop-photos.js"></script>
 </head>
   <body>
 <nav class="languages" aria-label="Language"><a lang="ja" href="/" aria-current="page">日本語</a><a lang="en" href="/en/">English</a><a lang="zh-Hant" href="/zh-hant/">繁體中文</a><a lang="zh-Hans" href="/zh-hans/">简体中文</a><a lang="ko" href="/ko/">한국어</a><a lang="th" href="/th/">ไทย</a></nav>
@@ -387,7 +389,7 @@
           </div>
         </div>
         <figure>
-          <img src="images/hero.webp" alt="タイ古式マッサージの施術を受ける客とセラピストのイラスト" width="1920" height="1280" />
+          <img src="images/hero-768.webp" srcset="images/hero-480.webp 480w, images/hero-768.webp 768w, images/hero-1080.webp 1080w, images/hero-1440.webp 1440w" sizes="(max-width: 760px) calc(100vw - 40px), (max-width: 1080px) calc(47.5vw - 36px), 477px" fetchpriority="high" alt="タイ古式マッサージの施術を受ける客とセラピストのイラスト" width="1920" height="1280" />
           <figcaption>※イラストはイメージです</figcaption>
         </figure>
       </div>
@@ -746,25 +748,27 @@
         }
       });
 
-      fetch("data/shops.json")
-        .then(function (res) {
-          if (!res.ok) throw new Error("shops.json: " + res.status);
-          return res.json();
-        })
-        .then(function (data) {
-          SHOPS = data.shops || [];
-          AREA_BEST = data.areaBest || [];
-          var totalReviews = SHOPS.reduce(function (sum, s) { return sum + (s.reviews || 0); }, 0);
-          var statShops = document.getElementById("statShops");
-          if (statShops) statShops.textContent = SHOPS.length + "店";
-          var statReviews = document.getElementById("statReviews");
-          if (statReviews) statReviews.textContent = "口コミ " + totalReviews.toLocaleString("ja-JP") + "件";
-          render();
-          renderAreas();
-        })
-        .catch(function () {
-          document.getElementById("resultCount").textContent = "店舗データの読み込みに失敗しました。時間をおいて再度お試しください。";
-        });
+      document.addEventListener("DOMContentLoaded", function () {
+        fetch("data/shops.json")
+          .then(function (res) {
+            if (!res.ok) throw new Error("shops.json: " + res.status);
+            return res.json();
+          })
+          .then(function (data) {
+            SHOPS = data.shops || [];
+            AREA_BEST = data.areaBest || [];
+            var totalReviews = SHOPS.reduce(function (sum, s) { return sum + (s.reviews || 0); }, 0);
+            var statShops = document.getElementById("statShops");
+            if (statShops) statShops.textContent = SHOPS.length + "店";
+            var statReviews = document.getElementById("statReviews");
+            if (statReviews) statReviews.textContent = "口コミ " + totalReviews.toLocaleString("ja-JP") + "件";
+            render();
+            renderAreas();
+          })
+          .catch(function () {
+            document.getElementById("resultCount").textContent = "店舗データの読み込みに失敗しました。時間をおいて再度お試しください。";
+          });
+      });
     </script>
   </body>
 </html>
