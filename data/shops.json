@@ -418,6 +418,28 @@
       ]
     },
     {
+      "name": "タイ古式マッサージ ガネーシャ 那覇店",
+      "en": "Ganesha Naha",
+      "region": "okinawa",
+      "area": "沖縄・那覇 久米",
+      "address": "沖縄県那覇市久米1-3-8 真栄田ビル1階",
+      "hours": "10:00〜翌1:00（最終受付24:00）",
+      "price": "タイ古式60分 6,000円／90分 9,000円",
+      "point": "旭橋駅から徒歩約7分。久米の店舗はビルの1階です。同じ駅を使う那覇2号店とは所在地が違います。",
+      "source": "ホットペッパービューティー口コミ",
+      "url": "https://beauty.hotpepper.jp/kr/slnH000311131/",
+      "hpUrl": "https://beauty.hotpepper.jp/kr/slnH000311131/",
+      "hpRating": 4.93,
+      "rating": 4.93,
+      "hpReviews": 790,
+      "reviews": 790,
+      "googleNote": "集計確認中",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E6%B2%96%E7%B8%84%E7%9C%8C%E9%82%A3%E8%A6%87%E5%B8%82%E4%B9%85%E7%B1%B31-3-8%20%E7%9C%9F%E6%A0%84%E7%94%B0%E3%83%93%E3%83%AB1%E9%9A%8E%20%E3%82%BF%E3%82%A4%E5%8F%A4%E5%BC%8F%E3%83%9E%E3%83%83%E3%82%B5%E3%83%BC%E3%82%B8%20%E3%82%AC%E3%83%8D%E3%83%BC%E3%82%B7%E3%83%A3%20%E9%82%A3%E8%A6%87%E5%BA%97",
+      "quotes": [],
+      "featured": false,
+      "rank": 12
+    },
+    {
       "name": "ガネーシャ 中央駅店",
       "en": "GANESH",
       "region": "kyushu",
@@ -432,7 +454,7 @@
       "url": "https://beauty.hotpepper.jp/kr/slnH000149965/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%AC%E3%83%8D%E3%83%BC%E3%82%B7%E3%83%A3%20%E4%B8%AD%E5%A4%AE%E9%A7%85%E5%BA%97%20%E9%B9%BF%E5%85%90%E5%B3%B6%E3%83%BB%E9%B9%BF%E5%85%90%E5%B3%B6%E4%B8%AD%E5%A4%AE",
       "featured": false,
-      "rank": 12,
+      "rank": 13,
       "hpRating": 4.93,
       "hpReviews": 736,
       "hpUrl": "https://beauty.hotpepper.jp/kr/slnH000149965/",
@@ -443,7 +465,7 @@
       "en": "エラワン タイ古式マッサージ",
       "price": "",
       "name": "ERAWAN 赤坂店",
-      "rank": 13,
+      "rank": 14,
       "area": "東京・赤坂",
       "placeLabel": "",
       "featured": false,
@@ -481,13 +503,13 @@
       "googleNote": "集計確認中",
       "placeLabel": "",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%A2%E3%82%B8%E3%82%A2%E3%83%B3%E3%83%AA%E3%83%A9%E3%82%AF%E3%82%BC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%20%E3%83%B4%E3%82%A3%E3%83%A9%20%E7%A6%8F%E5%B2%A1%E6%9D%B1%E5%BA%97%20%E7%A6%8F%E5%B2%A1%E3%83%BB%E5%8D%83%E6%97%A9",
-      "rank": 14
+      "rank": 15
     },
     {
       "en": "Baan Rak",
       "price": "",
       "name": "バーンラック 渋谷店",
-      "rank": 15,
+      "rank": 16,
       "area": "東京・渋谷",
       "placeLabel": "",
       "featured": false,
@@ -525,13 +547,13 @@
       "googleNote": "集計確認中",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%83%97%E3%83%A9%E3%82%B8%E3%83%A3%E3%82%AA%20%E5%BF%83%E6%96%8E%E6%A9%8B%E5%BA%97%20%E5%A4%A7%E9%98%AA%E3%83%BB%E5%BF%83%E6%96%8E%E6%A9%8B",
       "placeLabel": "",
-      "rank": 16
+      "rank": 17
     },
     {
       "en": "アジアエスタ",
       "price": "",
       "name": "ASIESTA 恵比寿店",
-      "rank": 17,
+      "rank": 18,
       "area": "東京・恵比寿",
       "placeLabel": "",
       "featured": false,
@@ -548,6 +570,28 @@
       "hpUrl": "https://beauty.hotpepper.jp/kr/slnH000684349/",
       "googleRating": 4.9,
       "googleReviews": 580
+    },
+    {
+      "name": "ガネーシャ 那覇2号店",
+      "en": "Ganesha Naha 2",
+      "region": "okinawa",
+      "area": "沖縄・那覇 西",
+      "address": "沖縄県那覇市西1-20-13 2階",
+      "hours": "10:00〜翌1:30（24時受付は60分まで）",
+      "price": "タイ古式60分 6,000円／90分 9,000円",
+      "point": "旭橋駅からサンシャイン通り方面へ徒歩約7分。西交差点近くの2階です。夜遅くに90分を希望する場合は開始時刻に注意しましょう。",
+      "source": "ホットペッパービューティー口コミ",
+      "url": "https://beauty.hotpepper.jp/kr/slnH000609934/",
+      "hpUrl": "https://beauty.hotpepper.jp/kr/slnH000609934/",
+      "hpRating": 4.88,
+      "rating": 4.88,
+      "hpReviews": 583,
+      "reviews": 583,
+      "googleNote": "集計確認中",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E6%B2%96%E7%B8%84%E7%9C%8C%E9%82%A3%E8%A6%87%E5%B8%82%E8%A5%BF1-20-13%202%E9%9A%8E%20%E3%82%AC%E3%83%8D%E3%83%BC%E3%82%B7%E3%83%A3%20%E9%82%A3%E8%A6%872%E5%8F%B7%E5%BA%97",
+      "quotes": [],
+      "featured": false,
+      "rank": 19
     },
     {
       "name": "チバソム",
@@ -569,13 +613,13 @@
       "googleNote": "集計確認中",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%83%81%E3%83%90%E3%82%BD%E3%83%A0%20%E5%8D%83%E8%91%89%E7%9C%8C%E5%8D%83%E8%91%89%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E6%9C%AC%E5%8D%83%E8%91%89%E7%94%BA4-1%201%E9%9A%8E",
       "quotes": [],
-      "rank": 18
+      "rank": 20
     },
     {
       "en": "アントレアモーラ",
       "price": "",
       "name": "AntreAmora タイ・マッサージ新橋",
-      "rank": 19,
+      "rank": 21,
       "area": "東京・新橋",
       "placeLabel": "",
       "featured": false,
@@ -613,7 +657,7 @@
       "hpReviews": 375,
       "hpUrl": "https://beauty.hotpepper.jp/kr/slnH000166923/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%83%9E%E3%83%83%E3%82%B5%E3%83%BC%E3%82%B8%E3%83%AB%E3%83%BC%E3%83%A0%E7%B8%81%20%E6%B0%B4%E5%89%8D%E5%AF%BA%E5%BA%97%20%E7%86%8A%E6%9C%AC%E3%83%BB%E6%B0%B4%E5%89%8D%E5%AF%BA",
-      "rank": 20
+      "rank": 22
     },
     {
       "name": "リラオリエンタル",
@@ -630,7 +674,7 @@
       "url": "https://beauty.hotpepper.jp/kr/slnH000354001/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%83%AA%E3%83%A9%E3%82%AA%E3%83%AA%E3%82%A8%E3%83%B3%E3%82%BF%E3%83%AB%20%E5%8C%97%E6%B5%B7%E9%81%93%E3%83%BB%E6%9C%AD%E5%B9%8C%20%E3%81%99%E3%81%99%E3%81%8D%E3%81%AE",
       "featured": false,
-      "rank": 21,
+      "rank": 23,
       "hpRating": 4.93,
       "hpReviews": 374,
       "hpUrl": "https://beauty.hotpepper.jp/kr/slnH000354001/",
@@ -657,7 +701,7 @@
       "googleNote": "集計確認中",
       "placeLabel": "",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%83%86%E3%82%A3%E3%83%BC%E3%83%B3%20%E3%82%A4%E3%82%B5%E3%83%BC%E3%83%B3%20%E5%85%B5%E5%BA%AB%E3%83%BB%E7%A5%9E%E6%88%B8%20%E6%B7%B1%E6%B1%9F",
-      "rank": 22
+      "rank": 24
     },
     {
       "name": "タイ古式マッサージアンドカフェ ワイルーム 静岡",
@@ -674,7 +718,7 @@
       "url": "https://wai-room.jp/access/shizuoka/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%BF%E3%82%A4%E5%8F%A4%E5%BC%8F%E3%83%9E%E3%83%83%E3%82%B5%E3%83%BC%E3%82%B8%E3%82%A2%E3%83%B3%E3%83%89%E3%82%AB%E3%83%95%E3%82%A7%20%E3%83%AF%E3%82%A4%E3%83%AB%E3%83%BC%E3%83%A0%20%E9%9D%99%E5%B2%A1%20%E9%9D%99%E5%B2%A1%E3%83%BB%E9%9D%99%E5%B2%A1%E9%A7%85",
       "featured": false,
-      "rank": 23,
+      "rank": 25,
       "hpRating": 4.83,
       "hpReviews": 389,
       "hpUrl": "https://beauty.hotpepper.jp/kr/slnH000368295/",
@@ -701,7 +745,7 @@
       "hpReviews": 333,
       "hpUrl": "https://beauty.hotpepper.jp/kr/slnH000621843/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%83%A9%E3%82%B9%E3%83%88%E3%83%AA%E3%82%BE%E3%83%BC%E3%83%88%20%E5%BA%83%E5%B3%B6%E3%83%BB%E4%B8%AD%E5%8C%BA%20%E5%A4%A7%E6%89%8B%E7%94%BA",
-      "rank": 24
+      "rank": 26
     },
     {
       "name": "タイ式リラクゼーション&おなかセラピー RIKYU 四条烏丸店",
@@ -723,7 +767,7 @@
       "googleNote": "集計確認中",
       "placeLabel": "",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%BF%E3%82%A4%E5%BC%8F%E3%83%AA%E3%83%A9%E3%82%AF%E3%82%BC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%26%E3%81%8A%E3%81%AA%E3%81%8B%E3%82%BB%E3%83%A9%E3%83%94%E3%83%BC%20RIKYU%20%E5%9B%9B%E6%9D%A1%E7%83%8F%E4%B8%B8%E5%BA%97%20%E4%BA%AC%E9%83%BD%E3%83%BB%E5%9B%9B%E6%9D%A1%E7%83%8F%E4%B8%B8",
-      "rank": 25
+      "rank": 27
     },
     {
       "name": "タイ古式マッサージ 空 クウ ソイ テラマチ",
@@ -740,7 +784,7 @@
       "url": "https://beauty.hotpepper.jp/kr/slnH000357510/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%BF%E3%82%A4%E5%8F%A4%E5%BC%8F%E3%83%9E%E3%83%83%E3%82%B5%E3%83%BC%E3%82%B8%20%E7%A9%BA%20%E3%82%AF%E3%82%A6%20%E3%82%BD%E3%82%A4%20%E3%83%86%E3%83%A9%E3%83%9E%E3%83%81%20%E4%BA%AC%E9%83%BD%E3%83%BB%E6%B2%B3%E5%8E%9F%E7%94%BA",
       "featured": false,
-      "rank": 26,
+      "rank": 28,
       "hpRating": 4.98,
       "hpReviews": 307,
       "hpUrl": "https://beauty.hotpepper.jp/kr/slnH000357510/",
@@ -762,7 +806,7 @@
       "url": "https://beauty.hotpepper.jp/kr/slnH000730131/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=BUA%20THAI%20SPA%20%E3%83%96%E3%82%A2%E3%82%BF%E3%82%A4%E3%82%B9%E3%83%91%20%E4%B8%8A%E9%87%8E",
       "featured": false,
-      "rank": 27,
+      "rank": 29,
       "hpRating": 4.85,
       "hpReviews": 37,
       "hpUrl": "https://beauty.hotpepper.jp/kr/slnH000730131/",
@@ -773,7 +817,7 @@
       "en": "グッドタイ",
       "price": "",
       "name": "GOOD THAI",
-      "rank": 28,
+      "rank": 30,
       "area": "大阪・梅田",
       "placeLabel": "",
       "featured": false,
@@ -811,29 +855,29 @@
       "hpReviews": 302,
       "hpUrl": "https://beauty.hotpepper.jp/kr/slnH000709243/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%A2%E3%82%B8%E3%82%A2%E3%83%B3%E3%83%AA%E3%83%A9%E3%82%AF%E3%82%BC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%20%E3%83%B4%E3%82%A3%E3%83%A9%20%E5%AE%AE%E5%9F%8E%E9%87%8E%E5%B9%B8%E7%94%BA%E5%BA%97%20%E5%AE%AE%E5%9F%8E%E3%83%BB%E4%BB%99%E5%8F%B0%20%E5%AE%AE%E5%9F%8E%E9%87%8E%E5%B9%B8%E7%94%BA",
-      "rank": 29
+      "rank": 31
     },
     {
       "name": "アジエスタ 大宮店(ASIESTA)",
       "en": "ASIESTA Omiya Saitama",
       "region": "kanto",
       "area": "埼玉・さいたま 大宮",
-      "rating": 4.77,
-      "reviews": 289,
-      "point": "大宮駅東口徒歩5分、全室完全個室。セラピスト全員がタイ政府認定資格取得の本格タイ古式で、ホットペッパービューティーは評価4.77・口コミ289件。",
+      "rating": 4.78,
+      "reviews": 288,
+      "point": "大宮駅東口から徒歩5分。完全個室で、電話受付は21時まで。タイ式整体とタイ古式マッサージは別メニューです。",
       "address": "埼玉県さいたま市大宮区宮町2-145-2 大宮STビル2F",
       "hours": "10:00〜23:00（電話受付21:00まで・年中無休）",
-      "price": "タイ古式／タイ伝統アロマリンパ60分 6,600円（初回限定1,100円OFFクーポン）",
+      "price": "タイ古式60分 7,700円／90分 11,000円",
       "url": "https://beauty.hotpepper.jp/kr/slnH000734665/",
       "source": "ホットペッパービューティー口コミ",
       "featured": false,
       "googleNote": "集計確認中",
       "placeLabel": "",
-      "hpRating": 4.77,
-      "hpReviews": 289,
+      "hpRating": 4.78,
+      "hpReviews": 288,
       "hpUrl": "https://beauty.hotpepper.jp/kr/slnH000734665/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%A2%E3%82%B8%E3%82%A8%E3%82%B9%E3%82%BF%20%E5%A4%A7%E5%AE%AE%E5%BA%97%28ASIESTA%29%20%E5%9F%BC%E7%8E%89%E3%83%BB%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%20%E5%A4%A7%E5%AE%AE",
-      "rank": 30
+      "rank": 32
     },
     {
       "name": "本格派タイ式マッサージ パックポーン ブランシュ 大通店",
@@ -850,7 +894,7 @@
       "url": "https://beauty.hotpepper.jp/kr/slnH000191369/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E6%9C%AC%E6%A0%BC%E6%B4%BE%E3%82%BF%E3%82%A4%E5%BC%8F%E3%83%9E%E3%83%83%E3%82%B5%E3%83%BC%E3%82%B8%20%E3%83%91%E3%83%83%E3%82%AF%E3%83%9D%E3%83%BC%E3%83%B3%20%E3%83%96%E3%83%A9%E3%83%B3%E3%82%B7%E3%83%A5%20%E5%A4%A7%E9%80%9A%E5%BA%97%20%E5%8C%97%E6%B5%B7%E9%81%93%E3%83%BB%E6%9C%AD%E5%B9%8C%20%E5%A4%A7%E9%80%9A",
       "featured": false,
-      "rank": 31,
+      "rank": 33,
       "hpRating": 4.95,
       "hpReviews": 231,
       "hpUrl": "https://beauty.hotpepper.jp/kr/slnH000191369/",
@@ -872,7 +916,7 @@
       "url": "https://carnavita.jp/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%AB%E3%83%AB%E3%83%8A%E3%83%B4%E3%82%A3%E3%83%BC%E3%82%BF%20%E9%9D%99%E5%B2%A1%E3%83%BB%E6%B5%9C%E6%9D%BE%20%E5%8D%8A%E7%94%B0%E5%B1%B1",
       "featured": false,
-      "rank": 32,
+      "rank": 34,
       "hpRating": 4.82,
       "hpReviews": 267,
       "hpUrl": "https://beauty.hotpepper.jp/kr/slnH000222016/",
@@ -899,7 +943,7 @@
       "hpReviews": 250,
       "hpUrl": "https://beauty.hotpepper.jp/kr/slnH000707474/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%A2%E3%82%B8%E3%82%A8%E3%82%B9%E3%82%BF%20%E4%BB%99%E5%8F%B0%E9%A7%85%E5%89%8D%E5%BA%97%28ASIESTA%29%20%E5%AE%AE%E5%9F%8E%E3%83%BB%E4%BB%99%E5%8F%B0%20%E4%BB%99%E5%8F%B0%E9%A7%85%E5%89%8D",
-      "rank": 33
+      "rank": 35
     },
     {
       "name": "うえまち オーキッドタイ古式マッサージ",
@@ -916,7 +960,7 @@
       "url": "https://beauty.hotpepper.jp/kr/slnH000421399/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%81%86%E3%81%88%E3%81%BE%E3%81%A1%20%E3%82%AA%E3%83%BC%E3%82%AD%E3%83%83%E3%83%89%E3%82%BF%E3%82%A4%E5%8F%A4%E5%BC%8F%E3%83%9E%E3%83%83%E3%82%B5%E3%83%BC%E3%82%B8%20%E5%A4%A7%E9%98%AA%E3%83%BB%E4%B8%8A%E6%9C%AC%E7%94%BA",
       "featured": false,
-      "rank": 34,
+      "rank": 36,
       "hpRating": 4.81,
       "hpReviews": 258,
       "hpUrl": "https://beauty.hotpepper.jp/kr/slnH000421399/",
@@ -943,13 +987,13 @@
       "hpReviews": 266,
       "hpUrl": "https://beauty.hotpepper.jp/kr/slnH000140995/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%BF%E3%82%A4%E5%8F%A4%E5%BC%8F%E3%83%AA%E3%83%A9%E3%82%AF%E3%82%BC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%20%E3%83%8A%E3%83%A0%E3%83%82%E3%83%A3%E3%82%A4%20%E5%BC%81%E5%A4%A9%E6%A9%8B%E5%BA%97%28Namjai%29%20%E6%96%B0%E6%BD%9F%E3%83%BB%E5%BC%81%E5%A4%A9%E6%A9%8B",
-      "rank": 35
+      "rank": 37
     },
     {
       "en": "アロマスパ モモ",
       "price": "",
       "name": "Aroma SPA MO_MO_ 天神店",
-      "rank": 36,
+      "rank": 38,
       "area": "福岡・天神",
       "placeLabel": "",
       "featured": false,
@@ -971,7 +1015,7 @@
       "en": "キンツギ スパ",
       "price": "",
       "name": "Kintsugi Spa",
-      "rank": 37,
+      "rank": 39,
       "area": "福岡・博多",
       "placeLabel": "",
       "featured": false,
@@ -1009,7 +1053,7 @@
       "hpReviews": 205,
       "hpUrl": "https://beauty.hotpepper.jp/kr/slnH000748173/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%83%8F%E3%83%AB%E3%83%88%20%E5%A4%A9%E6%96%87%E9%A4%A8%E5%BA%97%28HARUTO%29%20%E9%B9%BF%E5%85%90%E5%B3%B6%E3%83%BB%E5%A4%A9%E6%96%87%E9%A4%A8",
-      "rank": 38
+      "rank": 40
     },
     {
       "name": "アジエスタ 名古屋錦二丁目店",
@@ -1026,7 +1070,7 @@
       "url": "https://asiesta.net/nagoya/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%A2%E3%82%B8%E3%82%A8%E3%82%B9%E3%82%BF%20%E5%90%8D%E5%8F%A4%E5%B1%8B%E9%8C%A6%E4%BA%8C%E4%B8%81%E7%9B%AE%E5%BA%97%20%E6%84%9B%E7%9F%A5%E3%83%BB%E5%90%8D%E5%8F%A4%E5%B1%8B%20%E9%8C%A6%E3%83%BB%E4%B8%B8%E3%81%AE%E5%86%85",
       "featured": false,
-      "rank": 39,
+      "rank": 41,
       "hpRating": 4.7,
       "hpReviews": 271,
       "hpUrl": "https://beauty.hotpepper.jp/kr/slnH000675312/review/",
@@ -1053,13 +1097,13 @@
       "googleNote": "集計確認中",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%83%9B%E3%82%B0%E3%82%BF%E3%82%A4%EF%BC%88Hogu%20Thai%EF%BC%89%20%E5%A4%A7%E9%98%AA%E3%83%BB%E6%9C%AC%E7%94%BA",
       "placeLabel": "",
-      "rank": 40
+      "rank": 42
     },
     {
       "en": "Faahsai Traditional Thai Massage",
       "price": "タイ古式60分 5,500円／90分 7,500円",
       "name": "タイ古式マッサージ ファーサイ 関内",
-      "rank": 41,
+      "rank": 43,
       "area": "神奈川・横浜 関内",
       "placeLabel": "",
       "featured": false,
@@ -1092,7 +1136,7 @@
       "url": "https://tnngeinthaispa.com/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%83%88%E3%82%A5%E3%83%B3%E3%82%B0%E3%83%B3%20%E3%82%BF%E3%82%A4%E3%82%B9%E3%83%91%20%E7%A5%9E%E6%A5%BD%E5%9D%82",
       "featured": false,
-      "rank": 42,
+      "rank": 44,
       "hpNote": "ホットペッパービューティー掲載なし",
       "googleRating": 4.9,
       "googleReviews": 188
@@ -1101,7 +1145,7 @@
       "en": "シーエム タイマッサージ アンド スパ",
       "price": "",
       "name": "CM Thai massage & Spa",
-      "rank": 43,
+      "rank": 45,
       "area": "愛知・名古屋 栄",
       "placeLabel": "",
       "featured": false,
@@ -1139,29 +1183,29 @@
       "googleNote": "集計確認中",
       "placeLabel": "",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E6%89%8B%E3%82%82%E3%81%BF%E8%81%B7%E4%BA%BA%20%E9%8C%A6%E3%83%BB%E6%A0%84%E6%9C%AC%E5%BA%97%20%E6%84%9B%E7%9F%A5%E3%83%BB%E5%90%8D%E5%8F%A4%E5%B1%8B%20%E9%8C%A6%E3%83%BB%E6%A0%84",
-      "rank": 44
+      "rank": 46
     },
     {
       "name": "アジアンリラクゼーション ヴィラ 大宮店",
       "en": "asian relaxation villa Omiya Saitama",
       "region": "kanto",
       "area": "埼玉・さいたま 大宮",
-      "rating": 4.8,
-      "reviews": 196,
-      "point": "大宮の完全個室サロンでタイ古式・バリ式リンパ・もみほぐしが受けられます。駐車場4台あり。ホットペッパービューティーは評価4.80・口コミ196件。",
+      "rating": 4.81,
+      "reviews": 200,
+      "point": "大宮駅西口から徒歩15分、鉄道博物館駅から徒歩13分。完全個室で、45分と60分では受付できる時刻が異なるため、予約枠を確認しましょう。",
       "address": "埼玉県さいたま市大宮区大成町2-188",
-      "hours": "11:00〜21:00（最終受付20:15）",
-      "price": "本場タイ古式マッサージ60分 女性5,100円／男性5,500円（新規クーポン）",
+      "hours": "11:00〜21:00（20:15最終受付は45分コースのみ）",
+      "price": "タイ古式60分 女性5,300円／男性5,700円",
       "url": "https://beauty.hotpepper.jp/kr/slnH000423546/",
       "source": "ホットペッパービューティー口コミ",
       "featured": false,
       "googleNote": "集計確認中",
       "placeLabel": "",
-      "hpRating": 4.8,
-      "hpReviews": 196,
+      "hpRating": 4.81,
+      "hpReviews": 200,
       "hpUrl": "https://beauty.hotpepper.jp/kr/slnH000423546/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%A2%E3%82%B8%E3%82%A2%E3%83%B3%E3%83%AA%E3%83%A9%E3%82%AF%E3%82%BC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%20%E3%83%B4%E3%82%A3%E3%83%A9%20%E5%A4%A7%E5%AE%AE%E5%BA%97%20%E5%9F%BC%E7%8E%89%E3%83%BB%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%20%E5%A4%A7%E5%AE%AE",
-      "rank": 45
+      "rank": 47
     },
     {
       "name": "タイ古式アンドもみほぐし 上土店",
@@ -1183,7 +1227,7 @@
       "hpReviews": 169,
       "hpUrl": "https://beauty.hotpepper.jp/kr/slnH000472194/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%BF%E3%82%A4%E5%8F%A4%E5%BC%8F%E3%82%A2%E3%83%B3%E3%83%89%E3%82%82%E3%81%BF%E3%81%BB%E3%81%90%E3%81%97%20%E4%B8%8A%E5%9C%9F%E5%BA%97%20%E9%9D%99%E5%B2%A1%E3%83%BB%E4%B8%8A%E5%9C%9F",
-      "rank": 46
+      "rank": 48
     },
     {
       "name": "タイリラクゼーション バオバオ",
@@ -1200,7 +1244,7 @@
       "url": "https://thairelaxation-baobao.jp/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%BF%E3%82%A4%E3%83%AA%E3%83%A9%E3%82%AF%E3%82%BC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%20%E3%83%90%E3%82%AA%E3%83%90%E3%82%AA%20%E5%B7%9D%E5%B4%8E",
       "featured": false,
-      "rank": 47,
+      "rank": 49,
       "hpRating": 4.83,
       "hpReviews": 183,
       "hpUrl": "https://beauty.hotpepper.jp/kr/slnH000665299/review/",
@@ -1227,7 +1271,7 @@
       "googleNote": "集計確認中",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%AB%E3%82%AA%E3%83%AA%E3%82%A2%20%E7%AC%AC2%E3%83%93%E3%83%AB%E5%BA%97%20%E5%A4%A7%E9%98%AA%E3%83%BB%E6%A2%85%E7%94%B0",
       "placeLabel": "",
-      "rank": 48
+      "rank": 50
     },
     {
       "name": "タイ古式マッサージ ASHIYAバンクンメイ 三宮店",
@@ -1244,7 +1288,7 @@
       "url": "https://www.bankunmei-s.com/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%BF%E3%82%A4%E5%8F%A4%E5%BC%8F%E3%83%9E%E3%83%83%E3%82%B5%E3%83%BC%E3%82%B8%20ASHIYA%E3%83%90%E3%83%B3%E3%82%AF%E3%83%B3%E3%83%A1%E3%82%A4%20%E4%B8%89%E5%AE%AE%E5%BA%97%20%E5%85%B5%E5%BA%AB%E3%83%BB%E7%A5%9E%E6%88%B8%20%E4%B8%89%E5%AE%AE",
       "featured": false,
-      "rank": 49,
+      "rank": 51,
       "hpNote": "ホットペッパービューティー掲載なし",
       "googleRating": 4.8,
       "googleReviews": 182
@@ -1269,7 +1313,7 @@
       "hpReviews": 187,
       "hpUrl": "https://beauty.hotpepper.jp/kr/slnH000659691/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%A2%E3%82%B8%E3%82%A8%E3%82%B9%E3%82%BF%20%E4%BB%99%E5%8F%B0%E4%B8%80%E7%95%AA%E7%94%BA%E5%BA%97%28ASIESTA%29%20%E5%AE%AE%E5%9F%8E%E3%83%BB%E4%BB%99%E5%8F%B0%20%E4%B8%80%E7%95%AA%E7%94%BA",
-      "rank": 50
+      "rank": 52
     },
     {
       "name": "タイ古式マッサージ チェンマイ 神戸三宮",
@@ -1286,7 +1330,7 @@
       "url": "https://beauty.hotpepper.jp/kr/slnH000725401/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%BF%E3%82%A4%E5%8F%A4%E5%BC%8F%E3%83%9E%E3%83%83%E3%82%B5%E3%83%BC%E3%82%B8%20%E3%83%81%E3%82%A7%E3%83%B3%E3%83%9E%E3%82%A4%20%E7%A5%9E%E6%88%B8%E4%B8%89%E5%AE%AE%20%E5%85%B5%E5%BA%AB%E3%83%BB%E7%A5%9E%E6%88%B8%20%E4%B8%89%E5%AE%AE",
       "featured": false,
-      "rank": 51,
+      "rank": 53,
       "hpRating": 3.73,
       "hpReviews": 37,
       "hpUrl": "https://beauty.hotpepper.jp/kr/slnH000725401/",
@@ -1313,7 +1357,7 @@
       "hpReviews": 154,
       "hpUrl": "https://beauty.hotpepper.jp/kr/slnH000413513/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%A2%E3%82%B8%E3%82%A2%E3%83%B3%E3%82%B5%E3%83%AD%E3%83%B3%20%E3%83%A9%E3%83%AF%E3%83%B3%E3%82%BF%E3%82%A4%20%E6%96%B0%E6%BD%9F%E3%83%BB%E6%96%B0%E6%BD%9F%E9%A7%85%E5%89%8D",
-      "rank": 52
+      "rank": 54
     },
     {
       "name": "アジアン リラクゼーション ヴィラ 南福岡店",
@@ -1335,7 +1379,7 @@
       "googleNote": "集計確認中",
       "placeLabel": "",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%A2%E3%82%B8%E3%82%A2%E3%83%B3%20%E3%83%AA%E3%83%A9%E3%82%AF%E3%82%BC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%20%E3%83%B4%E3%82%A3%E3%83%A9%20%E5%8D%97%E7%A6%8F%E5%B2%A1%E5%BA%97%20%E7%A6%8F%E5%B2%A1%E3%83%BB%E5%8D%97%E7%A6%8F%E5%B2%A1",
-      "rank": 53
+      "rank": 55
     },
     {
       "name": "ラダシア 用宗HUTPARK店(LADASIA)",
@@ -1357,7 +1401,7 @@
       "hpReviews": 146,
       "hpUrl": "https://beauty.hotpepper.jp/kr/slnH000705061/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%83%A9%E3%83%80%E3%82%B7%E3%82%A2%20%E7%94%A8%E5%AE%97HUTPARK%E5%BA%97%28LADASIA%29%20%E9%9D%99%E5%B2%A1%E3%83%BB%E7%94%A8%E5%AE%97",
-      "rank": 54
+      "rank": 56
     },
     {
       "name": "チャアム(cha am)",
@@ -1379,7 +1423,7 @@
       "googleNote": "集計確認中",
       "placeLabel": "",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%83%81%E3%83%A3%E3%82%A2%E3%83%A0%28cha%20am%29%20%E5%8C%97%E6%B5%B7%E9%81%93%E3%83%BB%E6%9C%AD%E5%B9%8C%20%E5%8C%9718%E6%9D%A1%E3%83%BB%E5%8C%9724%E6%9D%A1",
-      "rank": 55
+      "rank": 57
     },
     {
       "name": "アジアンリラクゼーション ヴィラ 東札幌店",
@@ -1401,7 +1445,7 @@
       "googleNote": "集計確認中",
       "placeLabel": "",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%A2%E3%82%B8%E3%82%A2%E3%83%B3%E3%83%AA%E3%83%A9%E3%82%AF%E3%82%BC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%20%E3%83%B4%E3%82%A3%E3%83%A9%20%E6%9D%B1%E6%9C%AD%E5%B9%8C%E5%BA%97%20%E5%8C%97%E6%B5%B7%E9%81%93%E3%83%BB%E6%9C%AD%E5%B9%8C%20%E6%9D%B1%E6%9C%AD%E5%B9%8C",
-      "rank": 56
+      "rank": 58
     },
     {
       "name": "タイ古式マッサージ クワームスック 元町店",
@@ -1423,13 +1467,35 @@
       "googleNote": "集計確認中",
       "placeLabel": "",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%BF%E3%82%A4%E5%8F%A4%E5%BC%8F%E3%83%9E%E3%83%83%E3%82%B5%E3%83%BC%E3%82%B8%20%E3%82%AF%E3%83%AF%E3%83%BC%E3%83%A0%E3%82%B9%E3%83%83%E3%82%AF%20%E5%85%83%E7%94%BA%E5%BA%97%20%E5%85%B5%E5%BA%AB%E3%83%BB%E7%A5%9E%E6%88%B8%20%E5%85%83%E7%94%BA",
-      "rank": 57
+      "rank": 59
+    },
+    {
+      "name": "アジエスタ 那覇国際通り店",
+      "en": "ASIESTA Naha",
+      "region": "okinawa",
+      "area": "沖縄・那覇 久茂地",
+      "address": "沖縄県那覇市久茂地3-8-6 新星LAFTEビル3階",
+      "hours": "12:00〜翌2:00",
+      "price": "タイ古式60分 7,700円／90分 11,000円",
+      "point": "県庁前駅から徒歩3分、美栄橋駅から徒歩7分。タイ式整体とタイ古式マッサージは別メニューなので予約時に名称を確認してください。",
+      "source": "ホットペッパービューティー口コミ",
+      "url": "https://beauty.hotpepper.jp/kr/slnH000720823/",
+      "hpUrl": "https://beauty.hotpepper.jp/kr/slnH000720823/",
+      "hpRating": 4.78,
+      "rating": 4.78,
+      "hpReviews": 170,
+      "reviews": 170,
+      "googleNote": "集計確認中",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E6%B2%96%E7%B8%84%E7%9C%8C%E9%82%A3%E8%A6%87%E5%B8%82%E4%B9%85%E8%8C%82%E5%9C%B03-8-6%20%E6%96%B0%E6%98%9FLAFTE%E3%83%93%E3%83%AB3%E9%9A%8E%20%E3%82%A2%E3%82%B8%E3%82%A8%E3%82%B9%E3%82%BF%20%E9%82%A3%E8%A6%87%E5%9B%BD%E9%9A%9B%E9%80%9A%E3%82%8A%E5%BA%97",
+      "quotes": [],
+      "featured": false,
+      "rank": 60
     },
     {
       "en": "アジア タイ式マッサージ",
       "price": "",
       "name": "Asiaタイ式マッサージ 札幌タイもみ",
-      "rank": 58,
+      "rank": 61,
       "area": "北海道・札幌",
       "placeLabel": "",
       "featured": false,
@@ -1449,7 +1515,7 @@
       "en": "ラック タイマッサージ",
       "price": "",
       "name": "Luck Thai Massage",
-      "rank": 59,
+      "rank": 62,
       "area": "大阪・心斎橋",
       "placeLabel": "",
       "featured": false,
@@ -1480,7 +1546,7 @@
       "url": "https://beauty.hotpepper.jp/kr/slnH000166927/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%83%9E%E3%83%83%E3%82%B5%E3%83%BC%E3%82%B8%E3%83%AB%E3%83%BC%E3%83%A0%E7%B8%81%20%E5%91%B3%E5%99%8C%E5%A4%A9%E7%A5%9E%E5%BA%97%20%E7%86%8A%E6%9C%AC%E3%83%BB%E5%91%B3%E5%99%8C%E5%A4%A9%E7%A5%9E",
       "featured": false,
-      "rank": 60,
+      "rank": 63,
       "hpRating": 4.84,
       "hpReviews": 155,
       "hpUrl": "https://beauty.hotpepper.jp/kr/slnH000166927/",
@@ -1507,13 +1573,13 @@
       "hpReviews": 110,
       "hpUrl": "https://beauty.hotpepper.jp/kr/slnH000500834/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%83%88%E3%83%BC%E3%82%AF%E3%82%BB%E3%83%B3%20%E3%83%93%E3%83%8F%E3%83%BC%E3%83%A9%20%E9%B9%BF%E5%85%90%E5%B3%B6%E3%83%BB%E9%B4%A8%E6%B1%A0",
-      "rank": 61
+      "rank": 64
     },
     {
       "en": "ブルーミー タイ古式＆オイルマッサージ",
       "price": "タイ古式90分 13,000円（60分は要確認）",
       "name": "横浜マッサージ Bloomii 横浜関内店",
-      "rank": 62,
+      "rank": 65,
       "area": "神奈川・横浜 関内",
       "placeLabel": "",
       "featured": false,
@@ -1546,7 +1612,7 @@
       "url": "https://beauty.hotpepper.jp/kr/slnH000402837/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%BF%E3%82%A4%E5%8F%A4%E5%BC%8F%E3%82%A2%E3%83%B3%E3%83%89%E3%82%A2%E3%83%AD%E3%83%9E%20%E3%82%86%E3%82%8B%E3%82%8A%E3%82%89%20%E4%BA%AC%E9%83%BD%E3%83%BB%E6%B2%B3%E5%8E%9F%E7%94%BA",
       "featured": false,
-      "rank": 63,
+      "rank": 66,
       "hpRating": 4.89,
       "hpReviews": 116,
       "hpUrl": "https://beauty.hotpepper.jp/kr/slnH000402837/",
@@ -1573,7 +1639,7 @@
       "hpReviews": 152,
       "hpUrl": "https://beauty.hotpepper.jp/kr/slnH000446809/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%A2%E3%82%B8%E3%82%A2%E3%83%B3%E3%83%AA%E3%83%A9%E3%82%AF%E3%82%BC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%20%E3%83%B4%E3%82%A3%E3%83%A9%20%E6%AE%B5%E5%8E%9F%E5%BA%97%20%E5%BA%83%E5%B3%B6%E3%83%BB%E5%8D%97%E5%8C%BA%20%E6%AE%B5%E5%8E%9F",
-      "rank": 64
+      "rank": 67
     },
     {
       "name": "アジエスタ 新静岡駅前店(ASIESTA)",
@@ -1595,7 +1661,7 @@
       "hpReviews": 120,
       "hpUrl": "https://beauty.hotpepper.jp/kr/slnH000796637/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%A2%E3%82%B8%E3%82%A8%E3%82%B9%E3%82%BF%20%E6%96%B0%E9%9D%99%E5%B2%A1%E9%A7%85%E5%89%8D%E5%BA%97%28ASIESTA%29%20%E9%9D%99%E5%B2%A1%E3%83%BB%E6%96%B0%E9%9D%99%E5%B2%A1",
-      "rank": 65
+      "rank": 68
     },
     {
       "name": "サンティタムの風",
@@ -1617,29 +1683,7 @@
       "hpReviews": 108,
       "hpUrl": "https://beauty.hotpepper.jp/kr/slnH000624355/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%B5%E3%83%B3%E3%83%86%E3%82%A3%E3%82%BF%E3%83%A0%E3%81%AE%E9%A2%A8%20%E9%B9%BF%E5%85%90%E5%B3%B6%E3%83%BB%E4%B8%8A%E8%8D%92%E7%94%B0",
-      "rank": 66
-    },
-    {
-      "name": "ラダシア 浦和店(LADASIA)",
-      "en": "LADASIA Urawa Saitama",
-      "region": "kanto",
-      "area": "埼玉・さいたま 浦和",
-      "rating": 4.85,
-      "reviews": 109,
-      "point": "JR浦和駅東口徒歩5分以内、全室完全個室のタイ古式専門店。ホットペッパービューティーは評価4.85・口コミ109件。",
-      "address": "埼玉県さいたま市浦和区東高砂町22-2 メゾンムラカミ1F",
-      "hours": "10:00〜22:00（最終受付21:00・年中無休、年末年始休み）",
-      "price": "タイ古式マッサージ60分 5,800円（初回限定クーポン）",
-      "url": "https://beauty.hotpepper.jp/kr/slnH000675424/",
-      "source": "ホットペッパービューティー口コミ",
-      "featured": false,
-      "googleNote": "集計確認中",
-      "placeLabel": "",
-      "hpRating": 4.85,
-      "hpReviews": 109,
-      "hpUrl": "https://beauty.hotpepper.jp/kr/slnH000675424/",
-      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%83%A9%E3%83%80%E3%82%B7%E3%82%A2%20%E6%B5%A6%E5%92%8C%E5%BA%97%28LADASIA%29%20%E5%9F%BC%E7%8E%89%E3%83%BB%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%20%E6%B5%A6%E5%92%8C",
-      "rank": 67
+      "rank": 69
     },
     {
       "name": "ガネーシャ 名古屋上前津",
@@ -1661,7 +1705,73 @@
       "googleNote": "集計確認中",
       "placeLabel": "",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%AC%E3%83%8D%E3%83%BC%E3%82%B7%E3%83%A3%20%E5%90%8D%E5%8F%A4%E5%B1%8B%E4%B8%8A%E5%89%8D%E6%B4%A5%20%E6%84%9B%E7%9F%A5%E3%83%BB%E5%90%8D%E5%8F%A4%E5%B1%8B%20%E4%B8%8A%E5%89%8D%E6%B4%A5",
-      "rank": 68
+      "rank": 70
+    },
+    {
+      "name": "ラダシア 浦和店(LADASIA)",
+      "en": "LADASIA Urawa Saitama",
+      "region": "kanto",
+      "area": "埼玉・さいたま 浦和",
+      "rating": 4.85,
+      "reviews": 108,
+      "point": "浦和駅東口から徒歩5分の完全個室店。最終受付は21時です。90分コースは閉店時間から逆算して開始時刻を確認しましょう。",
+      "address": "埼玉県さいたま市浦和区東高砂町22-2 メゾンムラカミ1F",
+      "hours": "10:00〜22:00（最終受付21:00・年中無休、年末年始休み）",
+      "price": "タイ古式60分 6,300円／90分 9,200円",
+      "url": "https://beauty.hotpepper.jp/kr/slnH000675424/",
+      "source": "ホットペッパービューティー口コミ",
+      "featured": false,
+      "googleNote": "集計確認中",
+      "placeLabel": "",
+      "hpRating": 4.85,
+      "hpReviews": 108,
+      "hpUrl": "https://beauty.hotpepper.jp/kr/slnH000675424/",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%83%A9%E3%83%80%E3%82%B7%E3%82%A2%20%E6%B5%A6%E5%92%8C%E5%BA%97%28LADASIA%29%20%E5%9F%BC%E7%8E%89%E3%83%BB%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%20%E6%B5%A6%E5%92%8C",
+      "rank": 71
+    },
+    {
+      "name": "乃はす金澤",
+      "en": "Nohasu Kanazawa",
+      "region": "chubu",
+      "area": "石川・金沢 千木町",
+      "address": "石川県金沢市千木町ル201 ヴィラプランタンI 102号室",
+      "hours": "9:00〜24:00（最終受付22:30）",
+      "price": "床もみ・タイ古式60分 4,600円／90分 6,900円",
+      "point": "金沢東インター近くで、午前9時から営業。床で受けるタイ古式と一般のもみほぐしでは料金が異なります。",
+      "source": "ホットペッパービューティー口コミ",
+      "url": "https://beauty.hotpepper.jp/kr/slnH000546218/",
+      "hpUrl": "https://beauty.hotpepper.jp/kr/slnH000546218/",
+      "hpRating": 4.77,
+      "rating": 4.77,
+      "hpReviews": 116,
+      "reviews": 116,
+      "googleNote": "集計確認中",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E7%9F%B3%E5%B7%9D%E7%9C%8C%E9%87%91%E6%B2%A2%E5%B8%82%E5%8D%83%E6%9C%A8%E7%94%BA%E3%83%AB201%20%E3%83%B4%E3%82%A3%E3%83%A9%E3%83%97%E3%83%A9%E3%83%B3%E3%82%BF%E3%83%B3I%20102%E5%8F%B7%E5%AE%A4%20%E4%B9%83%E3%81%AF%E3%81%99%E9%87%91%E6%BE%A4",
+      "quotes": [],
+      "featured": false,
+      "rank": 72
+    },
+    {
+      "name": "ラクサー おもろまち",
+      "en": "RAKSAA",
+      "region": "okinawa",
+      "area": "沖縄・那覇 おもろまち",
+      "address": "沖縄県那覇市おもろまち4-16-18 204号室",
+      "hours": "10:00〜翌1:00（最終受付24:00、金曜は要確認）",
+      "price": "タイ古式60分 7,000円／90分 10,000円",
+      "point": "おもろまち駅から徒歩5分の完全個室サロン。駐車場があり、車で移動する場合にも候補になります。金曜は営業時間が異なる場合があります。",
+      "source": "ホットペッパービューティー口コミ",
+      "url": "https://beauty.hotpepper.jp/kr/slnH000738209/",
+      "hpUrl": "https://beauty.hotpepper.jp/kr/slnH000738209/",
+      "hpRating": 4.91,
+      "rating": 4.91,
+      "hpReviews": 98,
+      "reviews": 98,
+      "googleNote": "集計確認中",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E6%B2%96%E7%B8%84%E7%9C%8C%E9%82%A3%E8%A6%87%E5%B8%82%E3%81%8A%E3%82%82%E3%82%8D%E3%81%BE%E3%81%A14-16-18%20204%E5%8F%B7%E5%AE%A4%20%E3%83%A9%E3%82%AF%E3%82%B5%E3%83%BC%20%E3%81%8A%E3%82%82%E3%82%8D%E3%81%BE%E3%81%A1",
+      "quotes": [],
+      "featured": false,
+      "rank": 73
     },
     {
       "name": "サバーイ サバーイ(SABAHI SABAHI)",
@@ -1683,7 +1793,7 @@
       "hpReviews": 106,
       "hpUrl": "https://beauty.hotpepper.jp/kr/slnH000332271/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%B5%E3%83%90%E3%83%BC%E3%82%A4%20%E3%82%B5%E3%83%90%E3%83%BC%E3%82%A4%28SABAHI%20SABAHI%29%20%E7%86%8A%E6%9C%AC%E3%83%BB%E4%BA%AC%E7%94%BA",
-      "rank": 69
+      "rank": 74
     },
     {
       "name": "アユーラ(Ayu-ra)",
@@ -1705,7 +1815,7 @@
       "hpReviews": 109,
       "hpUrl": "https://beauty.hotpepper.jp/kr/slnH000710205/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%A2%E3%83%A6%E3%83%BC%E3%83%A9%28Ayu-ra%29%20%E5%AE%AE%E5%9F%8E%E3%83%BB%E4%BB%99%E5%8F%B0%20%E9%8C%A6%E7%94%BA",
-      "rank": 70
+      "rank": 75
     },
     {
       "name": "ハナウタ",
@@ -1727,13 +1837,13 @@
       "hpReviews": 104,
       "hpUrl": "https://beauty.hotpepper.jp/kr/slnH000725977/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%83%8F%E3%83%8A%E3%82%A6%E3%82%BF%20%E7%86%8A%E6%9C%AC%E3%83%BB%E4%B8%8A%E9%80%9A%EF%BC%88%E5%8D%97%E5%9D%AA%E4%BA%95%E7%94%BA%EF%BC%89",
-      "rank": 71
+      "rank": 76
     },
     {
       "en": "シーソック",
       "price": "タイ古式 2,700円〜",
       "name": "シーソック（SRISUK）",
-      "rank": 72,
+      "rank": 77,
       "area": "京都・烏丸",
       "placeLabel": "",
       "featured": false,
@@ -1758,10 +1868,10 @@
       "area": "埼玉・さいたま 浦和西口",
       "rating": 4.93,
       "reviews": 83,
-      "point": "JR浦和駅西口徒歩7分、浦和で20年・スクール併設のタイ古式店。半個室で受けられ、ホットペッパービューティーは評価4.93・口コミ83件。",
+      "point": "浦和駅西口から徒歩7分、北口から徒歩6分の半個室店。日曜・祝日は19時40分までです。",
       "address": "埼玉県さいたま市浦和区仲町2-15-9 西山ビル3F",
       "hours": "平日・土10:00〜21:40／日・祝11:00〜19:40（予約優先）",
-      "price": "本格タイ古式マッサージ70分（足浴10分込）5,800円（新規お試し）",
+      "price": "タイ古式70分 6,000円（足浴10分込み）",
       "url": "https://beauty.hotpepper.jp/kr/slnH000059843/",
       "source": "ホットペッパービューティー口コミ",
       "featured": false,
@@ -1771,7 +1881,7 @@
       "hpReviews": 83,
       "hpUrl": "https://beauty.hotpepper.jp/kr/slnH000059843/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%BF%E3%82%A4%E5%8F%A4%E5%BC%8F%E3%83%9E%E3%83%83%E3%82%B5%E3%83%BC%E3%82%B8%20%E3%82%A2%E3%83%AB%E3%83%B3%20%E5%9F%BC%E7%8E%89%E3%83%BB%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%20%E6%B5%A6%E5%92%8C%E8%A5%BF%E5%8F%A3",
-      "rank": 73
+      "rank": 78
     },
     {
       "name": "アリータイマッサージサロン(AREE THAI MASSAGE SALON)",
@@ -1793,7 +1903,7 @@
       "googleNote": "集計確認中",
       "placeLabel": "",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%A2%E3%83%AA%E3%83%BC%E3%82%BF%E3%82%A4%E3%83%9E%E3%83%83%E3%82%B5%E3%83%BC%E3%82%B8%E3%82%B5%E3%83%AD%E3%83%B3%28AREE%20THAI%20MASSAGE%20SALON%29%20%E4%BA%AC%E9%83%BD%E3%83%BB%E5%9B%9B%E6%9D%A1%E7%83%8F%E4%B8%B8",
-      "rank": 74
+      "rank": 79
     },
     {
       "name": "タイ古式けんまい",
@@ -1815,7 +1925,7 @@
       "hpReviews": 77,
       "hpUrl": "https://beauty.hotpepper.jp/kr/slnH000692188/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%BF%E3%82%A4%E5%8F%A4%E5%BC%8F%E3%81%91%E3%82%93%E3%81%BE%E3%81%84%20%E5%B2%A1%E5%B1%B1%E3%83%BB%E5%80%89%E6%95%B7%E9%A7%85%E5%89%8D%EF%BC%88%E7%BE%8E%E5%92%8C%EF%BC%89",
-      "rank": 75
+      "rank": 80
     },
     {
       "name": "アジアンフィーリング アイサワン 中洲店",
@@ -1837,7 +1947,7 @@
       "googleNote": "集計確認中",
       "placeLabel": "",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%A2%E3%82%B8%E3%82%A2%E3%83%B3%E3%83%95%E3%82%A3%E3%83%BC%E3%83%AA%E3%83%B3%E3%82%B0%20%E3%82%A2%E3%82%A4%E3%82%B5%E3%83%AF%E3%83%B3%20%E4%B8%AD%E6%B4%B2%E5%BA%97%20%E7%A6%8F%E5%B2%A1%E3%83%BB%E4%B8%AD%E6%B4%B2",
-      "rank": 76
+      "rank": 81
     },
     {
       "name": "アジアンリラクゼーション ヴィラ 大阪JR福島駅前店",
@@ -1859,7 +1969,7 @@
       "googleNote": "集計確認中",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%A2%E3%82%B8%E3%82%A2%E3%83%B3%E3%83%AA%E3%83%A9%E3%82%AF%E3%82%BC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%20%E3%83%B4%E3%82%A3%E3%83%A9%20%E5%A4%A7%E9%98%AAJR%E7%A6%8F%E5%B3%B6%E9%A7%85%E5%89%8D%E5%BA%97%20%E5%A4%A7%E9%98%AA%E3%83%BB%E7%A6%8F%E5%B3%B6",
       "placeLabel": "",
-      "rank": 77
+      "rank": 82
     },
     {
       "name": "ナーラック（naa rak）",
@@ -1881,7 +1991,7 @@
       "googleNote": "集計確認中",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%83%8A%E3%83%BC%E3%83%A9%E3%83%83%E3%82%AF%EF%BC%88naa%20rak%EF%BC%89%20%E5%A4%A7%E9%98%AA%E3%83%BB%E6%A2%85%E7%94%B0",
       "placeLabel": "",
-      "rank": 78
+      "rank": 83
     },
     {
       "name": "イリュージョン 稲毛",
@@ -1903,7 +2013,7 @@
       "googleNote": "集計確認中",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%A4%E3%83%AA%E3%83%A5%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3%20%E7%A8%B2%E6%AF%9B%20%E5%8D%83%E8%91%89%E7%9C%8C%E5%8D%83%E8%91%89%E5%B8%82%E7%A8%B2%E6%AF%9B%E5%8C%BA%E7%A8%B2%E6%AF%9B%E6%9D%B13-8-13%EF%BC%88%E8%A9%B3%E7%B4%B0%E3%81%AF%E4%BA%88%E7%B4%84%E7%A2%BA%E5%AE%9A%E5%BE%8C%EF%BC%89",
       "quotes": [],
-      "rank": 79
+      "rank": 84
     },
     {
       "name": "タイ古式マッサージサロン Neru（ネル）",
@@ -1925,7 +2035,7 @@
       "hpReviews": 92,
       "hpUrl": "https://beauty.hotpepper.jp/kr/slnH000667253/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%BF%E3%82%A4%E5%8F%A4%E5%BC%8F%E3%83%9E%E3%83%83%E3%82%B5%E3%83%BC%E3%82%B8%E3%82%B5%E3%83%AD%E3%83%B3%20Neru%EF%BC%88%E3%83%8D%E3%83%AB%EF%BC%89%20%E5%BA%83%E5%B3%B6%E3%83%BB%E5%BB%BF%E6%97%A5%E5%B8%82%20%E5%AE%AE%E5%86%85%E4%B8%B2%E6%88%B8",
-      "rank": 80
+      "rank": 85
     },
     {
       "name": "ラダシア 岡山駅前店(LADASIA)",
@@ -1947,7 +2057,7 @@
       "hpReviews": 86,
       "hpUrl": "https://beauty.hotpepper.jp/kr/slnH000690896/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%83%A9%E3%83%80%E3%82%B7%E3%82%A2%20%E5%B2%A1%E5%B1%B1%E9%A7%85%E5%89%8D%E5%BA%97%28LADASIA%29%20%E5%B2%A1%E5%B1%B1%E3%83%BB%E5%B2%A1%E5%B1%B1%E9%A7%85%E5%89%8D",
-      "rank": 81
+      "rank": 86
     },
     {
       "name": "うたたね タイ古式マッサージ",
@@ -1969,29 +2079,7 @@
       "googleNote": "集計確認中",
       "placeLabel": "",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%81%86%E3%81%9F%E3%81%9F%E3%81%AD%20%E3%82%BF%E3%82%A4%E5%8F%A4%E5%BC%8F%E3%83%9E%E3%83%83%E3%82%B5%E3%83%BC%E3%82%B8%20%E6%84%9B%E7%9F%A5%E3%83%BB%E5%90%8D%E5%8F%A4%E5%B1%8B%20%E5%90%8D%E9%A7%85",
-      "rank": 82
-    },
-    {
-      "name": "アルン 浦和東口(Arun)",
-      "en": "Arun Urawa Higashiguchi Saitama",
-      "region": "kanto",
-      "area": "埼玉・さいたま 浦和東口",
-      "rating": 4.89,
-      "reviews": 67,
-      "point": "浦和駅東口徒歩2分、浦和で20年の実績を重ねるArun浦和の2号店。個室でタイ古式が受けられ、ホットペッパービューティーは評価4.89・口コミ67件。",
-      "address": "埼玉県さいたま市浦和区東仲町12-9-503",
-      "hours": "平日・土10:00〜20:00／日・祝11:00〜20:00（不定休）",
-      "price": "タイ古式マッサージ70分（足浴込）5,800円（新規お試し）",
-      "url": "https://beauty.hotpepper.jp/kr/slnH000569330/",
-      "source": "ホットペッパービューティー口コミ",
-      "featured": false,
-      "googleNote": "集計確認中",
-      "placeLabel": "",
-      "hpRating": 4.89,
-      "hpReviews": 67,
-      "hpUrl": "https://beauty.hotpepper.jp/kr/slnH000569330/",
-      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%A2%E3%83%AB%E3%83%B3%20%E6%B5%A6%E5%92%8C%E6%9D%B1%E5%8F%A3%28Arun%29%20%E5%9F%BC%E7%8E%89%E3%83%BB%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%20%E6%B5%A6%E5%92%8C%E6%9D%B1%E5%8F%A3",
-      "rank": 83
+      "rank": 87
     },
     {
       "name": "カヌン タイ リラクゼーション 南海難波店",
@@ -2012,7 +2100,29 @@
       "googleReviews": 95,
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%AB%E3%83%8C%E3%83%B3%20%E3%82%BF%E3%82%A4%20%E3%83%AA%E3%83%A9%E3%82%AF%E3%82%BC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%20%E5%8D%97%E6%B5%B7%E9%9B%A3%E6%B3%A2%E5%BA%97%20%E5%A4%A7%E9%98%AA%E3%83%BB%E9%9B%A3%E6%B3%A2",
       "placeLabel": "",
-      "rank": 84
+      "rank": 88
+    },
+    {
+      "name": "アルン 浦和東口(Arun)",
+      "en": "Arun Urawa Higashiguchi Saitama",
+      "region": "kanto",
+      "area": "埼玉・さいたま 浦和東口",
+      "rating": 4.89,
+      "reviews": 66,
+      "point": "浦和駅東口から徒歩2分の個室店。西口のアルンとメニュー名が似ているので、予約時に出口を確認してください。",
+      "address": "埼玉県さいたま市浦和区東仲町12-9-503",
+      "hours": "平日・土10:00〜20:00／日・祝11:00〜20:00（不定休）",
+      "price": "タイ古式70分 6,000円（足浴10分込み）",
+      "url": "https://beauty.hotpepper.jp/kr/slnH000569330/",
+      "source": "ホットペッパービューティー口コミ",
+      "featured": false,
+      "googleNote": "集計確認中",
+      "placeLabel": "",
+      "hpRating": 4.89,
+      "hpReviews": 66,
+      "hpUrl": "https://beauty.hotpepper.jp/kr/slnH000569330/",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%A2%E3%83%AB%E3%83%B3%20%E6%B5%A6%E5%92%8C%E6%9D%B1%E5%8F%A3%28Arun%29%20%E5%9F%BC%E7%8E%89%E3%83%BB%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%20%E6%B5%A6%E5%92%8C%E6%9D%B1%E5%8F%A3",
+      "rank": 89
     },
     {
       "name": "プアトロ(Puatoro)",
@@ -2034,7 +2144,7 @@
       "hpReviews": 65,
       "hpUrl": "https://beauty.hotpepper.jp/kr/slnH000687641/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%83%97%E3%82%A2%E3%83%88%E3%83%AD%28Puatoro%29%20%E5%B2%A1%E5%B1%B1%E3%83%BB%E8%8A%B1%E5%B0%BB%EF%BC%88%E5%8C%97%E5%8C%BA%EF%BC%89",
-      "rank": 85
+      "rank": 90
     },
     {
       "name": "アジアンリラクゼーション ヴィラ 名古屋黒川店",
@@ -2056,7 +2166,29 @@
       "googleNote": "集計確認中",
       "placeLabel": "",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%A2%E3%82%B8%E3%82%A2%E3%83%B3%E3%83%AA%E3%83%A9%E3%82%AF%E3%82%BC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%20%E3%83%B4%E3%82%A3%E3%83%A9%20%E5%90%8D%E5%8F%A4%E5%B1%8B%E9%BB%92%E5%B7%9D%E5%BA%97%20%E6%84%9B%E7%9F%A5%E3%83%BB%E5%90%8D%E5%8F%A4%E5%B1%8B%20%E9%BB%92%E5%B7%9D",
-      "rank": 86
+      "rank": 91
+    },
+    {
+      "name": "アロマスパ 花乃",
+      "en": "Aroma SPA 花乃",
+      "region": "chubu",
+      "area": "石川・金沢 中橋町",
+      "address": "石川県金沢市中橋町10-1 レオビル4階",
+      "hours": "11:30〜23:00",
+      "price": "全員クーポン 100分 8,420円（タイ古式80分＋ヘッド20分）",
+      "point": "金沢駅から徒歩7分。ヘッドスパとの組み合わせで、100分すべてがタイ古式の施術時間ではありません。無料駐車場は1台分です。",
+      "source": "ホットペッパービューティー口コミ",
+      "url": "https://beauty.hotpepper.jp/kr/slnH000826261/",
+      "hpUrl": "https://beauty.hotpepper.jp/kr/slnH000826261/",
+      "hpRating": 4.53,
+      "rating": 4.53,
+      "hpReviews": 76,
+      "reviews": 76,
+      "googleNote": "集計確認中",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E7%9F%B3%E5%B7%9D%E7%9C%8C%E9%87%91%E6%B2%A2%E5%B8%82%E4%B8%AD%E6%A9%8B%E7%94%BA10-1%20%E3%83%AC%E3%82%AA%E3%83%93%E3%83%AB4%E9%9A%8E%20%E3%82%A2%E3%83%AD%E3%83%9E%E3%82%B9%E3%83%91%20%E8%8A%B1%E4%B9%83",
+      "quotes": [],
+      "featured": false,
+      "rank": 92
     },
     {
       "name": "チョーファ(Chorfa)",
@@ -2078,7 +2210,7 @@
       "hpReviews": 66,
       "hpUrl": "https://beauty.hotpepper.jp/kr/slnH000497983/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%83%81%E3%83%A7%E3%83%BC%E3%83%95%E3%82%A1%28Chorfa%29%20%E5%B2%A1%E5%B1%B1%E3%83%BB%E4%BB%8A%EF%BC%88%E5%8C%97%E5%8C%BA%EF%BC%89",
-      "rank": 87
+      "rank": 93
     },
     {
       "name": "ジオールドサヤームタイマッサージ(The Old Siam Thai Massage)",
@@ -2100,7 +2232,7 @@
       "googleNote": "集計確認中",
       "placeLabel": "",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%B8%E3%82%AA%E3%83%BC%E3%83%AB%E3%83%89%E3%82%B5%E3%83%A4%E3%83%BC%E3%83%A0%E3%82%BF%E3%82%A4%E3%83%9E%E3%83%83%E3%82%B5%E3%83%BC%E3%82%B8%28The%20Old%20Siam%20Thai%20Massage%29%20%E5%85%B5%E5%BA%AB%E3%83%BB%E7%A5%9E%E6%88%B8%20%E5%85%83%E7%94%BA%E3%83%BB%E4%B8%89%E5%AE%AE",
-      "rank": 88
+      "rank": 94
     },
     {
       "name": "タイ式ボディケア Chai 広島シャレオ西通り店",
@@ -2122,7 +2254,29 @@
       "hpReviews": 54,
       "hpUrl": "https://beauty.hotpepper.jp/kr/slnH000663511/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%BF%E3%82%A4%E5%BC%8F%E3%83%9C%E3%83%87%E3%82%A3%E3%82%B1%E3%82%A2%20Chai%20%E5%BA%83%E5%B3%B6%E3%82%B7%E3%83%A3%E3%83%AC%E3%82%AA%E8%A5%BF%E9%80%9A%E3%82%8A%E5%BA%97%20%E5%BA%83%E5%B3%B6%E3%83%BB%E4%B8%AD%E5%8C%BA%20%E7%B4%99%E5%B1%8B%E7%94%BA",
-      "rank": 89
+      "rank": 95
+    },
+    {
+      "name": "タイ古式リラクゼーション アロエ",
+      "en": "Aloe",
+      "region": "okinawa",
+      "area": "沖縄・那覇 天久",
+      "address": "沖縄県那覇市天久2-2-28 1階",
+      "hours": "10:00〜22:00",
+      "price": "タイ古式70分 9,000円／100分 13,000円",
+      "point": "天久のスポーツデポから車で約1分。駐車場のある完全個室店で、70分と100分のコースを選べます。",
+      "source": "ホットペッパービューティー口コミ",
+      "url": "https://beauty.hotpepper.jp/kr/slnH000697059/",
+      "hpUrl": "https://beauty.hotpepper.jp/kr/slnH000697059/",
+      "hpRating": 5.0,
+      "rating": 5.0,
+      "hpReviews": 44,
+      "reviews": 44,
+      "googleNote": "集計確認中",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E6%B2%96%E7%B8%84%E7%9C%8C%E9%82%A3%E8%A6%87%E5%B8%82%E5%A4%A9%E4%B9%852-2-28%201%E9%9A%8E%20%E3%82%BF%E3%82%A4%E5%8F%A4%E5%BC%8F%E3%83%AA%E3%83%A9%E3%82%AF%E3%82%BC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%20%E3%82%A2%E3%83%AD%E3%82%A8",
+      "quotes": [],
+      "featured": false,
+      "rank": 96
     },
     {
       "name": "ランナー 川崎東口店",
@@ -2144,7 +2298,7 @@
       "googleNote": "集計確認中",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%83%A9%E3%83%B3%E3%83%8A%E3%83%BC%20%E5%B7%9D%E5%B4%8E%E6%9D%B1%E5%8F%A3%E5%BA%97%20%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C%E5%B7%9D%E5%B4%8E%E5%B8%82%E5%B7%9D%E5%B4%8E%E5%8C%BA%E6%9D%B1%E7%94%B0%E7%94%BA5-5%20%E4%B8%B8%E4%B9%85%E7%AC%AC%E4%B8%80%E3%83%93%E3%83%AB4%E9%9A%8E",
       "quotes": [],
-      "rank": 90
+      "rank": 97
     },
     {
       "name": "ふわろ",
@@ -2166,7 +2320,7 @@
       "hpReviews": 40,
       "hpUrl": "https://beauty.hotpepper.jp/kr/slnH000286137/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%81%B5%E3%82%8F%E3%82%8D%20%E6%96%B0%E6%BD%9F%E3%83%BB%E5%8F%A4%E7%94%BA",
-      "rank": 91
+      "rank": 98
     },
     {
       "name": "アジアンリラクゼーション ヴィラ 千葉稲毛店",
@@ -2188,7 +2342,7 @@
       "googleNote": "集計確認中",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%A2%E3%82%B8%E3%82%A2%E3%83%B3%E3%83%AA%E3%83%A9%E3%82%AF%E3%82%BC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%20%E3%83%B4%E3%82%A3%E3%83%A9%20%E5%8D%83%E8%91%89%E7%A8%B2%E6%AF%9B%E5%BA%97%20%E5%8D%83%E8%91%89%E7%9C%8C%E5%8D%83%E8%91%89%E5%B8%82%E7%A8%B2%E6%AF%9B%E5%8C%BA%E5%9C%92%E7%94%9F%E7%94%BA420-1%201%E9%9A%8E",
       "quotes": [],
-      "rank": 92
+      "rank": 99
     },
     {
       "name": "シリサラ 川崎店",
@@ -2210,7 +2364,7 @@
       "googleNote": "集計確認中",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%B7%E3%83%AA%E3%82%B5%E3%83%A9%20%E5%B7%9D%E5%B4%8E%E5%BA%97%20%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C%E5%B7%9D%E5%B4%8E%E5%B8%82%E5%B7%9D%E5%B4%8E%E5%8C%BA%E5%B0%8F%E5%B7%9D%E7%94%BA12-6%20%E3%83%AD%E3%83%BC%E3%82%BA%E3%82%B3%E3%83%BC%E3%83%9D%E7%94%B0%E6%B5%A6%E3%83%93%E3%83%AB2%E9%9A%8E",
       "quotes": [],
-      "rank": 93
+      "rank": 100
     },
     {
       "name": "トンラック 京都店(Thon Rak)",
@@ -2232,7 +2386,7 @@
       "googleNote": "集計確認中",
       "placeLabel": "",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%83%88%E3%83%B3%E3%83%A9%E3%83%83%E3%82%AF%20%E4%BA%AC%E9%83%BD%E5%BA%97%28Thon%20Rak%29%20%E4%BA%AC%E9%83%BD%E3%83%BB%E4%BA%AC%E9%83%BD%E9%A7%85",
-      "rank": 94
+      "rank": 101
     },
     {
       "name": "シスター リラクゼーションサロン",
@@ -2254,7 +2408,7 @@
       "googleNote": "集計確認中",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%B7%E3%82%B9%E3%82%BF%E3%83%BC%20%E3%83%AA%E3%83%A9%E3%82%AF%E3%82%BC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%82%B5%E3%83%AD%E3%83%B3%20%E5%8D%83%E8%91%89%E7%9C%8C%E5%8D%83%E8%91%89%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%AF%8C%E5%A3%AB%E8%A6%8B2-21-10%20%E7%AC%AC21CI%E3%83%93%E3%83%AB5%E9%9A%8E",
       "quotes": [],
-      "rank": 95
+      "rank": 102
     },
     {
       "name": "チョーファ 岡山駅前店(chorfa)",
@@ -2276,7 +2430,7 @@
       "hpReviews": 37,
       "hpUrl": "https://beauty.hotpepper.jp/kr/slnH000759757/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%83%81%E3%83%A7%E3%83%BC%E3%83%95%E3%82%A1%20%E5%B2%A1%E5%B1%B1%E9%A7%85%E5%89%8D%E5%BA%97%28chorfa%29%20%E5%B2%A1%E5%B1%B1%E3%83%BB%E5%B2%A1%E5%B1%B1%E9%A7%85%E5%89%8D%EF%BC%88%E9%8C%A6%E7%94%BA%EF%BC%89",
-      "rank": 96
+      "rank": 103
     },
     {
       "name": "タイヴィレッジ 川崎西口店",
@@ -2298,7 +2452,7 @@
       "googleNote": "集計確認中",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%BF%E3%82%A4%E3%83%B4%E3%82%A3%E3%83%AC%E3%83%83%E3%82%B8%20%E5%B7%9D%E5%B4%8E%E8%A5%BF%E5%8F%A3%E5%BA%97%20%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C%E5%B7%9D%E5%B4%8E%E5%B8%82%E5%B9%B8%E5%8C%BA%E4%B8%AD%E5%B9%B8%E7%94%BA3-32-4%20%E3%82%A2%E3%83%8D%E3%83%83%E3%82%AF%E3%82%B9%E3%83%BB%E3%83%97%E3%83%A9%E3%82%B6%E5%B7%9D%E5%B4%8E8%E9%9A%8E",
       "quotes": [],
-      "rank": 97
+      "rank": 104
     },
     {
       "name": "ウオ(Uo.)",
@@ -2320,7 +2474,7 @@
       "hpReviews": 16,
       "hpUrl": "https://beauty.hotpepper.jp/kr/slnH000824186/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%A6%E3%82%AA%28Uo.%29%20%E5%AE%AE%E5%9F%8E%E3%83%BB%E4%BB%99%E5%8F%B0%20%E6%96%B0%E5%AF%BA",
-      "rank": 98
+      "rank": 105
     },
     {
       "name": "イリュージョン 幕張本郷",
@@ -2342,7 +2496,7 @@
       "googleNote": "集計確認中",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%A4%E3%83%AA%E3%83%A5%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3%20%E5%B9%95%E5%BC%B5%E6%9C%AC%E9%83%B7%20%E5%8D%83%E8%91%89%E7%9C%8C%E5%8D%83%E8%91%89%E5%B8%82%E8%8A%B1%E8%A6%8B%E5%B7%9D%E5%8C%BA%E5%B9%95%E5%BC%B5%E6%9C%AC%E9%83%B71-3-5%20%E5%A4%A7%E5%B2%A9%E3%83%93%E3%83%AB",
       "quotes": [],
-      "rank": 99
+      "rank": 106
     },
     {
       "name": "リラクゼーションスペース チャイィ(Chaii)",
@@ -2364,7 +2518,29 @@
       "hpReviews": 15,
       "hpUrl": "https://beauty.hotpepper.jp/kr/slnH000104097/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%83%AA%E3%83%A9%E3%82%AF%E3%82%BC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%82%B9%E3%83%9A%E3%83%BC%E3%82%B9%20%E3%83%81%E3%83%A3%E3%82%A4%E3%82%A3%28Chaii%29%20%E6%96%B0%E6%BD%9F%E3%83%BB%E5%A5%B3%E6%B1%A0",
-      "rank": 100
+      "rank": 107
+    },
+    {
+      "name": "タイ古式マッサージ 蓮",
+      "en": "Ren",
+      "region": "chubu",
+      "area": "石川・金沢 福久東",
+      "address": "石川県金沢市福久東1丁目66番地",
+      "hours": "月〜土10:00〜24:00／日祝11:00〜21:00",
+      "price": "タイ式わがまま王宮コース65分 7,000円（足湯付き）",
+      "point": "福久東交差点の近く。日曜・祝日は平日より早い21時に閉まるため、夜の予約は曜日も確認してください。",
+      "source": "ホットペッパービューティー口コミ",
+      "url": "https://beauty.hotpepper.jp/kr/slnH000184451/",
+      "hpUrl": "https://beauty.hotpepper.jp/kr/slnH000184451/",
+      "hpRating": 4.75,
+      "rating": 4.75,
+      "hpReviews": 17,
+      "reviews": 17,
+      "googleNote": "集計確認中",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E7%9F%B3%E5%B7%9D%E7%9C%8C%E9%87%91%E6%B2%A2%E5%B8%82%E7%A6%8F%E4%B9%85%E6%9D%B11%E4%B8%81%E7%9B%AE66%E7%95%AA%E5%9C%B0%20%E3%82%BF%E3%82%A4%E5%8F%A4%E5%BC%8F%E3%83%9E%E3%83%83%E3%82%B5%E3%83%BC%E3%82%B8%20%E8%93%AE",
+      "quotes": [],
+      "featured": false,
+      "rank": 108
     },
     {
       "name": "アユタヤ 新潟駅前店",
@@ -2386,7 +2562,7 @@
       "hpReviews": 14,
       "hpUrl": "https://beauty.hotpepper.jp/kr/slnH000606547/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%A2%E3%83%A6%E3%82%BF%E3%83%A4%20%E6%96%B0%E6%BD%9F%E9%A7%85%E5%89%8D%E5%BA%97%20%E6%96%B0%E6%BD%9F%E3%83%BB%E6%96%B0%E6%BD%9F%E9%A7%85%E5%89%8D",
-      "rank": 101
+      "rank": 109
     },
     {
       "name": "サロンシード(Salon Seed)",
@@ -2408,7 +2584,7 @@
       "hpReviews": 13,
       "hpUrl": "https://beauty.hotpepper.jp/kr/slnH000831689/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%B5%E3%83%AD%E3%83%B3%E3%82%B7%E3%83%BC%E3%83%89%28Salon%20Seed%29%20%E7%86%8A%E6%9C%AC%E3%83%BB%E5%B3%B6%E5%B4%8E",
-      "rank": 102
+      "rank": 110
     },
     {
       "name": "癒月 本川町店（ユヅキ）",
@@ -2430,7 +2606,7 @@
       "hpReviews": 11,
       "hpUrl": "https://beauty.hotpepper.jp/kr/slnH000827810/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E7%99%92%E6%9C%88%20%E6%9C%AC%E5%B7%9D%E7%94%BA%E5%BA%97%EF%BC%88%E3%83%A6%E3%83%85%E3%82%AD%EF%BC%89%20%E5%BA%83%E5%B3%B6%E3%83%BB%E4%B8%AD%E5%8C%BA%20%E6%9C%AC%E5%B7%9D%E7%94%BA",
-      "rank": 103
+      "rank": 111
     },
     {
       "name": "タイヴィレッジ 川崎東口店",
@@ -2452,7 +2628,51 @@
       "googleNote": "集計確認中",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%BF%E3%82%A4%E3%83%B4%E3%82%A3%E3%83%AC%E3%83%83%E3%82%B8%20%E5%B7%9D%E5%B4%8E%E6%9D%B1%E5%8F%A3%E5%BA%97%20%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C%E5%B7%9D%E5%B4%8E%E5%B8%82%E5%B7%9D%E5%B4%8E%E5%8C%BA%E7%A0%82%E5%AD%902-1-13%20TC%E7%AC%AC19%E3%83%93%E3%83%AB6%E9%9A%8E",
       "quotes": [],
-      "rank": 104
+      "rank": 112
+    },
+    {
+      "name": "サンティ 金沢",
+      "en": "Santi Kanazawa",
+      "region": "chubu",
+      "area": "石川・金沢 保古町",
+      "address": "石川県金沢市保古町ニ147 D-BOX保古 201号室",
+      "hours": "10:00〜22:00",
+      "price": "タイ古式の通常料金は要確認",
+      "point": "西金沢駅から車で約5分。完全個室でシャワーを備えた店舗です。タイ古式を希望する場合は予約前に施術時間と料金を確認しましょう。",
+      "source": "ホットペッパービューティー口コミ",
+      "url": "https://beauty.hotpepper.jp/kr/slnH000835227/",
+      "hpUrl": "https://beauty.hotpepper.jp/kr/slnH000835227/",
+      "hpRating": 4.88,
+      "rating": 4.88,
+      "hpReviews": 8,
+      "reviews": 8,
+      "googleNote": "集計確認中",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E7%9F%B3%E5%B7%9D%E7%9C%8C%E9%87%91%E6%B2%A2%E5%B8%82%E4%BF%9D%E5%8F%A4%E7%94%BA%E3%83%8B147%20D-BOX%E4%BF%9D%E5%8F%A4%20201%E5%8F%B7%E5%AE%A4%20%E3%82%B5%E3%83%B3%E3%83%86%E3%82%A3%20%E9%87%91%E6%B2%A2",
+      "quotes": [],
+      "featured": false,
+      "rank": 113
+    },
+    {
+      "name": "モンシェリー",
+      "en": "Mon cheri",
+      "region": "chubu",
+      "area": "石川・金沢 神田",
+      "address": "石川県金沢市神田1-25-16 Lien kanda103",
+      "hours": "10:00〜16:00（日祝休み）",
+      "price": "タイ古式60分 8,800円（新規クーポン6,600円）",
+      "point": "西金沢駅から車で約5分。日中に利用したい方向けです。初回料金と通常料金を分けて比較してください。",
+      "source": "ホットペッパービューティー口コミ",
+      "url": "https://beauty.hotpepper.jp/kr/slnH000825697/",
+      "hpUrl": "https://beauty.hotpepper.jp/kr/slnH000825697/",
+      "hpRating": 5.0,
+      "rating": 5.0,
+      "hpReviews": 2,
+      "reviews": 2,
+      "googleNote": "集計確認中",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E7%9F%B3%E5%B7%9D%E7%9C%8C%E9%87%91%E6%B2%A2%E5%B8%82%E7%A5%9E%E7%94%B01-25-16%20Lien%20kanda103%20%E3%83%A2%E3%83%B3%E3%82%B7%E3%82%A7%E3%83%AA%E3%83%BC",
+      "quotes": [],
+      "featured": false,
+      "rank": 114
     }
   ],
   "areaBest": [
