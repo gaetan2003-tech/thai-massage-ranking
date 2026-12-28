@@ -1,3 +1,4 @@
+import {shopAnchor,buildBanners} from './banners.mjs';
 import shopCoupon from '../coupons.js';
 import {buildAreas} from './areas.mjs';
 import {tags,nav,generate} from './languages.mjs';
@@ -205,6 +206,7 @@ const quotesHtml = (s.quotes && s.quotes.length)
 : "";
 return `
 <article class="shop" id="shop-${rank}">
+<span id="${shopAnchor(s)}" style="display:block;scroll-margin-top:80px"></span>
 <div class="shop-head">
 <span class="rank">${medal} ${rank}位</span>
 ${s.featured? '<span class="badge">玄人のおすすめ</span>': ""}
@@ -3030,6 +3032,7 @@ ${sideDecorCss}
 </div>
 </header>
 <main class="wrap">
+<p><a href="/banners/">すでに掲載中の店舗様へ｜無料バナーを選ぶ →</a></p>
 <h2>掲載について</h2>
 <div class="note">
 <ul>
@@ -3353,6 +3356,7 @@ const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
 <url><loc>${SITE}/niigata/</loc><lastmod>${today}</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
 <url><loc>${SITE}/kagoshima/</loc><lastmod>${today}</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
 <url><loc>${SITE}/guide/</loc><lastmod>${today}</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+<url><loc>${SITE}/banners/</loc></url>
 <url><loc>${SITE}/listing/</loc><lastmod>${today}</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
 <url><loc>${SITE}/kawasaki/</loc></url>
 <url><loc>${SITE}/chiba/</loc></url>
@@ -3364,6 +3368,7 @@ ${generate({root,SITE,esc,enTop,yokohama,locations})}
 </urlset>
 `;
 buildAreas(root,cities,sitemap,esc);
+buildBanners(root,cities,esc);
 writeFileSync(join(root, "sitemap.xml"), sitemap);
 
 writeFileSync(

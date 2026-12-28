@@ -1,0 +1,26 @@
+*{box-sizing:border-box}
+body{margin:0;color:#163d33;background:#f6f7f2;font:15px/1.75 system-ui,sans-serif}
+header{background:linear-gradient(125deg,#073d32,#12644e);color:white;border-bottom:4px solid #d2aa59}
+main,header div{max-width:1080px;margin:auto;padding:30px 5%}
+header div{font-size:13px}header a{color:#f6daa0}
+h1{font:700 clamp(28px,4vw,40px) "Yu Mincho",serif;margin:18px 0 8px}
+header p{font-size:16px;margin:0}
+form{display:grid;grid-template-columns:2fr 3fr;gap:20px;align-items:start}
+section{padding:clamp(16px,2vw,28px);background:white;border-radius:18px;box-shadow:0 4px 22px #163d3310;border:1px solid #dce7dc;min-width:0}
+h2{font-size:19px;margin:24px 0 10px}section h2{margin-top:0}
+h2 span{display:inline-block;background:#125642;color:#ffe8ab;border-radius:50%;width:30px;line-height:30px;text-align:center;margin-right:5px}
+label,legend{display:block;margin:16px 0 5px;font-weight:650}
+select,button,textarea{width:100%;padding:11px;border:1px solid #bdcfc4;border-radius:9px;font:inherit;background:white;color:inherit}
+fieldset{border:0;padding:0;margin:16px 0;min-width:0}
+fieldset label{display:inline-block;margin:0 14px 0 0;padding:5px 0}
+input{accent-color:#165d49}
+textarea{resize:vertical;font:13px/1.5 monospace;background:#f8faf8}
+section p,small{display:block;font-size:13px;color:#566e64}
+.preview{background:#f5f3e9;border-radius:12px;padding:18px;margin:16px 0 8px}
+img{display:block;max-width:100%;height:auto;margin:auto}
+.tools{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:14px}
+a{color:#0c5946;text-underline-offset:4px}
+button{background:#0c5946;color:white;cursor:pointer;font-weight:bold}
+button:hover{background:#083c32}
+#status{text-align:center}footer{margin-top:32px}
+@media(max-width:760px){form{grid-template-columns:100%}main{padding:16px 4%}select{font-size:16px}}
