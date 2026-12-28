@@ -1,3 +1,4 @@
+import shopCoupon from '../coupons.js';
 import {buildAreas} from './areas.mjs';
 import {tags,nav,generate} from './languages.mjs';
 import shopPhotos from '../shop-photos.js';
@@ -212,6 +213,7 @@ ${s.featured? '<span class="badge">玄人のおすすめ</span>': ""}
 </div>
 <h3>${esc(s.name)}</h3>
 ${shopPhotos(s,false)}
+${shopCoupon(s)}
 <p class="rating">${ratingHtml}</p>
 ${dualHtml}
 ${quotesHtml}
@@ -351,6 +353,7 @@ footer{border-top:1px solid var(--line);margin-top:44px;padding:24px 0 40px;colo
 .toc ol{margin:.4em 0;padding-left:1.4em}
 ${sideDecorCss}${likeBtnCss}
 </style>
+<link rel="stylesheet" href="/coupons.css"><script defer src="/coupons.js"></script>
 <link rel="stylesheet" href="/shop-photos.css">
 <script src="/shop-photos.js" defer></script>
 </head>
@@ -2777,7 +2780,8 @@ function guide(path, lang, title, summary, content, links="") {
 <title>${esc(title)}</title><meta name="description" content="${esc(summary)}">
 <link rel="canonical" href="${SITE}/${path}/">${links}<link rel="icon" href="/favicon.svg">
 ${styles}<style>body{overflow-wrap:anywhere}.shop-head{flex-wrap:wrap}.routes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:14px;margin:20px 0}.routes a{display:block;border-top:4px solid #bc9139;padding:16px;background:white;border-radius:12px;box-shadow:0 3px 14px #14362a12;text-decoration:none;color:#165748}.routes small{display:block;color:#504937;margin-top:6px}header a{color:inherit}.hero h1{margin:8px 0 16px;text-wrap:balance}.hero{padding:30px 0}.eyebrow{letter-spacing:.12em;font-size:13px;font-weight:700;color:var(--gold)}</style>
-${path==='en/yokohama'?`<link rel="stylesheet" href="/shop-photos.css">
+${path==='en/yokohama'?`<link rel="stylesheet" href="/coupons.css"><script defer src="/coupons.js"></script>
+<link rel="stylesheet" href="/shop-photos.css">
 <script src="/shop-photos.js" defer></script>`:''}
 </head><body><header class="hero"><div class="wrap"><nav class="crumbs">${home}</nav><h1>${esc(title)}</h1><p>${esc(summary)}</p></div></header>
 <main class="wrap">${content}</main><footer><div class="wrap">${home}</div></footer>${likeScript}</body></html>`);
@@ -2848,6 +2852,7 @@ ${yokohama.map((s,i)=>{
  const [name,area,address]=locations[s.name]||[s.name,s.area,s.address];
  return `<article class="shop" id="shop-${i+1}"><div class="eyebrow">${esc(area)}</div><h3>${i+1}. ${esc(name)}</h3>
 ${shopPhotos(s,true)}
+${shopCoupon(s,"en")}
  <p lang="ja">${esc(s.name)}</p><p>${esc(address)}</p>
  <p><b>Hours</b>　${esc(hoursEN(s))}<br><b>Price</b>　${esc(priceEN(s))}</p>
  <p>${s.hpRating!=null?`Hot Pepper Beauty ${esc(s.hpRating)}/5 (${esc(s.hpReviews)} reviews) · `:""}Google ${s.googleRating!=null?`${esc(s.googleRating)}/5 (${esc(s.googleReviews)} reviews)`:"pending"}</p>
@@ -2877,6 +2882,7 @@ const enCards = enTop.map((s,i)=>`
 <div class="shop-head"><span class="rank">${i===0?"🥇":i===1?"🥈":i===2?"🥉":""} #${i+1}</span>${s.featured?'<span class="badge">Expert Pick</span>':""}<span class="area">${esc((locations[s.name]?.[1]) || s.area)}</span><button type="button" class="like-btn" data-shop="${esc(s.name)}" aria-pressed="false" aria-label="Like ${esc(s.name)}" title="Like (saved on this device)"><span class="heart" aria-hidden="true">♡</span>Like</button></div>
 <h3>${esc(locations[s.name]?.[0]||s.name)}</h3>
 ${shopPhotos(s,true)}
+${shopCoupon(s,"en")}
 <p class="rating">${s.hpRating!=null?`<b>Hot Pepper Beauty</b> ★${Number(s.hpRating).toFixed(2)} (${Number(s.hpReviews).toLocaleString()} reviews) / `:""}${s.googleRating!=null?`<b>Google</b> ★${s.googleRating} (${Number(s.googleReviews).toLocaleString()} reviews)`:""}</p>
 <dl>
 ${s.address?`<div><dt>Address</dt><dd>${esc((locations[s.name]?.[2]) || s.address)}</dd></div>`:""}
@@ -2923,6 +2929,7 @@ footer{border-top:1px solid var(--line);margin-top:44px;padding:24px 0 40px;colo
 a{color:var(--teal)}
 ${sideDecorCss}${likeBtnCss}
 </style>
+<link rel="stylesheet" href="/coupons.css"><script defer src="/coupons.js"></script>
 <link rel="stylesheet" href="/shop-photos.css">
 <script src="/shop-photos.js" defer></script>
 </head>

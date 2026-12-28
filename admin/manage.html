@@ -2,18 +2,36 @@
 <style>
 *{box-sizing:border-box}body{margin:0;background:#f4f6f5;color:#163936;font:14px/1.6 "Yu Gothic UI",sans-serif}header{background:#103c37;color:white}header div,main{max-width:1130px;margin:auto;padding:20px 4%}header div,.row,nav{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}header b{font-size:16px}small{color:#627673}header small{color:#c5e4db}h1{font-size:27px;margin:10px 0}button,input,select,textarea{font:inherit;color:inherit;padding:10px 13px;background:white;border:1px solid #cedbd7;border-radius:9px;max-width:100%}button{cursor:pointer;font-weight:bold}button:disabled{opacity:.5;cursor:default}button:hover{background:#e6f1ed}.green{background:#096b58;color:white;border-color:transparent}.green:hover{background:#095145}section,aside{background:white;border:1px solid #dfe8e4;border-radius:15px;margin:18px 0;overflow:hidden}aside{padding:14px 20px;color:#536965}nav{padding:16px}#search{flex:1;min-width:155px}.item{display:grid;grid-template-columns:60px 3fr 1.4fr 1fr 1fr 65px;align-items:center;gap:12px;padding:14px 18px;border-top:1px solid #e6ece9;overflow-wrap:anywhere}.head{background:#edf3f0;color:#516864;font-size:12px}.pin{color:#926009;background:#fff4d9;text-align:center;border-radius:6px}.item small{display:block}.item button{padding:6px}dialog{width:min(730px,96%);max-height:94dvh;border:0;border-radius:16px;color:inherit;padding:0}dialog::backdrop{background:#102f2db0}form{padding:20px}h2{margin:0;font-size:20px}.fields{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:15px 0}.wide{grid-column:1/-1}label{min-width:0;font-weight:bold}label>*{width:100%;font-weight:400;display:block}footer{position:sticky;bottom:0;background:white;padding:12px 0}#status{color:#99600c}em{font-style:normal;color:#a47316}p{margin:6px 0}
 @media(max-width:730px){.head{display:none}.item:not(.head){grid-template-columns:45px 1fr 1fr 48px;gap:6px;padding:12px;font-size:13px}.item b{grid-column:2/4}.item .area{grid-column:2/4}.item .hp{grid-column:2}.item button{grid-column:4;grid-row:1/3}.fields{grid-template-columns:1fr}nav{gap:6px;padding:10px}input,select,textarea{font-size:16px}header b{font-size:14px}}
+
+#deal{background:#fff9e9;border:1px solid #dfc58a;border-radius:12px;padding:14px;margin:14px 0;min-width:0}
+#deal legend{font-size:16px;font-weight:bold}#deal small{display:block}
+#deal .fields{margin:8px 0}#deal textarea{resize:vertical}
 </style>
 <header><div><b>♛　全国タイマッサージランキング</b><small>店舗管理　 /　 GitHub</small></div></header>
 <main><aside id=gate><h1>店舗管理</h1><p>編集にはランキングサイトの書き込み権限が必要です。</p><button id=login class=green>GitHubでログイン</button><p id=msg role=status></p><a href="/admin/">従来の管理画面</a></aside><div id=panel hidden><div class=row><h1>店舗管理</h1><div><button id=read>ログアウト</button>  <button id=save class=green>保存して公開</button></div></div>
 <aside><b id=summary></b>　<span id=status role=status></span><br><small id=origin></small><p>1〜3位は固定です。「一覧に反映」で編集を続けられます。「保存して公開」でGitHubに保存し、サイトの更新を開始します。新エリアのページ作成は別作業です。</p></aside>
 <section><nav><input type=search id=search aria-label=店舗検索 placeholder="店名・エリア・住所を検索"><select id=filter aria-label=都道府県></select><span id=count></span><button class=green id=add>＋ 店舗追加</button></nav>
 <div class="item head"><span>順位</span><span>店舗名・営業時間</span><span>エリア</span><span>ホットペッパー</span><span>Google</span><span>操作</span></div><div id=list></div></section></div></main>
-<dialog id=modal><form id=editor><h2 id=heading></h2><p>評価・件数は確認した数値のみ入力。紹介文やエリア別おすすめ内の数値は自動更新されません。</p><div class=fields id=fields></div><footer class=row><button type=button id=cancel>キャンセル</button><button class=green>一覧に反映</button></footer></form></dialog>
+<dialog id=modal><form id=editor><h2 id=heading></h2><p>評価・件数は確認した数値のみ入力。紹介文やエリア別おすすめ内の数値は自動更新されません。</p>
+<fieldset id="deal" hidden disabled>
+<legend>当サイト限定クーポン</legend>
+<div class="fields">
+<label>掲載状態<select id="offer"><option value="off">非公開</option><option value="on">公開</option></select></label>
+<label>割引額（円）<input id="discount" type="number" step="1" min="1" max="999999" required></label>
+<label class="wide">有効期限（日本時間・当日まで）<input id="until" type="date" max="9999-12-31"><small>空欄なら期限なし。期限後は自動で非表示になります。</small></label>
+<label class="wide">追加の利用条件<textarea id="terms" rows="2" maxlength="500" placeholder="対象コース、併用の可否など"></textarea></label>
+</div><small>全言語で予約時にサイト名を伝えるよう案内します。追加条件は入力した言語のまま表示されます。店舗と合意した内容を設定してください。</small>
+</fieldset><div class=fields id=fields></div><footer class=row><button type=button id=cancel>キャンセル</button><button class=green>一覧に反映</button></footer></form></dialog>
 
 <script>'use strict';(()=>{
 const $=id=>document.getElementById(id), node=(tag,t='',c='')=>{let a=document.createElement(tag);a.textContent=t;a.className=c;return a};
 let data,dirty=false,originName="",current;
 const pref=x=>x.area.split(/[・ 　]/)[0],shops=()=>data.shops;
+function eligible(x){return !!x?.featured&&[1,2,3].includes(x.rank)&&['タイマッサージ横浜','出張マッサージ横浜','タイマッサージ横浜駅 Wellness Lounge'].includes(x.name)}
+function dealStatus(x){
+ const expired=x.couponUntil&&x.couponUntil<new Date(Date.now()+32400000).toISOString().slice(0,10);
+ return 'クーポン '+(x.couponEnabled?(expired?'期限切れ':'公開'):'非公開')+' ／ '+(x.couponYen||1000).toLocaleString('ja-JP')+'円引き';
+}
 function draw(){$("save").disabled=!dirty;
 let filters=[...new Set(shops().map(pref))].sort((a,b)=>a.localeCompare(b,'ja')),old=$('filter').value;
 $('filter').replaceChildren(new Option('全都道府県',''),...filters.map(t=>new Option(t,t)));if(filters.includes(old))$('filter').value=old;
@@ -22,7 +40,7 @@ $('status').textContent=dirty?'未公開の変更があります':'';
 let q=$('search').value.trim().toLowerCase(),box=$('list');box.replaceChildren();
 for(let x of [...shops()].sort((a,b)=>a.rank-b.rank)){
 if(($('filter').value&&pref(x)!=$('filter').value)||![x.name,x.en,x.area,x.address].join(' ').toLowerCase().includes(q))continue;
-let r=node('div','','item'),b=node('b',x.name),btn=node('button','編集');b.append(node('small',x.hours||''));btn.onclick=()=>edit(x);
+let r=node('div','','item'),b=node('b',x.name),btn=node('button','編集');b.append(node('small',x.hours||''));if(eligible(x))b.append(node('small',dealStatus(x)));btn.onclick=()=>edit(x);
 function score(k,l){let v=x[k+'Rating'],n=x[k+'Reviews'],s=node('span','',''+k);s.append(node('em',v==null?'—':'★ '+v),node('small',l+' '+(n==null?'—':n+'件')));return s}
 r.append(node('span',x.rank+'位',x.rank<=3?'pin':''),b,node('span',x.area,'area'),score('hp','HPB'),score('google','Google'),btn);box.append(r)}
 $('count').textContent=box.childElementCount+'件';if(!box.childElementCount)box.append(node('aside','該当する店舗がありません。'))
@@ -36,9 +54,22 @@ if(i.tagName==='SELECT'){i.add(new Option('選択してください',''));for(le
 if(/Rating|Reviews/.test(k)){i.type='number';i.min=0;i.step=k.endsWith('Rating')?'0.01':'1';i.max=k.endsWith('Rating')?5:99999999}
 if(/url$/i.test(k)){i.type='url';i.pattern='https://.+'}
 if(k==='point')i.rows=5;i.required=['name','area','region','source'].includes(k);i.value=k==='source'?(x?.source??'').trim():x?.[k]??'';if(k==='name'&&x?.rank<=3)i.readOnly=true;l.append(i);$('fields').append(l)}
+$('deal').hidden=$('deal').disabled=!eligible(x);
+$('offer').value=x?.couponEnabled?'on':'off';
+$('discount').value=x?.couponYen??1000;
+$('until').value=x?.couponUntil||'';
+$('terms').value=x?.couponTerms||'';
 $('modal').showModal();$('modal').scrollTop=0}
 $('editor').onsubmit=e=>{e.preventDefault();let y=current?{...current}:{rank:shops().length+1,featured:false,quotes:[],placeLabel:''};
 for(let [k,v] of new FormData(e.target)){if(v===(k==='source'?(y.source??'').trim():String(y[k]??'')))continue;v=v.trim();if(/[<>"\x60\\]/.test(v))return alert("タグ・二重引用符・バックスラッシュ・バッククォートは使用できません");if(!v)delete y[k];else y[k]=/Rating|Reviews/.test(k)?Number(v):v}
+if(eligible(current)){
+ y.couponEnabled=$('offer').value==='on';
+ y.couponYen=$('discount').valueAsNumber;
+ for(const [key,id] of [['couponUntil','until'],['couponTerms','terms']]){
+   const v=$(id).value.trim();
+   if(v)y[key]=v;else delete y[key];
+ }
+}
 if(!y.name||!y.area)return alert('店舗名とエリアを入力してください');
 let key=y.source.includes('Google')?'google':'hp';
 if(!current||y.source!==current.source||['Rating','Reviews'].some(z=>y[key+z]!==current[key+z])){
@@ -80,7 +111,7 @@ $('save').onclick=async()=>{
  if(!dirty||busy)return;
  const changes=shops().filter((x,i)=>JSON.stringify(x)!==JSON.stringify(original.shops[i]));
  if(!changes.length){dirty=false;draw();return}
- if(!confirm('以下の'+changes.length+'店舗を本番に反映しますか？\n'+changes.map(x=>x.rank+'位 '+x.name).join('\n')))return;
+ if(!confirm('以下の'+changes.length+'店舗を本番に反映しますか？\n'+changes.map(x=>x.rank+'位 '+x.name+(eligible(x)?' '+dealStatus(x):'')).join('\n')))return;
  busy=true;$('panel').inert=true;$('status').textContent='保存中…';
  try{
  const bytes=new TextEncoder().encode(JSON.stringify(data,null,2)+'\n');let raw='';for(const c of bytes)raw+=String.fromCharCode(c);

@@ -1,0 +1,13 @@
+.shop-coupon{grid-column:1/-1;clear:both;background:#fffaeb;color:#153f34;border:1px dashed #b98927;border-radius:12px;margin:12px 0;font:500 14px/1.65 system-ui,sans-serif;overflow-wrap:anywhere}
+.shop-coupon[hidden]{display:none!important}
+.shop-coupon summary{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;cursor:pointer;padding:12px 15px;list-style:none}
+.shop-coupon summary::-webkit-details-marker{display:none}
+.shop-coupon summary span{background:#125745;color:white;border-radius:5px;font-size:12px;font-weight:700;padding:3px 8px}
+.shop-coupon summary strong{font-size:21px;line-height:1.4;color:#874506;font-weight:800}
+.shop-coupon summary small{margin-left:auto;color:#135342;font-size:13px;font-weight:700}
+.shop-coupon summary small::after{content:" ＋"}
+.shop-coupon[open] summary small::after{content:" −"}
+.shop-coupon[open] summary{border-bottom:1px dashed #dbbf82;margin-bottom:9px}
+.shop-coupon>div{padding:2px 15px;white-space:pre-line}
+.shop-coupon>div:last-child{padding-bottom:12px}
+@media(max-width:540px){.shop-coupon summary{gap:5px 8px;padding:11px 10px}.shop-coupon summary strong{font-size:18px}.shop-coupon summary small{font-size:12px}.shop-coupon summary span{font-size:11px;padding:3px 6px}}
