@@ -329,7 +329,9 @@
       .like-btn.pop .heart { animation: like-pop .35s ease; }
       @media (prefers-reduced-motion: reduce) { .like-btn.pop .heart { animation: none; } }
     </style>
-  </head>
+  <link rel="stylesheet" href="/shop-photos.css">
+<script src="/shop-photos.js"></script>
+</head>
   <body>
     <header class="hero">
       <div class="wrap hero-inner">
@@ -627,7 +629,7 @@
               starRow(s.rating) +
               '<div class="reviews">口コミ ' + s.reviews.toLocaleString("ja-JP") + '件</div></div>';
           return '<article class="card' + cls + '">' +
-            badge +
+            badge + (typeof shopPhotos==="function"?shopPhotos(s):"") +
             '<div><h3>' + s.name + '<span class="area-tag">' + s.area + '</span>' + pickTag + '<span class="en">' + s.en + '</span></h3>' +
             '<p class="point">' + s.point + '</p></div>' +
             scoreHtml +
