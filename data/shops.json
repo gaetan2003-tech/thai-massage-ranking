@@ -4,6 +4,7 @@
       "en": "タイマッサージ ヨコハマ 馬車道本店",
       "price": "60分 11,000円〜／90分 13,000円〜／120分 16,000円〜",
       "name": "タイマッサージ横浜",
+      "officialUrl": "https://massage-yokohama.com/",
       "rank": 1,
       "instagramUrl": "https://www.instagram.com/thaimassage_yk/",
       "xUrl": "https://x.com/ThaiMassage_YK",
@@ -49,6 +50,7 @@
       "en": "タイマッサージ横浜 出張サービス",
       "price": "出張 60分 13,000円〜／90分 15,000円〜／120分 18,000円〜",
       "name": "出張マッサージ横浜",
+      "officialUrl": "https://outcall-massage-yokohama.com/",
       "rank": 2,
       "instagramUrl": "https://www.instagram.com/thaimassage_yk/",
       "xUrl": "https://x.com/ThaiMassage_YK",
@@ -92,6 +94,7 @@
       "en": "ウェルネスラウンジ",
       "price": "60分 11,000円〜／90分 13,000円〜／120分 16,000円〜",
       "name": "タイマッサージ横浜駅 Wellness Lounge",
+      "officialUrl": "https://wellnesslounge-yokohama.com/",
       "rank": 3,
       "instagramUrl": "https://www.instagram.com/thaimassage_yk/",
       "xUrl": "https://x.com/ThaiMassage_YK",
@@ -137,6 +140,9 @@
       "en": "ルン・ヴィパ タイマッサージ＆スパ",
       "price": "",
       "name": "Rung Vipa Thai Massage & Spa",
+      "officialUrl": "https://rung-vipa.com/",
+      "instagramUrl": "https://www.instagram.com/rungvipathaimassagespa",
+      "lineUrl": "https://line.me/R/ti/p/@135tviui",
       "rank": 4,
       "area": "東京・浅草",
       "placeLabel": "",
@@ -175,6 +181,8 @@
       "en": "アジアエスタ ヨコハマ",
       "price": "タイ古式60分 7,700円／90分 11,000円",
       "name": "ASIESTA 横浜店",
+      "officialUrl": "https://asiesta.net/yokohama/",
+      "youtubeUrl": "https://www.youtube.com/@OfficialASIESTA/",
       "rank": 5,
       "area": "神奈川・横浜駅",
       "placeLabel": "",
@@ -213,6 +221,8 @@
       "en": "ルアンティップ銀座プレミア",
       "price": "",
       "name": "ThaiMassage Ruentip GINZA premier",
+      "officialUrl": "https://ruentip-thaimassage.jp/ja/ginza-premier/",
+      "instagramUrl": "https://www.instagram.com/ruentip.ginza.premier/",
       "rank": 6,
       "area": "東京・銀座",
       "placeLabel": "",
@@ -251,6 +261,8 @@
       "en": "アジアエスタ",
       "price": "",
       "name": "ASIESTA 蒲田東口店",
+      "officialUrl": "https://asiesta.net/kamata/",
+      "youtubeUrl": "https://www.youtube.com/@OfficialASIESTA/",
       "rank": 7,
       "area": "東京・蒲田",
       "placeLabel": "",
@@ -289,6 +301,11 @@
       "en": "エラワン タイ古式マッサージ",
       "price": "",
       "name": "ERAWAN 六本木店",
+      "officialUrl": "https://www.erawan.tokyo/roppongi/",
+      "lineUrl": "https://lin.ee/aRUx0V0",
+      "facebookUrl": "https://www.facebook.com/profile.php?id=100066326033912",
+      "instagramUrl": "https://www.instagram.com/erawan_tokyo_massage/",
+      "youtubeUrl": "https://youtube.com/@ErawanThaiMassage",
       "rank": 8,
       "area": "東京・六本木",
       "placeLabel": "",
@@ -357,12 +374,16 @@
       "hpReviews": 1035,
       "hpUrl": "https://beauty.hotpepper.jp/kr/slnH000240539/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%BF%E3%82%A4%E5%8F%A4%E5%BC%8F%E3%83%9E%E3%83%83%E3%82%B5%E3%83%BC%E3%82%B8%20%E3%82%AC%E3%83%8D%E3%83%BC%E3%82%B7%E3%83%A3%E5%A4%A9%E6%96%87%E9%A4%A8%E5%BA%97%20%E9%B9%BF%E5%85%90%E5%B3%B6%E3%83%BB%E5%A4%A9%E6%96%87%E9%A4%A8",
+      "officialUrl": "https://www.ultimate-ganesh.com/",
+      "lineUrl": "https://page.line.me/aeo4887h",
       "rank": 9
     },
     {
       "en": "ボディスパ ソラ",
       "price": "",
       "name": "BODY SPA SORA 大阪梅田店",
+      "officialUrl": "https://sora-massage.com/salon/#salon03",
+      "instagramUrl": "https://www.instagram.com/bodyspasora_japan/",
       "rank": 10,
       "area": "大阪・梅田",
       "placeLabel": "",
@@ -401,6 +422,9 @@
       "en": "パヤータイ トウキョウ",
       "price": "",
       "name": "PHAYA THAI TOKYO 銀座店",
+      "officialUrl": "https://phayathai.co.jp/",
+      "instagramUrl": "https://www.instagram.com/phayathaitokyoginza",
+      "lineUrl": "https://line.me/R/ti/p/@039txhoo",
       "rank": 11,
       "area": "東京・銀座",
       "placeLabel": "",
@@ -455,6 +479,9 @@
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E6%B2%96%E7%B8%84%E7%9C%8C%E9%82%A3%E8%A6%87%E5%B8%82%E4%B9%85%E7%B1%B31-3-8%20%E7%9C%9F%E6%A0%84%E7%94%B0%E3%83%93%E3%83%AB1%E9%9A%8E%20%E3%82%BF%E3%82%A4%E5%8F%A4%E5%BC%8F%E3%83%9E%E3%83%83%E3%82%B5%E3%83%BC%E3%82%B8%20%E3%82%AC%E3%83%8D%E3%83%BC%E3%82%B7%E3%83%A3%20%E9%82%A3%E8%A6%87%E5%BA%97",
       "quotes": [],
       "featured": false,
+      "officialUrl": "https://www.thaikoshiki.jp/",
+      "instagramUrl": "https://www.instagram.com/ganesh_naha1.2/",
+      "lineUrl": "https://line.me/R/ti/p/@864qtttu",
       "rank": 12
     },
     {
@@ -472,6 +499,7 @@
       "url": "https://beauty.hotpepper.jp/kr/slnH000149965/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%AC%E3%83%8D%E3%83%BC%E3%82%B7%E3%83%A3%20%E4%B8%AD%E5%A4%AE%E9%A7%85%E5%BA%97%20%E9%B9%BF%E5%85%90%E5%B3%B6%E3%83%BB%E9%B9%BF%E5%85%90%E5%B3%B6%E4%B8%AD%E5%A4%AE",
       "featured": false,
+      "officialUrl": "https://www.ultimate-ganesh.com/",
       "rank": 13,
       "hpRating": 4.93,
       "hpReviews": 736,
@@ -483,6 +511,11 @@
       "en": "エラワン タイ古式マッサージ",
       "price": "",
       "name": "ERAWAN 赤坂店",
+      "officialUrl": "https://erawan.tokyo/akasaka/",
+      "lineUrl": "https://lin.ee/aRUx0V0",
+      "facebookUrl": "https://www.facebook.com/profile.php?id=100066326033912",
+      "instagramUrl": "https://www.instagram.com/erawan_tokyo_massage/",
+      "youtubeUrl": "https://youtube.com/@ErawanThaiMassage",
       "rank": 14,
       "area": "東京・赤坂",
       "placeLabel": "",
@@ -521,12 +554,19 @@
       "googleNote": "集計確認中",
       "placeLabel": "",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%A2%E3%82%B8%E3%82%A2%E3%83%B3%E3%83%AA%E3%83%A9%E3%82%AF%E3%82%BC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%20%E3%83%B4%E3%82%A3%E3%83%A9%20%E7%A6%8F%E5%B2%A1%E6%9D%B1%E5%BA%97%20%E7%A6%8F%E5%B2%A1%E3%83%BB%E5%8D%83%E6%97%A9",
+      "officialUrl": "https://www.asian-relaxation-villa.com/salon/fukuokahigashi.html",
+      "facebookUrl": "https://www.facebook.com/villa.relaxation",
+      "instagramUrl": "https://www.instagram.com/villa_the_office/",
+      "youtubeUrl": "https://www.youtube.com/@villa-office-yt",
       "rank": 15
     },
     {
       "en": "Baan Rak",
       "price": "",
       "name": "バーンラック 渋谷店",
+      "officialUrl": "https://shibuya.massage-tokyo.jp/",
+      "instagramUrl": "https://www.instagram.com/baanrak_official/",
+      "youtubeUrl": "https://www.youtube.com/@baanrak",
       "rank": 16,
       "area": "東京・渋谷",
       "placeLabel": "",
@@ -565,12 +605,18 @@
       "googleNote": "集計確認中",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%83%97%E3%83%A9%E3%82%B8%E3%83%A3%E3%82%AA%20%E5%BF%83%E6%96%8E%E6%A9%8B%E5%BA%97%20%E5%A4%A7%E9%98%AA%E3%83%BB%E5%BF%83%E6%96%8E%E6%A9%8B",
       "placeLabel": "",
+      "officialUrl": "https://ztoa.jp/service/phracaw/",
+      "instagramUrl": "https://www.instagram.com/thaimassage_phracaw/",
+      "lineUrl": "https://line.me/R/ti/p/@phracaw_1",
       "rank": 17
     },
     {
       "en": "アジアエスタ",
       "price": "",
       "name": "ASIESTA 恵比寿店",
+      "officialUrl": "https://asiesta.net/ebisu/",
+      "youtubeUrl": "https://www.youtube.com/@OfficialASIESTA/",
+      "lineUrl": "https://page.line.me/553jdgwz",
       "rank": 18,
       "area": "東京・恵比寿",
       "placeLabel": "",
@@ -609,6 +655,9 @@
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E6%B2%96%E7%B8%84%E7%9C%8C%E9%82%A3%E8%A6%87%E5%B8%82%E8%A5%BF1-20-13%202%E9%9A%8E%20%E3%82%AC%E3%83%8D%E3%83%BC%E3%82%B7%E3%83%A3%20%E9%82%A3%E8%A6%872%E5%8F%B7%E5%BA%97",
       "quotes": [],
       "featured": false,
+      "officialUrl": "https://www.thaikoshiki.jp/",
+      "instagramUrl": "https://www.instagram.com/ganesh_naha1.2/",
+      "lineUrl": "https://line.me/R/ti/p/@864qtttu",
       "rank": 19
     },
     {
@@ -631,12 +680,17 @@
       "googleNote": "集計確認中",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%83%81%E3%83%90%E3%82%BD%E3%83%A0%20%E5%8D%83%E8%91%89%E7%9C%8C%E5%8D%83%E8%91%89%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E6%9C%AC%E5%8D%83%E8%91%89%E7%94%BA4-1%201%E9%9A%8E",
       "quotes": [],
+      "officialUrl": "https://www.chivasom.info/",
+      "lineUrl": "https://lin.ee/5IZdOW8",
       "rank": 20
     },
     {
       "en": "アントレアモーラ",
       "price": "",
       "name": "AntreAmora タイ・マッサージ新橋",
+      "officialUrl": "https://www.shinbashi-thai.com/",
+      "facebookUrl": "https://www.facebook.com/amoraantre/",
+      "lineUrl": "https://page.line.me/950tfrmr",
       "rank": 21,
       "area": "東京・新橋",
       "placeLabel": "",
@@ -675,6 +729,8 @@
       "hpReviews": 375,
       "hpUrl": "https://beauty.hotpepper.jp/kr/slnH000166923/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%83%9E%E3%83%83%E3%82%B5%E3%83%BC%E3%82%B8%E3%83%AB%E3%83%BC%E3%83%A0%E7%B8%81%20%E6%B0%B4%E5%89%8D%E5%AF%BA%E5%BA%97%20%E7%86%8A%E6%9C%AC%E3%83%BB%E6%B0%B4%E5%89%8D%E5%AF%BA",
+      "officialUrl": "https://www.kumamoto-enishi.com/shop_data.html",
+      "lineUrl": "https://page.line.me/xat.0000105710.lyv",
       "rank": 22
     },
     {
@@ -692,6 +748,8 @@
       "url": "https://beauty.hotpepper.jp/kr/slnH000354001/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%83%AA%E3%83%A9%E3%82%AA%E3%83%AA%E3%82%A8%E3%83%B3%E3%82%BF%E3%83%AB%20%E5%8C%97%E6%B5%B7%E9%81%93%E3%83%BB%E6%9C%AD%E5%B9%8C%20%E3%81%99%E3%81%99%E3%81%8D%E3%81%AE",
       "featured": false,
+      "officialUrl": "https://lila-oriental.net/shop-info/",
+      "lineUrl": "https://page.line.me/mpg5620l",
       "rank": 23,
       "hpRating": 4.93,
       "hpReviews": 374,
@@ -736,6 +794,7 @@
       "url": "https://wai-room.jp/access/shizuoka/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%BF%E3%82%A4%E5%8F%A4%E5%BC%8F%E3%83%9E%E3%83%83%E3%82%B5%E3%83%BC%E3%82%B8%E3%82%A2%E3%83%B3%E3%83%89%E3%82%AB%E3%83%95%E3%82%A7%20%E3%83%AF%E3%82%A4%E3%83%AB%E3%83%BC%E3%83%A0%20%E9%9D%99%E5%B2%A1%20%E9%9D%99%E5%B2%A1%E3%83%BB%E9%9D%99%E5%B2%A1%E9%A7%85",
       "featured": false,
+      "officialUrl": "https://wai-room.jp/access/shizuoka/",
       "rank": 25,
       "hpRating": 4.83,
       "hpReviews": 389,
@@ -763,6 +822,7 @@
       "hpReviews": 333,
       "hpUrl": "https://beauty.hotpepper.jp/kr/slnH000621843/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%83%A9%E3%82%B9%E3%83%88%E3%83%AA%E3%82%BE%E3%83%BC%E3%83%88%20%E5%BA%83%E5%B3%B6%E3%83%BB%E4%B8%AD%E5%8C%BA%20%E5%A4%A7%E6%89%8B%E7%94%BA",
+      "instagramUrl": "https://www.instagram.com/last.resort.hiroshima/",
       "rank": 26
     },
     {
@@ -785,6 +845,9 @@
       "googleNote": "集計確認中",
       "placeLabel": "",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%BF%E3%82%A4%E5%BC%8F%E3%83%AA%E3%83%A9%E3%82%AF%E3%82%BC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%26%E3%81%8A%E3%81%AA%E3%81%8B%E3%82%BB%E3%83%A9%E3%83%94%E3%83%BC%20RIKYU%20%E5%9B%9B%E6%9D%A1%E7%83%8F%E4%B8%B8%E5%BA%97%20%E4%BA%AC%E9%83%BD%E3%83%BB%E5%9B%9B%E6%9D%A1%E7%83%8F%E4%B8%B8",
+      "officialUrl": "https://rikyu-kyoto.com/",
+      "lineUrl": "https://lin.ee/Ikfgg6Z",
+      "instagramUrl": "https://www.instagram.com/kyotorikyu/",
       "rank": 27
     },
     {
@@ -824,6 +887,8 @@
       "url": "https://beauty.hotpepper.jp/kr/slnH000730131/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=BUA%20THAI%20SPA%20%E3%83%96%E3%82%A2%E3%82%BF%E3%82%A4%E3%82%B9%E3%83%91%20%E4%B8%8A%E9%87%8E",
       "featured": false,
+      "officialUrl": "https://buathaispa.com/",
+      "lineUrl": "https://lin.ee/UojAhzp",
       "rank": 29,
       "hpRating": 4.85,
       "hpReviews": 37,
@@ -873,6 +938,11 @@
       "hpReviews": 302,
       "hpUrl": "https://beauty.hotpepper.jp/kr/slnH000709243/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%A2%E3%82%B8%E3%82%A2%E3%83%B3%E3%83%AA%E3%83%A9%E3%82%AF%E3%82%BC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%20%E3%83%B4%E3%82%A3%E3%83%A9%20%E5%AE%AE%E5%9F%8E%E9%87%8E%E5%B9%B8%E7%94%BA%E5%BA%97%20%E5%AE%AE%E5%9F%8E%E3%83%BB%E4%BB%99%E5%8F%B0%20%E5%AE%AE%E5%9F%8E%E9%87%8E%E5%B9%B8%E7%94%BA",
+      "officialUrl": "https://www.asian-relaxation-villa.com/salon/miyaginosaiwaicho.html",
+      "facebookUrl": "https://www.facebook.com/villa.relaxation",
+      "instagramUrl": "https://www.instagram.com/villa_the_office/",
+      "youtubeUrl": "https://www.youtube.com/@villa-office-yt",
+      "lineUrl": "https://lin.ee/pJGqrw7",
       "rank": 31
     },
     {
@@ -895,6 +965,8 @@
       "hpReviews": 288,
       "hpUrl": "https://beauty.hotpepper.jp/kr/slnH000734665/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%A2%E3%82%B8%E3%82%A8%E3%82%B9%E3%82%BF%20%E5%A4%A7%E5%AE%AE%E5%BA%97%28ASIESTA%29%20%E5%9F%BC%E7%8E%89%E3%83%BB%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%20%E5%A4%A7%E5%AE%AE",
+      "officialUrl": "https://asiesta.net/omiya/",
+      "youtubeUrl": "https://www.youtube.com/@OfficialASIESTA/",
       "rank": 32
     },
     {
@@ -912,6 +984,7 @@
       "url": "https://beauty.hotpepper.jp/kr/slnH000191369/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E6%9C%AC%E6%A0%BC%E6%B4%BE%E3%82%BF%E3%82%A4%E5%BC%8F%E3%83%9E%E3%83%83%E3%82%B5%E3%83%BC%E3%82%B8%20%E3%83%91%E3%83%83%E3%82%AF%E3%83%9D%E3%83%BC%E3%83%B3%20%E3%83%96%E3%83%A9%E3%83%B3%E3%82%B7%E3%83%A5%20%E5%A4%A7%E9%80%9A%E5%BA%97%20%E5%8C%97%E6%B5%B7%E9%81%93%E3%83%BB%E6%9C%AD%E5%B9%8C%20%E5%A4%A7%E9%80%9A",
       "featured": false,
+      "officialUrl": "https://p-phoon.com/shops/oodoori/",
       "rank": 33,
       "hpRating": 4.95,
       "hpReviews": 231,
@@ -934,6 +1007,9 @@
       "url": "https://carnavita.jp/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%AB%E3%83%AB%E3%83%8A%E3%83%B4%E3%82%A3%E3%83%BC%E3%82%BF%20%E9%9D%99%E5%B2%A1%E3%83%BB%E6%B5%9C%E6%9D%BE%20%E5%8D%8A%E7%94%B0%E5%B1%B1",
       "featured": false,
+      "officialUrl": "https://carnavita.jp/",
+      "lineUrl": "https://lin.ee/TqDBSOE",
+      "instagramUrl": "https://www.instagram.com/carnavita2021/",
       "rank": 34,
       "hpRating": 4.82,
       "hpReviews": 267,
@@ -961,6 +1037,8 @@
       "hpReviews": 250,
       "hpUrl": "https://beauty.hotpepper.jp/kr/slnH000707474/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%A2%E3%82%B8%E3%82%A8%E3%82%B9%E3%82%BF%20%E4%BB%99%E5%8F%B0%E9%A7%85%E5%89%8D%E5%BA%97%28ASIESTA%29%20%E5%AE%AE%E5%9F%8E%E3%83%BB%E4%BB%99%E5%8F%B0%20%E4%BB%99%E5%8F%B0%E9%A7%85%E5%89%8D",
+      "officialUrl": "https://asiesta.net/sendai/",
+      "youtubeUrl": "https://www.youtube.com/@OfficialASIESTA/",
       "rank": 35
     },
     {
@@ -1005,12 +1083,18 @@
       "hpReviews": 266,
       "hpUrl": "https://beauty.hotpepper.jp/kr/slnH000140995/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%BF%E3%82%A4%E5%8F%A4%E5%BC%8F%E3%83%AA%E3%83%A9%E3%82%AF%E3%82%BC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%20%E3%83%8A%E3%83%A0%E3%83%82%E3%83%A3%E3%82%A4%20%E5%BC%81%E5%A4%A9%E6%A9%8B%E5%BA%97%28Namjai%29%20%E6%96%B0%E6%BD%9F%E3%83%BB%E5%BC%81%E5%A4%A9%E6%A9%8B",
+      "officialUrl": "https://www.namjai.jp/",
+      "facebookUrl": "https://www.facebook.com/pages/%E3%83%8A%E3%83%A0%E3%83%82%E3%83%A3%E3%82%A4%E3%82%BF%E3%82%A4%E5%8F%A4%E5%BC%8F%E3%83%9E%E3%83%83%E3%82%B5%E3%83%BC%E3%82%B8%E3%82%B5%E3%83%AD%E3%83%B3/254671131216594?fref=ts",
+      "instagramUrl": "https://www.instagram.com/namjairelaxation/",
       "rank": 37
     },
     {
       "en": "アロマスパ モモ",
       "price": "",
       "name": "Aroma SPA MO_MO_ 天神店",
+      "officialUrl": "https://mo-mogroup.com/",
+      "instagramUrl": "https://www.instagram.com/aromaspa.mo_mo_official/",
+      "lineUrl": "https://page.line.me/488juxpc",
       "rank": 38,
       "area": "福岡・天神",
       "placeLabel": "",
@@ -1033,6 +1117,10 @@
       "en": "キンツギ スパ",
       "price": "",
       "name": "Kintsugi Spa",
+      "officialUrl": "https://kintsugispa.jp/",
+      "instagramUrl": "https://www.instagram.com/kintsugispa.jp/",
+      "facebookUrl": "https://www.facebook.com/kintsugispa.jp/",
+      "lineUrl": "https://lin.ee/7NsJGcR",
       "rank": 39,
       "area": "福岡・博多",
       "placeLabel": "",
@@ -1071,6 +1159,7 @@
       "hpReviews": 205,
       "hpUrl": "https://beauty.hotpepper.jp/kr/slnH000748173/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%83%8F%E3%83%AB%E3%83%88%20%E5%A4%A9%E6%96%87%E9%A4%A8%E5%BA%97%28HARUTO%29%20%E9%B9%BF%E5%85%90%E5%B3%B6%E3%83%BB%E5%A4%A9%E6%96%87%E9%A4%A8",
+      "officialUrl": "https://www.haruto-10.com/shoplist/tenmonkan/",
       "rank": 40
     },
     {
@@ -1088,6 +1177,8 @@
       "url": "https://asiesta.net/nagoya/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%A2%E3%82%B8%E3%82%A8%E3%82%B9%E3%82%BF%20%E5%90%8D%E5%8F%A4%E5%B1%8B%E9%8C%A6%E4%BA%8C%E4%B8%81%E7%9B%AE%E5%BA%97%20%E6%84%9B%E7%9F%A5%E3%83%BB%E5%90%8D%E5%8F%A4%E5%B1%8B%20%E9%8C%A6%E3%83%BB%E4%B8%B8%E3%81%AE%E5%86%85",
       "featured": false,
+      "officialUrl": "https://asiesta.net/nagoya/",
+      "youtubeUrl": "https://www.youtube.com/@OfficialASIESTA/",
       "rank": 41,
       "hpRating": 4.7,
       "hpReviews": 271,
@@ -1115,12 +1206,17 @@
       "googleNote": "集計確認中",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%83%9B%E3%82%B0%E3%82%BF%E3%82%A4%EF%BC%88Hogu%20Thai%EF%BC%89%20%E5%A4%A7%E9%98%AA%E3%83%BB%E6%9C%AC%E7%94%BA",
       "placeLabel": "",
+      "lineUrl": "https://line.me/R/ti/p/@hoguthai",
+      "instagramUrl": "https://www.instagram.com/hogu_thai/",
       "rank": 42
     },
     {
       "en": "Faahsai Traditional Thai Massage",
       "price": "タイ古式60分 5,500円／90分 7,500円",
       "name": "タイ古式マッサージ ファーサイ 関内",
+      "officialUrl": "https://faahsai.jp/",
+      "facebookUrl": "https://www.facebook.com/%E3%82%BF%E3%82%A4%E5%8F%A4%E5%BC%8F%E3%83%9E%E3%83%83%E3%82%B5%E3%83%BC%E3%82%B8-%E3%83%95%E3%82%A1%E3%83%BC%E3%82%B5%E3%82%A4-%E9%96%A2%E5%86%85%E5%BA%97-856606041122545/",
+      "lineUrl": "https://page.line.me/sjd0070q",
       "rank": 43,
       "area": "神奈川・横浜 関内",
       "placeLabel": "",
@@ -1154,6 +1250,7 @@
       "url": "https://tnngeinthaispa.com/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%83%88%E3%82%A5%E3%83%B3%E3%82%B0%E3%83%B3%20%E3%82%BF%E3%82%A4%E3%82%B9%E3%83%91%20%E7%A5%9E%E6%A5%BD%E5%9D%82",
       "featured": false,
+      "officialUrl": "https://tnngeinthaispa.com/",
       "rank": 44,
       "hpNote": "ホットペッパービューティー掲載なし",
       "googleRating": 4.9,
@@ -1201,6 +1298,10 @@
       "googleNote": "集計確認中",
       "placeLabel": "",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E6%89%8B%E3%82%82%E3%81%BF%E8%81%B7%E4%BA%BA%20%E9%8C%A6%E3%83%BB%E6%A0%84%E6%9C%AC%E5%BA%97%20%E6%84%9B%E7%9F%A5%E3%83%BB%E5%90%8D%E5%8F%A4%E5%B1%8B%20%E9%8C%A6%E3%83%BB%E6%A0%84",
+      "officialUrl": "https://temomisyokunin.com/",
+      "instagramUrl": "https://www.instagram.com/temomisyokunin/",
+      "youtubeUrl": "https://youtube.com/channel/UCV_UHN4bUFeKQUE1cU-mlgQ",
+      "lineUrl": "https://page.line.me/978bzwkq",
       "rank": 46
     },
     {
@@ -1223,6 +1324,10 @@
       "hpReviews": 200,
       "hpUrl": "https://beauty.hotpepper.jp/kr/slnH000423546/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%A2%E3%82%B8%E3%82%A2%E3%83%B3%E3%83%AA%E3%83%A9%E3%82%AF%E3%82%BC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%20%E3%83%B4%E3%82%A3%E3%83%A9%20%E5%A4%A7%E5%AE%AE%E5%BA%97%20%E5%9F%BC%E7%8E%89%E3%83%BB%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%20%E5%A4%A7%E5%AE%AE",
+      "officialUrl": "https://www.asian-relaxation-villa.com/salon/oomiya.html",
+      "facebookUrl": "https://www.facebook.com/villa.relaxation",
+      "instagramUrl": "https://www.instagram.com/villa_the_office/",
+      "youtubeUrl": "https://www.youtube.com/@villa-office-yt",
       "rank": 47
     },
     {
@@ -1245,6 +1350,8 @@
       "hpReviews": 169,
       "hpUrl": "https://beauty.hotpepper.jp/kr/slnH000472194/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%BF%E3%82%A4%E5%8F%A4%E5%BC%8F%E3%82%A2%E3%83%B3%E3%83%89%E3%82%82%E3%81%BF%E3%81%BB%E3%81%90%E3%81%97%20%E4%B8%8A%E5%9C%9F%E5%BA%97%20%E9%9D%99%E5%B2%A1%E3%83%BB%E4%B8%8A%E5%9C%9F",
+      "officialUrl": "https://www.big-advance.site/c/124/1979",
+      "lineUrl": "https://page.line.me/230otcbs",
       "rank": 48
     },
     {
@@ -1262,6 +1369,7 @@
       "url": "https://thairelaxation-baobao.jp/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%BF%E3%82%A4%E3%83%AA%E3%83%A9%E3%82%AF%E3%82%BC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%20%E3%83%90%E3%82%AA%E3%83%90%E3%82%AA%20%E5%B7%9D%E5%B4%8E",
       "featured": false,
+      "officialUrl": "https://thairelaxation-baobao.jp/",
       "rank": 49,
       "hpRating": 4.83,
       "hpReviews": 183,
@@ -1289,6 +1397,7 @@
       "googleNote": "集計確認中",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%AB%E3%82%AA%E3%83%AA%E3%82%A2%20%E7%AC%AC2%E3%83%93%E3%83%AB%E5%BA%97%20%E5%A4%A7%E9%98%AA%E3%83%BB%E6%A2%85%E7%94%B0",
       "placeLabel": "",
+      "officialUrl": "https://www.rapportsai.com/kaolia2",
       "rank": 50
     },
     {
@@ -1306,6 +1415,9 @@
       "url": "https://www.bankunmei-s.com/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%BF%E3%82%A4%E5%8F%A4%E5%BC%8F%E3%83%9E%E3%83%83%E3%82%B5%E3%83%BC%E3%82%B8%20ASHIYA%E3%83%90%E3%83%B3%E3%82%AF%E3%83%B3%E3%83%A1%E3%82%A4%20%E4%B8%89%E5%AE%AE%E5%BA%97%20%E5%85%B5%E5%BA%AB%E3%83%BB%E7%A5%9E%E6%88%B8%20%E4%B8%89%E5%AE%AE",
       "featured": false,
+      "officialUrl": "https://www.bankunmei-s.com/",
+      "facebookUrl": "https://www.facebook.com/bankunmei.s/",
+      "instagramUrl": "https://www.instagram.com/bankunmei.sannomiya/",
       "rank": 51,
       "hpNote": "ホットペッパービューティー掲載なし",
       "googleRating": 4.8,
@@ -1331,6 +1443,9 @@
       "hpReviews": 187,
       "hpUrl": "https://beauty.hotpepper.jp/kr/slnH000659691/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%A2%E3%82%B8%E3%82%A8%E3%82%B9%E3%82%BF%20%E4%BB%99%E5%8F%B0%E4%B8%80%E7%95%AA%E7%94%BA%E5%BA%97%28ASIESTA%29%20%E5%AE%AE%E5%9F%8E%E3%83%BB%E4%BB%99%E5%8F%B0%20%E4%B8%80%E7%95%AA%E7%94%BA",
+      "officialUrl": "https://asiesta.net/sendai1/",
+      "youtubeUrl": "https://www.youtube.com/@OfficialASIESTA/",
+      "lineUrl": "https://page.line.me/176qzjrm",
       "rank": 52
     },
     {
@@ -1348,6 +1463,9 @@
       "url": "https://beauty.hotpepper.jp/kr/slnH000725401/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%BF%E3%82%A4%E5%8F%A4%E5%BC%8F%E3%83%9E%E3%83%83%E3%82%B5%E3%83%BC%E3%82%B8%20%E3%83%81%E3%82%A7%E3%83%B3%E3%83%9E%E3%82%A4%20%E7%A5%9E%E6%88%B8%E4%B8%89%E5%AE%AE%20%E5%85%B5%E5%BA%AB%E3%83%BB%E7%A5%9E%E6%88%B8%20%E4%B8%89%E5%AE%AE",
       "featured": false,
+      "officialUrl": "https://sites.google.com/view/kobethaitraditionalmassage/",
+      "youtubeUrl": "https://www.youtube.com/@kobethaimassage",
+      "lineUrl": "https://page.line.me/489qcmoi",
       "rank": 53,
       "hpRating": 3.73,
       "hpReviews": 37,
@@ -1375,6 +1493,8 @@
       "hpReviews": 154,
       "hpUrl": "https://beauty.hotpepper.jp/kr/slnH000413513/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%A2%E3%82%B8%E3%82%A2%E3%83%B3%E3%82%B5%E3%83%AD%E3%83%B3%20%E3%83%A9%E3%83%AF%E3%83%B3%E3%82%BF%E3%82%A4%20%E6%96%B0%E6%BD%9F%E3%83%BB%E6%96%B0%E6%BD%9F%E9%A7%85%E5%89%8D",
+      "officialUrl": "https://sites.google.com/view/rawanthai-niigata/",
+      "lineUrl": "https://page.line.me/rzk8666n",
       "rank": 54
     },
     {
@@ -1397,6 +1517,10 @@
       "googleNote": "集計確認中",
       "placeLabel": "",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%A2%E3%82%B8%E3%82%A2%E3%83%B3%20%E3%83%AA%E3%83%A9%E3%82%AF%E3%82%BC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%20%E3%83%B4%E3%82%A3%E3%83%A9%20%E5%8D%97%E7%A6%8F%E5%B2%A1%E5%BA%97%20%E7%A6%8F%E5%B2%A1%E3%83%BB%E5%8D%97%E7%A6%8F%E5%B2%A1",
+      "officialUrl": "https://www.asian-relaxation-villa.com/salon/minamifukuoka.html",
+      "facebookUrl": "https://www.facebook.com/villa.relaxation",
+      "instagramUrl": "https://www.instagram.com/villa_the_office/",
+      "youtubeUrl": "https://www.youtube.com/@villa-office-yt",
       "rank": 55
     },
     {
@@ -1419,6 +1543,9 @@
       "hpReviews": 146,
       "hpUrl": "https://beauty.hotpepper.jp/kr/slnH000705061/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%83%A9%E3%83%80%E3%82%B7%E3%82%A2%20%E7%94%A8%E5%AE%97HUTPARK%E5%BA%97%28LADASIA%29%20%E9%9D%99%E5%B2%A1%E3%83%BB%E7%94%A8%E5%AE%97",
+      "officialUrl": "https://ladasia.com/salon/shizuoka-hut-park/",
+      "youtubeUrl": "https://www.youtube.com/@ladasialsia",
+      "lineUrl": "https://page.line.me/767qnkyo",
       "rank": 56
     },
     {
@@ -1463,6 +1590,11 @@
       "googleNote": "集計確認中",
       "placeLabel": "",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%A2%E3%82%B8%E3%82%A2%E3%83%B3%E3%83%AA%E3%83%A9%E3%82%AF%E3%82%BC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%20%E3%83%B4%E3%82%A3%E3%83%A9%20%E6%9D%B1%E6%9C%AD%E5%B9%8C%E5%BA%97%20%E5%8C%97%E6%B5%B7%E9%81%93%E3%83%BB%E6%9C%AD%E5%B9%8C%20%E6%9D%B1%E6%9C%AD%E5%B9%8C",
+      "officialUrl": "https://www.asian-relaxation-villa.com/salon/higashisapporo.html",
+      "facebookUrl": "https://www.facebook.com/villa.relaxation",
+      "instagramUrl": "https://www.instagram.com/villa_the_office/",
+      "youtubeUrl": "https://www.youtube.com/@villa-office-yt",
+      "lineUrl": "https://lin.ee/UdXOvgl",
       "rank": 58
     },
     {
@@ -1507,12 +1639,19 @@
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E6%B2%96%E7%B8%84%E7%9C%8C%E9%82%A3%E8%A6%87%E5%B8%82%E4%B9%85%E8%8C%82%E5%9C%B03-8-6%20%E6%96%B0%E6%98%9FLAFTE%E3%83%93%E3%83%AB3%E9%9A%8E%20%E3%82%A2%E3%82%B8%E3%82%A8%E3%82%B9%E3%82%BF%20%E9%82%A3%E8%A6%87%E5%9B%BD%E9%9A%9B%E9%80%9A%E3%82%8A%E5%BA%97",
       "quotes": [],
       "featured": false,
+      "officialUrl": "https://asiesta.net/naha/",
+      "youtubeUrl": "https://www.youtube.com/@OfficialASIESTA/",
       "rank": 60
     },
     {
       "en": "アジア タイ式マッサージ",
       "price": "",
       "name": "Asiaタイ式マッサージ 札幌タイもみ",
+      "officialUrl": "https://taimomi.com/ja/",
+      "facebookUrl": "https://www.facebook.com/Massagesapporotaimomi/",
+      "instagramUrl": "https://www.instagram.com/taimomi_sapporo_massage_spa/",
+      "youtubeUrl": "https://www.youtube.com/channel/UCy_Ygv2YErP1USJTPAMWa2A",
+      "lineUrl": "https://page.line.me/taimomi",
       "rank": 61,
       "area": "北海道・札幌",
       "placeLabel": "",
@@ -1564,6 +1703,7 @@
       "url": "https://beauty.hotpepper.jp/kr/slnH000166927/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%83%9E%E3%83%83%E3%82%B5%E3%83%BC%E3%82%B8%E3%83%AB%E3%83%BC%E3%83%A0%E7%B8%81%20%E5%91%B3%E5%99%8C%E5%A4%A9%E7%A5%9E%E5%BA%97%20%E7%86%8A%E6%9C%AC%E3%83%BB%E5%91%B3%E5%99%8C%E5%A4%A9%E7%A5%9E",
       "featured": false,
+      "officialUrl": "https://www.kumamoto-enishi.com/shop_data.html",
       "rank": 63,
       "hpRating": 4.84,
       "hpReviews": 155,
@@ -1591,12 +1731,17 @@
       "hpReviews": 110,
       "hpUrl": "https://beauty.hotpepper.jp/kr/slnH000500834/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%83%88%E3%83%BC%E3%82%AF%E3%82%BB%E3%83%B3%20%E3%83%93%E3%83%8F%E3%83%BC%E3%83%A9%20%E9%B9%BF%E5%85%90%E5%B3%B6%E3%83%BB%E9%B4%A8%E6%B1%A0",
+      "officialUrl": "https://toksenvihara.com/",
+      "facebookUrl": "https://www.facebook.com/toksenvihara/",
+      "youtubeUrl": "https://www.youtube.com/channel/UCGxR1nezOT4IjP5ACkPOKew",
+      "lineUrl": "https://page.line.me/hyh6085q",
       "rank": 64
     },
     {
       "en": "ブルーミー タイ古式＆オイルマッサージ",
       "price": "タイ古式90分 13,000円（60分は要確認）",
       "name": "横浜マッサージ Bloomii 横浜関内店",
+      "instagramUrl": "https://www.instagram.com/bloomii_thaimassage/",
       "rank": 65,
       "area": "神奈川・横浜 関内",
       "placeLabel": "",
@@ -1630,6 +1775,7 @@
       "url": "https://beauty.hotpepper.jp/kr/slnH000402837/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%BF%E3%82%A4%E5%8F%A4%E5%BC%8F%E3%82%A2%E3%83%B3%E3%83%89%E3%82%A2%E3%83%AD%E3%83%9E%20%E3%82%86%E3%82%8B%E3%82%8A%E3%82%89%20%E4%BA%AC%E9%83%BD%E3%83%BB%E6%B2%B3%E5%8E%9F%E7%94%BA",
       "featured": false,
+      "officialUrl": "https://www.thai-yururira.com/",
       "rank": 66,
       "hpRating": 4.89,
       "hpReviews": 116,
@@ -1657,6 +1803,10 @@
       "hpReviews": 152,
       "hpUrl": "https://beauty.hotpepper.jp/kr/slnH000446809/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%A2%E3%82%B8%E3%82%A2%E3%83%B3%E3%83%AA%E3%83%A9%E3%82%AF%E3%82%BC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%20%E3%83%B4%E3%82%A3%E3%83%A9%20%E6%AE%B5%E5%8E%9F%E5%BA%97%20%E5%BA%83%E5%B3%B6%E3%83%BB%E5%8D%97%E5%8C%BA%20%E6%AE%B5%E5%8E%9F",
+      "officialUrl": "https://www.asian-relaxation-villa.com/salon/danbara.html",
+      "facebookUrl": "https://www.facebook.com/villa.relaxation",
+      "instagramUrl": "https://www.instagram.com/villa_the_office/",
+      "youtubeUrl": "https://www.youtube.com/@villa-office-yt",
       "rank": 67
     },
     {
@@ -1679,6 +1829,8 @@
       "hpReviews": 120,
       "hpUrl": "https://beauty.hotpepper.jp/kr/slnH000796637/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%A2%E3%82%B8%E3%82%A8%E3%82%B9%E3%82%BF%20%E6%96%B0%E9%9D%99%E5%B2%A1%E9%A7%85%E5%89%8D%E5%BA%97%28ASIESTA%29%20%E9%9D%99%E5%B2%A1%E3%83%BB%E6%96%B0%E9%9D%99%E5%B2%A1",
+      "officialUrl": "https://asiesta.net/shinshizuoka/",
+      "youtubeUrl": "https://www.youtube.com/@OfficialASIESTA/",
       "rank": 68
     },
     {
@@ -1701,6 +1853,9 @@
       "hpReviews": 108,
       "hpUrl": "https://beauty.hotpepper.jp/kr/slnH000624355/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%B5%E3%83%B3%E3%83%86%E3%82%A3%E3%82%BF%E3%83%A0%E3%81%AE%E9%A2%A8%20%E9%B9%BF%E5%85%90%E5%B3%B6%E3%83%BB%E4%B8%8A%E8%8D%92%E7%94%B0",
+      "officialUrl": "https://santitham-brz.com/",
+      "lineUrl": "https://lin.ee/ICUnC3D",
+      "instagramUrl": "https://www.instagram.com/santitham_breeze_kagoshima/",
       "rank": 69
     },
     {
@@ -1745,6 +1900,8 @@
       "hpReviews": 108,
       "hpUrl": "https://beauty.hotpepper.jp/kr/slnH000675424/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%83%A9%E3%83%80%E3%82%B7%E3%82%A2%20%E6%B5%A6%E5%92%8C%E5%BA%97%28LADASIA%29%20%E5%9F%BC%E7%8E%89%E3%83%BB%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%20%E6%B5%A6%E5%92%8C",
+      "officialUrl": "https://ladasia.com/salon/urawa/",
+      "youtubeUrl": "https://www.youtube.com/@ladasialsia",
       "rank": 71
     },
     {
@@ -1767,6 +1924,9 @@
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E7%9F%B3%E5%B7%9D%E7%9C%8C%E9%87%91%E6%B2%A2%E5%B8%82%E5%8D%83%E6%9C%A8%E7%94%BA%E3%83%AB201%20%E3%83%B4%E3%82%A3%E3%83%A9%E3%83%97%E3%83%A9%E3%83%B3%E3%82%BF%E3%83%B3I%20102%E5%8F%B7%E5%AE%A4%20%E4%B9%83%E3%81%AF%E3%81%99%E9%87%91%E6%BE%A4",
       "quotes": [],
       "featured": false,
+      "officialUrl": "https://www.salon.hasutore.com/",
+      "instagramUrl": "https://www.instagram.com/nohasusalon/",
+      "lineUrl": "https://page.line.me/374xxnrj",
       "rank": 72
     },
     {
@@ -1789,6 +1949,9 @@
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E6%B2%96%E7%B8%84%E7%9C%8C%E9%82%A3%E8%A6%87%E5%B8%82%E3%81%8A%E3%82%82%E3%82%8D%E3%81%BE%E3%81%A14-16-18%20204%E5%8F%B7%E5%AE%A4%20%E3%83%A9%E3%82%AF%E3%82%B5%E3%83%BC%20%E3%81%8A%E3%82%82%E3%82%8D%E3%81%BE%E3%81%A1",
       "quotes": [],
       "featured": false,
+      "officialUrl": "https://www.thai-raksaa.com/access.php",
+      "lineUrl": "https://lin.ee/Q7GxuVY",
+      "instagramUrl": "https://www.instagram.com/raksaa0111",
       "rank": 73
     },
     {
@@ -1811,6 +1974,7 @@
       "hpReviews": 106,
       "hpUrl": "https://beauty.hotpepper.jp/kr/slnH000332271/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%B5%E3%83%90%E3%83%BC%E3%82%A4%20%E3%82%B5%E3%83%90%E3%83%BC%E3%82%A4%28SABAHI%20SABAHI%29%20%E7%86%8A%E6%9C%AC%E3%83%BB%E4%BA%AC%E7%94%BA",
+      "officialUrl": "https://sabahi-sabahi.com/",
       "rank": 74
     },
     {
@@ -1899,6 +2063,7 @@
       "hpReviews": 83,
       "hpUrl": "https://beauty.hotpepper.jp/kr/slnH000059843/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%BF%E3%82%A4%E5%8F%A4%E5%BC%8F%E3%83%9E%E3%83%83%E3%82%B5%E3%83%BC%E3%82%B8%20%E3%82%A2%E3%83%AB%E3%83%B3%20%E5%9F%BC%E7%8E%89%E3%83%BB%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%20%E6%B5%A6%E5%92%8C%E8%A5%BF%E5%8F%A3",
+      "officialUrl": "https://www.arun-massage.com/",
       "rank": 78
     },
     {
@@ -1921,6 +2086,7 @@
       "googleNote": "集計確認中",
       "placeLabel": "",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%A2%E3%83%AA%E3%83%BC%E3%82%BF%E3%82%A4%E3%83%9E%E3%83%83%E3%82%B5%E3%83%BC%E3%82%B8%E3%82%B5%E3%83%AD%E3%83%B3%28AREE%20THAI%20MASSAGE%20SALON%29%20%E4%BA%AC%E9%83%BD%E3%83%BB%E5%9B%9B%E6%9D%A1%E7%83%8F%E4%B8%B8",
+      "lineUrl": "https://page.line.me/649rbwes",
       "rank": 79
     },
     {
@@ -1965,6 +2131,7 @@
       "googleNote": "集計確認中",
       "placeLabel": "",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%A2%E3%82%B8%E3%82%A2%E3%83%B3%E3%83%95%E3%82%A3%E3%83%BC%E3%83%AA%E3%83%B3%E3%82%B0%20%E3%82%A2%E3%82%A4%E3%82%B5%E3%83%AF%E3%83%B3%20%E4%B8%AD%E6%B4%B2%E5%BA%97%20%E7%A6%8F%E5%B2%A1%E3%83%BB%E4%B8%AD%E6%B4%B2",
+      "officialUrl": "https://isawan.co.jp/nakasu/",
       "rank": 81
     },
     {
@@ -1987,6 +2154,11 @@
       "googleNote": "集計確認中",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%A2%E3%82%B8%E3%82%A2%E3%83%B3%E3%83%AA%E3%83%A9%E3%82%AF%E3%82%BC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%20%E3%83%B4%E3%82%A3%E3%83%A9%20%E5%A4%A7%E9%98%AAJR%E7%A6%8F%E5%B3%B6%E9%A7%85%E5%89%8D%E5%BA%97%20%E5%A4%A7%E9%98%AA%E3%83%BB%E7%A6%8F%E5%B3%B6",
       "placeLabel": "",
+      "officialUrl": "https://www.asian-relaxation-villa.com/salon/fukushimaekimae.html",
+      "facebookUrl": "https://www.facebook.com/villa.relaxation",
+      "instagramUrl": "https://www.instagram.com/villa_the_office/",
+      "youtubeUrl": "https://www.youtube.com/@villa-office-yt",
+      "lineUrl": "https://lin.ee/KEVxMLx",
       "rank": 82
     },
     {
@@ -2031,6 +2203,9 @@
       "googleNote": "集計確認中",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%A4%E3%83%AA%E3%83%A5%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3%20%E7%A8%B2%E6%AF%9B%20%E5%8D%83%E8%91%89%E7%9C%8C%E5%8D%83%E8%91%89%E5%B8%82%E7%A8%B2%E6%AF%9B%E5%8C%BA%E7%A8%B2%E6%AF%9B%E6%9D%B13-8-13%EF%BC%88%E8%A9%B3%E7%B4%B0%E3%81%AF%E4%BA%88%E7%B4%84%E7%A2%BA%E5%AE%9A%E5%BE%8C%EF%BC%89",
       "quotes": [],
+      "officialUrl": "https://illusion-salon.net/",
+      "instagramUrl": "https://www.instagram.com/illusion.privatesalon/",
+      "lineUrl": "https://page.line.me/985krcww",
       "rank": 84
     },
     {
@@ -2075,6 +2250,9 @@
       "hpReviews": 86,
       "hpUrl": "https://beauty.hotpepper.jp/kr/slnH000690896/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%83%A9%E3%83%80%E3%82%B7%E3%82%A2%20%E5%B2%A1%E5%B1%B1%E9%A7%85%E5%89%8D%E5%BA%97%28LADASIA%29%20%E5%B2%A1%E5%B1%B1%E3%83%BB%E5%B2%A1%E5%B1%B1%E9%A7%85%E5%89%8D",
+      "officialUrl": "https://ladasia.com/salon/okayamaekimae/",
+      "youtubeUrl": "https://www.youtube.com/@ladasialsia",
+      "lineUrl": "https://page.line.me/145pihej",
       "rank": 86
     },
     {
@@ -2097,6 +2275,7 @@
       "googleNote": "集計確認中",
       "placeLabel": "",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%81%86%E3%81%9F%E3%81%9F%E3%81%AD%20%E3%82%BF%E3%82%A4%E5%8F%A4%E5%BC%8F%E3%83%9E%E3%83%83%E3%82%B5%E3%83%BC%E3%82%B8%20%E6%84%9B%E7%9F%A5%E3%83%BB%E5%90%8D%E5%8F%A4%E5%B1%8B%20%E5%90%8D%E9%A7%85",
+      "officialUrl": "https://thai-utatane.com/",
       "rank": 87
     },
     {
@@ -2118,6 +2297,8 @@
       "googleReviews": 95,
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%AB%E3%83%8C%E3%83%B3%20%E3%82%BF%E3%82%A4%20%E3%83%AA%E3%83%A9%E3%82%AF%E3%82%BC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%20%E5%8D%97%E6%B5%B7%E9%9B%A3%E6%B3%A2%E5%BA%97%20%E5%A4%A7%E9%98%AA%E3%83%BB%E9%9B%A3%E6%B3%A2",
       "placeLabel": "",
+      "officialUrl": "https://www.kanun281125.com/",
+      "facebookUrl": "https://www.facebook.com/people/Kanun-Thai-Relaxation/100012135964259",
       "rank": 88
     },
     {
@@ -2140,6 +2321,7 @@
       "hpReviews": 66,
       "hpUrl": "https://beauty.hotpepper.jp/kr/slnH000569330/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%A2%E3%83%AB%E3%83%B3%20%E6%B5%A6%E5%92%8C%E6%9D%B1%E5%8F%A3%28Arun%29%20%E5%9F%BC%E7%8E%89%E3%83%BB%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%20%E6%B5%A6%E5%92%8C%E6%9D%B1%E5%8F%A3",
+      "officialUrl": "https://www.arun-massage.com/",
       "rank": 89
     },
     {
@@ -2184,6 +2366,10 @@
       "googleNote": "集計確認中",
       "placeLabel": "",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%A2%E3%82%B8%E3%82%A2%E3%83%B3%E3%83%AA%E3%83%A9%E3%82%AF%E3%82%BC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%20%E3%83%B4%E3%82%A3%E3%83%A9%20%E5%90%8D%E5%8F%A4%E5%B1%8B%E9%BB%92%E5%B7%9D%E5%BA%97%20%E6%84%9B%E7%9F%A5%E3%83%BB%E5%90%8D%E5%8F%A4%E5%B1%8B%20%E9%BB%92%E5%B7%9D",
+      "officialUrl": "https://www.asian-relaxation-villa.com/salon/nagoyakurokawa.html",
+      "facebookUrl": "https://www.facebook.com/villa.relaxation",
+      "instagramUrl": "https://www.instagram.com/villa_the_office/",
+      "youtubeUrl": "https://www.youtube.com/@villa-office-yt",
       "rank": 91
     },
     {
@@ -2250,6 +2436,7 @@
       "googleNote": "集計確認中",
       "placeLabel": "",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%B8%E3%82%AA%E3%83%BC%E3%83%AB%E3%83%89%E3%82%B5%E3%83%A4%E3%83%BC%E3%83%A0%E3%82%BF%E3%82%A4%E3%83%9E%E3%83%83%E3%82%B5%E3%83%BC%E3%82%B8%28The%20Old%20Siam%20Thai%20Massage%29%20%E5%85%B5%E5%BA%AB%E3%83%BB%E7%A5%9E%E6%88%B8%20%E5%85%83%E7%94%BA%E3%83%BB%E4%B8%89%E5%AE%AE",
+      "officialUrl": "https://siam-thai-massage.amebaownd.com/",
       "rank": 94
     },
     {
@@ -2272,6 +2459,9 @@
       "hpReviews": 54,
       "hpUrl": "https://beauty.hotpepper.jp/kr/slnH000663511/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%BF%E3%82%A4%E5%BC%8F%E3%83%9C%E3%83%87%E3%82%A3%E3%82%B1%E3%82%A2%20Chai%20%E5%BA%83%E5%B3%B6%E3%82%B7%E3%83%A3%E3%83%AC%E3%82%AA%E8%A5%BF%E9%80%9A%E3%82%8A%E5%BA%97%20%E5%BA%83%E5%B3%B6%E3%83%BB%E4%B8%AD%E5%8C%BA%20%E7%B4%99%E5%B1%8B%E7%94%BA",
+      "officialUrl": "https://chai.jp/course-price/hiroshima/",
+      "instagramUrl": "https://www.instagram.com/thai_massage_chai/",
+      "youtubeUrl": "https://www.youtube.com/channel/UCy5wYgHNouv4-Y_V2nkWqvQ",
       "rank": 95
     },
     {
@@ -2294,6 +2484,7 @@
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E6%B2%96%E7%B8%84%E7%9C%8C%E9%82%A3%E8%A6%87%E5%B8%82%E5%A4%A9%E4%B9%852-2-28%201%E9%9A%8E%20%E3%82%BF%E3%82%A4%E5%8F%A4%E5%BC%8F%E3%83%AA%E3%83%A9%E3%82%AF%E3%82%BC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%20%E3%82%A2%E3%83%AD%E3%82%A8",
       "quotes": [],
       "featured": false,
+      "officialUrl": "https://aloe3okinawa3massage.com/blog1/",
       "rank": 96
     },
     {
@@ -2316,6 +2507,8 @@
       "googleNote": "集計確認中",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%83%A9%E3%83%B3%E3%83%8A%E3%83%BC%20%E5%B7%9D%E5%B4%8E%E6%9D%B1%E5%8F%A3%E5%BA%97%20%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C%E5%B7%9D%E5%B4%8E%E5%B8%82%E5%B7%9D%E5%B4%8E%E5%8C%BA%E6%9D%B1%E7%94%B0%E7%94%BA5-5%20%E4%B8%B8%E4%B9%85%E7%AC%AC%E4%B8%80%E3%83%93%E3%83%AB4%E9%9A%8E",
       "quotes": [],
+      "officialUrl": "https://lanna-thaimassage.net/concept",
+      "instagramUrl": "https://www.instagram.com/lannathaikawasaki/",
       "rank": 97
     },
     {
@@ -2338,6 +2531,7 @@
       "hpReviews": 40,
       "hpUrl": "https://beauty.hotpepper.jp/kr/slnH000286137/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%81%B5%E3%82%8F%E3%82%8D%20%E6%96%B0%E6%BD%9F%E3%83%BB%E5%8F%A4%E7%94%BA",
+      "lineUrl": "https://page.line.me/ehk6290j",
       "rank": 98
     },
     {
@@ -2360,6 +2554,11 @@
       "googleNote": "集計確認中",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%A2%E3%82%B8%E3%82%A2%E3%83%B3%E3%83%AA%E3%83%A9%E3%82%AF%E3%82%BC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%20%E3%83%B4%E3%82%A3%E3%83%A9%20%E5%8D%83%E8%91%89%E7%A8%B2%E6%AF%9B%E5%BA%97%20%E5%8D%83%E8%91%89%E7%9C%8C%E5%8D%83%E8%91%89%E5%B8%82%E7%A8%B2%E6%AF%9B%E5%8C%BA%E5%9C%92%E7%94%9F%E7%94%BA420-1%201%E9%9A%8E",
       "quotes": [],
+      "officialUrl": "https://www.asian-relaxation-villa.com/salon/chibainage.html",
+      "facebookUrl": "https://www.facebook.com/villa.relaxation",
+      "instagramUrl": "https://www.instagram.com/villa_the_office/",
+      "youtubeUrl": "https://www.youtube.com/@villa-office-yt",
+      "lineUrl": "https://page.line.me/654lefzv",
       "rank": 99
     },
     {
@@ -2404,6 +2603,7 @@
       "googleNote": "集計確認中",
       "placeLabel": "",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%83%88%E3%83%B3%E3%83%A9%E3%83%83%E3%82%AF%20%E4%BA%AC%E9%83%BD%E5%BA%97%28Thon%20Rak%29%20%E4%BA%AC%E9%83%BD%E3%83%BB%E4%BA%AC%E9%83%BD%E9%A7%85",
+      "officialUrl": "https://www.north-personalstretch.com/cont8/17.html",
       "rank": 101
     },
     {
@@ -2470,6 +2670,7 @@
       "googleNote": "集計確認中",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%BF%E3%82%A4%E3%83%B4%E3%82%A3%E3%83%AC%E3%83%83%E3%82%B8%20%E5%B7%9D%E5%B4%8E%E8%A5%BF%E5%8F%A3%E5%BA%97%20%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C%E5%B7%9D%E5%B4%8E%E5%B8%82%E5%B9%B8%E5%8C%BA%E4%B8%AD%E5%B9%B8%E7%94%BA3-32-4%20%E3%82%A2%E3%83%8D%E3%83%83%E3%82%AF%E3%82%B9%E3%83%BB%E3%83%97%E3%83%A9%E3%82%B6%E5%B7%9D%E5%B4%8E8%E9%9A%8E",
       "quotes": [],
+      "officialUrl": "https://www.thaivillage.jp/kawasaki-west-branch.htm",
       "rank": 104
     },
     {
@@ -2514,6 +2715,7 @@
       "googleNote": "集計確認中",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%A4%E3%83%AA%E3%83%A5%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3%20%E5%B9%95%E5%BC%B5%E6%9C%AC%E9%83%B7%20%E5%8D%83%E8%91%89%E7%9C%8C%E5%8D%83%E8%91%89%E5%B8%82%E8%8A%B1%E8%A6%8B%E5%B7%9D%E5%8C%BA%E5%B9%95%E5%BC%B5%E6%9C%AC%E9%83%B71-3-5%20%E5%A4%A7%E5%B2%A9%E3%83%93%E3%83%AB",
       "quotes": [],
+      "officialUrl": "https://illusion-salon.net/",
       "rank": 106
     },
     {
@@ -2558,6 +2760,9 @@
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E7%9F%B3%E5%B7%9D%E7%9C%8C%E9%87%91%E6%B2%A2%E5%B8%82%E7%A6%8F%E4%B9%85%E6%9D%B11%E4%B8%81%E7%9B%AE66%E7%95%AA%E5%9C%B0%20%E3%82%BF%E3%82%A4%E5%8F%A4%E5%BC%8F%E3%83%9E%E3%83%83%E3%82%B5%E3%83%BC%E3%82%B8%20%E8%93%AE",
       "quotes": [],
       "featured": false,
+      "officialUrl": "https://kanazawa-ren.jimdofree.com/",
+      "youtubeUrl": "https://www.youtube.com/watch?v=uGL7Pgu89ns",
+      "lineUrl": "https://page.line.me/adh3936i",
       "rank": 108
     },
     {
@@ -2646,6 +2851,7 @@
       "googleNote": "集計確認中",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%BF%E3%82%A4%E3%83%B4%E3%82%A3%E3%83%AC%E3%83%83%E3%82%B8%20%E5%B7%9D%E5%B4%8E%E6%9D%B1%E5%8F%A3%E5%BA%97%20%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C%E5%B7%9D%E5%B4%8E%E5%B8%82%E5%B7%9D%E5%B4%8E%E5%8C%BA%E7%A0%82%E5%AD%902-1-13%20TC%E7%AC%AC19%E3%83%93%E3%83%AB6%E9%9A%8E",
       "quotes": [],
+      "officialUrl": "https://www.thaivillage.jp/kawasaki-east-branch.htm",
       "rank": 112
     },
     {
@@ -2690,6 +2896,9 @@
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E7%9F%B3%E5%B7%9D%E7%9C%8C%E9%87%91%E6%B2%A2%E5%B8%82%E7%A5%9E%E7%94%B01-25-16%20Lien%20kanda103%20%E3%83%A2%E3%83%B3%E3%82%B7%E3%82%A7%E3%83%AA%E3%83%BC",
       "quotes": [],
       "featured": false,
+      "officialUrl": "https://private-spa-moncheri.com/",
+      "instagramUrl": "https://www.instagram.com/moncheri_r8",
+      "lineUrl": "https://line.me/R/ti/p/@704bnzkf",
       "rank": 114
     }
   ],

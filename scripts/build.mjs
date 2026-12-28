@@ -1,3 +1,4 @@
+import shopLink from '../shop-link.js';
 import shopSocial from '../social.js';
 import {shopAnchor,buildBanners} from './banners.mjs';
 import shopCoupon from '../coupons.js';
@@ -227,7 +228,7 @@ ${s.address? `<div><dt>住所</dt><dd>${esc(s.address)}</dd></div>`: ""}
 ${s.hours? `<div><dt>営業時間</dt><dd>${esc(s.hours)}</dd></div>`: ""}
 ${s.price? `<div><dt>料金目安</dt><dd>${esc(s.price)}</dd></div>`: ""}
 </dl>
-${s.url? `<p><a class="official" href="${esc(s.url)}" rel="noopener" target="_blank">${esc(s.name)}の店舗情報・予約はこちら</a></p>`: ""}
+<p>${shopLink(s)}</p>
 ${s.mapUrl? `<p><a class="official" href="${esc(s.mapUrl)}" rel="noopener" target="_blank">${esc(s.name)}のGoogleマップ・口コミはこちら</a></p>`: ""}
 </article>`;
 }
@@ -2861,7 +2862,7 @@ ${shopSocial(s)}
  <p lang="ja">${esc(s.name)}</p><p>${esc(address)}</p>
  <p><b>Hours</b>　${esc(hoursEN(s))}<br><b>Price</b>　${esc(priceEN(s))}</p>
  <p>${s.hpRating!=null?`Hot Pepper Beauty ${esc(s.hpRating)}/5 (${esc(s.hpReviews)} reviews) · `:""}Google ${s.googleRating!=null?`${esc(s.googleRating)}/5 (${esc(s.googleReviews)} reviews)`:"pending"}</p>
- <a class="official" href="${esc(s.featured?s.url:s.hpUrl?.replace("/review/","/")||s.url)}">Check booking options ↗</a> ${s.mapUrl?`<a href="${esc(s.mapUrl)}">Google Maps</a>`:""}</article>`
+ ${shopLink(s,"en")} ${s.mapUrl?`<a href="${esc(s.mapUrl)}">Google Maps</a>`:""}</article>`
 }).join("")}
 <h2>Before you book</h2><p>Confirm the total in yen, your preferred start time and whether changing time is included. For mobile service, provide the hotel name only to the booking desk and confirm where to meet.</p>`,
 `${tags(SITE,true)}`);
@@ -2895,7 +2896,7 @@ ${s.address?`<div><dt>Address</dt><dd>${esc((locations[s.name]?.[2]) || s.addres
 ${s.hours?`<div><dt>Hours</dt><dd>${esc((locations[s.name] && hoursEN(s)) || s.hours)}</dd></div>`:""}
 ${s.price?`<div><dt>Price</dt><dd>${esc((locations[s.name] && priceEN(s)) || s.price)}</dd></div>`:""}
 </dl>
-${s.url?`<p><a class="official" href="${esc(s.url)}" rel="noopener" target="_blank">Shop details / Booking</a></p>`:""}
+<p>${shopLink(s,"en")}</p>
 ${s.mapUrl?`<p><a class="official" href="${esc(s.mapUrl)}" rel="noopener" target="_blank">Google Maps & Reviews</a></p>`:""}
 </article>`).join("\n");
 const enHtml = `<!doctype html>

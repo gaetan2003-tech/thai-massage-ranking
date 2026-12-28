@@ -46,8 +46,8 @@ function score(k,l){let v=x[k+'Rating'],n=x[k+'Reviews'],s=node('span','',''+k);
 r.append(node('span',x.rank+'位',x.rank<=3?'pin':''),b,node('span',x.area,'area'),score('hp','HPB'),score('google','Google'),btn);box.append(r)}
 $('count').textContent=box.childElementCount+'件';if(!box.childElementCount)box.append(node('aside','該当する店舗がありません。'))
 }
-const socialHosts={lineUrl:['line.me','lin.ee'],instagramUrl:['instagram.com'],xUrl:['x.com','twitter.com'],youtubeUrl:['youtube.com','youtu.be','m.youtube.com'],tiktokUrl:['tiktok.com','vm.tiktok.com'],facebookUrl:['facebook.com','m.facebook.com','fb.me']};
-const schema={name:'店舗名',en:'別表記・読み',area:'エリア（例 東京・新宿）',region:'地域コード',address:'住所',hours:'営業時間',price:'料金',source:'代表評価の出典',hpRating:'ホットペッパー評価',hpReviews:'口コミ件数（HPB）',googleRating:'Google評価',googleReviews:'口コミ件数（Google）',hpNote:'HPB補足',googleNote:'Google補足',url:'店舗URL',mapUrl:'地図URL',hpUrl:'ホットペッパーURL',point:'紹介文',...{"lineUrl":"LINE","instagramUrl":"Instagram","xUrl":"X（旧Twitter）","youtubeUrl":"YouTube（動画またはチャンネル）","tiktokUrl":"TikTok","facebookUrl":"Facebook"}};
+const socialHosts={lineUrl:['line.me','lin.ee','page.line.me'],instagramUrl:['instagram.com'],xUrl:['x.com','twitter.com'],youtubeUrl:['youtube.com','youtu.be','m.youtube.com'],tiktokUrl:['tiktok.com','vm.tiktok.com'],facebookUrl:['facebook.com','m.facebook.com','fb.me']};
+const schema={name:'店舗名',en:'別表記・読み',area:'エリア（例 東京・新宿）',region:'地域コード',address:'住所',hours:'営業時間',price:'料金',source:'代表評価の出典',hpRating:'ホットペッパー評価',hpReviews:'口コミ件数（HPB）',googleRating:'Google評価',googleReviews:'口コミ件数（Google）',hpNote:'HPB補足',googleNote:'Google補足',officialUrl:'公式サイトURL（公式HPのみ）',url:'店舗情報URL（予備）',mapUrl:'地図URL',hpUrl:'ホットペッパーURL',point:'紹介文',...{"lineUrl":"LINE","instagramUrl":"Instagram","xUrl":"X（旧Twitter）","youtubeUrl":"YouTube（動画またはチャンネル）","tiktokUrl":"TikTok","facebookUrl":"Facebook"}};
 function edit(x){
 current=x;$('heading').textContent=x?x.rank+'位　店舗編集':'店舗追加（末尾に追加）';$('fields').replaceChildren();
 for(let [k,t] of Object.entries(schema)){
@@ -56,6 +56,18 @@ let l=node('label',t,['address','price','point'].includes(k)?'wide':''),i=node(k
 if(i.tagName==='SELECT'){i.add(new Option('選択してください',''));for(let v of new Set(shops().map(s=>s[k].trim())))i.add(new Option(v.trim(),v))}
 if(/Rating|Reviews/.test(k)){i.type='number';i.min=0;i.step=k.endsWith('Rating')?'0.01':'1';i.max=k.endsWith('Rating')?5:99999999}
 if(/url$/i.test(k)){i.type='url';i.pattern='https://.+'}
+if(k==='officialUrl'){
+ i.placeholder='https://';
+ i.oninput=()=>{
+   i.setCustomValidity('');
+   if(!i.value)return;
+   try{
+     const u=new URL(i.value);
+     if(u.protocol==='https:'&&!u.username&&!u.password&&!u.port&&((u.hostname==="sites.google.com"&&u.pathname.startsWith("/view/"))||!/(^|\.)(hotpepper\.jp|hogushineko\.com|massage-jp\.com|localjapan\.net|reserveinjp\.com|google\.com|goo\.gl|instagram\.com|line\.me|lin\.ee|facebook\.com|youtube\.com|x\.com|tiktok\.com)$/.test(u.hostname)))return;
+   }catch{}
+   i.setCustomValidity('店舗または運営会社の公式サイトを入力してください。SNS・予約サイトは専用欄に入力します。');
+ };
+}
 if(socialHosts[k]){
  i.placeholder='https://'+socialHosts[k][0]+'/…';
  i.oninput=()=>{

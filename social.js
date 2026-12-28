@@ -1,6 +1,6 @@
 function shopSocial(shop) {
   const services = [
-    ['lineUrl','LINE',['lin.ee','line.me']],
+    ['lineUrl','LINE',['lin.ee','line.me','page.line.me']],
     ['instagramUrl','Instagram',['instagram.com']],
     ['xUrl','X',['x.com','twitter.com']],
     ['youtubeUrl','YouTube',['youtube.com','youtu.be','m.youtube.com']],

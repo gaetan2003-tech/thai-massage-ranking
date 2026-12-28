@@ -59,7 +59,8 @@ collections:
               - { name: "address", label: "住所／対応エリア", widget: "string" }
               - { name: "hours", label: "営業時間", widget: "string", required: false }
               - { name: "price", label: "料金", widget: "string", required: false }
-              - { name: "url", label: "店舗情報URL", widget: "string", required: false }
+              - { name: "officialUrl", label: "公式サイトURL（店舗・運営会社の公式ページのみ）", widget: "string", required: false }
+              - { name: "url", label: "店舗情報URL（予備）", widget: "string", required: false }
               - { name: "lineUrl", label: "LINE URL（任意）", widget: "string", required: false }
               - { name: "instagramUrl", label: "Instagram URL（任意）", widget: "string", required: false }
               - { name: "xUrl", label: "X（旧Twitter） URL（任意）", widget: "string", required: false }

@@ -1,3 +1,4 @@
+import shopLink from '../shop-link.js';
 import shopSocial from '../social.js';
 import shopCoupon from '../coupons.js';
 import {copy} from './translations.mjs';
@@ -23,7 +24,6 @@ export function generate({root,SITE,esc,enTop,yokohama,locations}){
  const list=y?yokohama:enTop, url=SITE+path(l,y),title=c[+y],desc=c[2+Number(y)];
  const cards=list.map((s,i)=>{
  const k=notes.indexOf(s.name),city=['神奈川・横浜','東京','鹿児島','大阪'].findIndex(prefix=>s.area?.startsWith(prefix));
- const link=s.url||s.hpUrl;
  const scores=[['Hot Pepper Beauty',s.hpRating,s.hpReviews],['Google',s.googleRating,s.googleReviews]].filter(a=>a[1]!=null).map(([name,r,n])=>name+' ★ '+esc(r)+(n!=null?' ('+esc(n)+w[9]+')':'')).join(' · ');
  const detail=(label,val)=>val?'<div><b>'+label+'</b> '+esc(val)+'</div>':'';
  const btn=(href,label)=>/^https?:\/\//i.test(href||'')?`<a href="${esc(href)}">${label} ↗</a>`:'';
@@ -39,7 +39,7 @@ export function generate({root,SITE,esc,enTop,yokohama,locations}){
  <p class="scores">${scores}</p>
  ${shopCoupon(s,l)}
 ${shopSocial(s)}
- ${btn(link,w[7])} ${k===1?'':btn(s.mapUrl,w[8])}</article>`;
+ ${shopLink(s,l)} ${k===1?'':btn(s.mapUrl,w[8])}</article>`;
  }).join('\n');
  const schema={'@context':'https://schema.org','@type':'ItemList',name:title,itemListElement:list.map((s,i)=>({'@type':'ListItem',position:i+1,name:s.name,url:url+'#shop-'+(i+1)}))};
  const dir=join(root,path(l,y));mkdirSync(dir,{recursive:true});
