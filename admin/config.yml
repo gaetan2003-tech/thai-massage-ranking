@@ -32,6 +32,7 @@ collections:
               - { name: "rank", label: "順位", widget: "number", value_type: "int", min: 1 }
               - { name: "featured", label: "玄人のおすすめ固定（1〜3位に固定表示）", widget: "boolean", default: false, required: false }
               - { name: "couponEnabled", label: "クーポンを公開（対象の上位3店のみ）", widget: "boolean", default: false, required: false }
+              - { name: "couponFirstVisit", label: "この店舗を初めて利用する方限定", widget: "boolean", default: true, required: false }
               - { name: "couponYen", label: "クーポン割引額（円）", widget: "number", value_type: "int", min: 1, max: 999999, required: false }
               - { name: "couponUntil", label: "有効期限（日本時間・空欄は期限なし）", widget: "datetime", date_format: "YYYY-MM-DD", time_format: false, format: "YYYY-MM-DD", required: false }
               - { name: "couponTerms", label: "追加の利用条件（全言語共通）", widget: "text", required: false }

@@ -18,9 +18,10 @@
 <div class="fields">
 <label>掲載状態<select id="offer"><option value="off">非公開</option><option value="on">公開</option></select></label>
 <label>割引額（円）<input id="discount" type="number" step="1" min="1" max="999999" required></label>
+<label class="wide">利用対象<select id="visitors"><option value="first">新規のお客様限定（この店舗を初めて利用する方）</option><option value="all">リピーターも対象</option></select></label>
 <label class="wide">有効期限（日本時間・当日まで）<input id="until" type="date" max="9999-12-31"><small>空欄なら期限なし。期限後は自動で非表示になります。</small></label>
 <label class="wide">追加の利用条件<textarea id="terms" rows="2" maxlength="500" placeholder="対象コース、併用の可否など"></textarea></label>
-</div><small>全言語で予約時にサイト名を伝えるよう案内します。追加条件は入力した言語のまま表示されます。店舗と合意した内容を設定してください。</small>
+</div><small>全言語で予約時にサイト名を伝えるよう案内します。追加条件は入力した言語のまま表示されます。入力内容は非公開設定でも配信用データに含まれます。機密情報は入力しないでください。</small>
 </fieldset><div class=fields id=fields></div><footer class=row><button type=button id=cancel>キャンセル</button><button class=green>一覧に反映</button></footer></form></dialog>
 
 <script>'use strict';(()=>{
@@ -30,7 +31,7 @@ const pref=x=>x.area.split(/[・ 　]/)[0],shops=()=>data.shops;
 function eligible(x){return !!x?.featured&&[1,2,3].includes(x.rank)&&['タイマッサージ横浜','出張マッサージ横浜','タイマッサージ横浜駅 Wellness Lounge'].includes(x.name)}
 function dealStatus(x){
  const expired=x.couponUntil&&x.couponUntil<new Date(Date.now()+32400000).toISOString().slice(0,10);
- return 'クーポン '+(x.couponEnabled?(expired?'期限切れ':'公開'):'非公開')+' ／ '+(x.couponYen||1000).toLocaleString('ja-JP')+'円引き';
+ return 'クーポン '+(x.couponEnabled?(expired?'期限切れ':'公開'):'非公開')+' ／ '+(x.couponYen||1000).toLocaleString('ja-JP')+'円引き ／ '+(x.couponFirstVisit===false?'リピーターも対象':'新規限定');
 }
 function draw(){$("save").disabled=!dirty;
 let filters=[...new Set(shops().map(pref))].sort((a,b)=>a.localeCompare(b,'ja')),old=$('filter').value;
@@ -56,6 +57,7 @@ if(/url$/i.test(k)){i.type='url';i.pattern='https://.+'}
 if(k==='point')i.rows=5;i.required=['name','area','region','source'].includes(k);i.value=k==='source'?(x?.source??'').trim():x?.[k]??'';if(k==='name'&&x?.rank<=3)i.readOnly=true;l.append(i);$('fields').append(l)}
 $('deal').hidden=$('deal').disabled=!eligible(x);
 $('offer').value=x?.couponEnabled?'on':'off';
+$('visitors').value=x?.couponFirstVisit===false?'all':'first';
 $('discount').value=x?.couponYen??1000;
 $('until').value=x?.couponUntil||'';
 $('terms').value=x?.couponTerms||'';
@@ -64,6 +66,7 @@ $('editor').onsubmit=e=>{e.preventDefault();let y=current?{...current}:{rank:sho
 for(let [k,v] of new FormData(e.target)){if(v===(k==='source'?(y.source??'').trim():String(y[k]??'')))continue;v=v.trim();if(/[<>"\x60\\]/.test(v))return alert("タグ・二重引用符・バックスラッシュ・バッククォートは使用できません");if(!v)delete y[k];else y[k]=/Rating|Reviews/.test(k)?Number(v):v}
 if(eligible(current)){
  y.couponEnabled=$('offer').value==='on';
+ y.couponFirstVisit=$('visitors').value==='first';
  y.couponYen=$('discount').valueAsNumber;
  for(const [key,id] of [['couponUntil','until'],['couponTerms','terms']]){
    const v=$(id).value.trim();

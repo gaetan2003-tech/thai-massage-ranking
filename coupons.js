@@ -14,11 +14,20 @@ function shopCoupon(s, lang='ja') {
     th:['เฉพาะเว็บไซต์นี้',' เยน','วิธีใช้','เมื่อจอง โปรดแจ้งว่าเห็นร้านจากเว็บไซต์「タイマッサージランキング」','เงื่อนไข (ภาษาญี่ปุ่น)','ใช้ได้ถึง']
   }[lang];
   if(!text) return '';
+  const eligibility={
+    ja:['新規のお客様限定','この店舗を初めてご利用の方が対象です。'],
+    en:['First visit only','For first-time customers at this business only. '],
+    'zh-Hant':['限首次消費','僅限首次使用本店服務的顧客。'],
+    'zh-Hans':['仅限新客','仅限首次使用本店服务的顾客。'],
+    ko:['첫 이용 고객 한정','이 업체를 처음 이용하는 고객만 해당됩니다. '],
+    th:['ลูกค้าใหม่เท่านั้น','สำหรับผู้ที่ใช้บริการร้านนี้เป็นครั้งแรกเท่านั้น ']
+  }[lang];
+  const first=s.couponFirstVisit!==false;
   const amount=(lang==='ja'?'':lang==='th'?'ลด ':'¥')+yen.toLocaleString('en-US')+text[1];
   const terms=String(s.couponTerms||'').trim().replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
   return `<details class="shop-coupon" data-nosnippet ${until?'hidden data-until="'+until+'"':''}>
-    <summary><span>${text[0]}</span><strong>${amount}</strong><small>${text[2]}</small></summary>
-    <div>${text[3]}</div>
+    <summary><span>${first?eligibility[0]:text[0]}</span><strong>${amount}</strong><small>${text[2]}</small></summary>
+    <div>${first?eligibility[1]:''}${text[3]}</div>
     ${terms?'<div><b>'+text[4]+'</b> <span lang="ja">'+terms+'</span></div>':''}
     ${until?'<div>'+text[5]+' '+until+' (JST)</div>':''}
   </details>`;
