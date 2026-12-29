@@ -1,3 +1,4 @@
+import {comparisonGuides} from './comparison-guides.mjs';
 import shopLink from '../shop-link.js';
 import shopSocial from '../social.js';
 import {shopAnchor,buildBanners} from './banners.mjs';
@@ -3370,6 +3371,7 @@ const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
 <url><loc>${SITE}/naha/</loc></url>
 <url><loc>${SITE}/kanazawa/</loc></url>
 ${generate({root,SITE,esc,enTop,yokohama,locations})}
+${comparisonGuides(root,shops,esc,SITE)}
 </urlset>
 `;
 // Only load social assets on generated pages containing social links.
