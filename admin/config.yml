@@ -59,6 +59,7 @@ collections:
               - { name: "address", label: "住所／対応エリア", widget: "string" }
               - { name: "hours", label: "営業時間", widget: "string", required: false }
               - { name: "price", label: "料金", widget: "string", required: false }
+              - { name: "phone", label: "予約電話番号（半角・空欄で非表示）", widget: "string", required: false, pattern: ['^(?:0[5789]0(?:-?[0-9]){8}|(?!0[5789]0)0[1-9](?:-?[0-9]){8})$', "市外局番から半角数字で入力してください"] }
               - { name: "officialUrl", label: "公式サイトURL（店舗・運営会社の公式ページのみ）", widget: "string", required: false }
               - { name: "url", label: "店舗情報URL（予備）", widget: "string", required: false }
               - { name: "lineUrl", label: "LINE URL（任意）", widget: "string", required: false }

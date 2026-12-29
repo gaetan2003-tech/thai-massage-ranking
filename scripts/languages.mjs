@@ -45,7 +45,7 @@ ${shopSocial(s)}
  const dir=join(root,path(l,y));mkdirSync(dir,{recursive:true});
  writeFileSync(join(dir,'index.html'),`<!doctype html>
 <html lang="${l}"><head>
-<link rel="stylesheet" href="/social.css"><script defer src="/social.js"></script>
+<link rel="stylesheet" href="/phone.css"><link rel="stylesheet" href="/social.css"><script defer src="/social.js"></script>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${title}</title><meta name="description" content="${desc}">
 <link rel="canonical" href="${url}">${tags(SITE,y)}

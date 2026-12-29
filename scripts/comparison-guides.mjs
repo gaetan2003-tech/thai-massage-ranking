@@ -1,3 +1,4 @@
+import shopLink from '../shop-link.js';
 import {readFileSync,writeFileSync,mkdirSync} from 'node:fs';
 import {join} from 'node:path';
 
@@ -36,7 +37,7 @@ export function comparisonGuides(root,shops,esc,SITE){
       const url=s.officialUrl||s.hpUrl;
       return '<section><small>'+heading+'</small><h2>'+esc(name)+'</h2><p>'+note+'</p><dl>'+
         [['料金',s.price],['営業',s.hours],['住所',s.address]].map(([k,v])=>'<dt>'+k+'</dt><dd>'+esc(v||'要確認')+'</dd>').join('')+
-        '</dl>'+(/^https?:\/\//.test(url)?'<a href="'+esc(url)+'">'+(s.officialUrl?'公式サイト':'予約ページ')+'で確認する ↗</a>':'')+'</section>';
+        '</dl>'+(/^https?:\/\//.test(url)?'<a href="'+esc(url)+'">'+(s.officialUrl?'公式サイト':'予約ページ')+'で確認する ↗</a>':'')+shopLink.phone(s)+'</section>';
     }).join('');
     const dir=join(root,p.slug);
     mkdirSync(dir,{recursive:true});
@@ -46,7 +47,7 @@ export function comparisonGuides(root,shops,esc,SITE){
 body{margin:0;background:#f7f8f3;color:#203d33;font:16px/1.85 system-ui,sans-serif;overflow-wrap:anywhere}
 main,nav{max-width:760px;margin:auto;padding:22px}header{background:#073f32;color:white}header a{color:white}a{color:#065942;text-underline-offset:4px}h1,h2{font-family:serif;line-height:1.45}h1{font-size:clamp(1.6rem,4vw,2.3rem)}h2{font-size:1.3rem;margin:.35em 0}small{font-weight:bold;color:#795607}
 section,aside{background:white;margin:18px 0;border:1px solid #d4e3d8;padding:clamp(16px,4vw,28px);border-radius:14px}dl{display:grid;grid-template-columns:3em 1fr;background:#eff5ef;padding:14px;gap:8px}dt{font-weight:bold}dd{margin:0}aside a{display:block;padding:8px 0}
-</style></head><body><header><nav><a href="/">全国ランキング</a>　/　${p.entries.length?'<a href="/yokohama/">横浜の店舗</a>':'<a href="/guide/">選び方ガイド</a>'}</nav></header>
+</style><link rel="stylesheet" href="/phone.css"></head><body><header><nav><a href="/">全国ランキング</a>　/　${p.entries.length?'<a href="/yokohama/">横浜の店舗</a>':'<a href="/guide/">選び方ガイド</a>'}</nav></header>
 <main><small>タイ古式マッサージ　／　${p.label}</small><h1>${p.title}</h1><p>${p.intro}</p>
 <p>料金例・案内は2026年12月29日確認。最新の料金や最終受付は各店にご確認ください。</p>
 ${cards}${p.text.map(([h,t])=>'<section><h2>'+h+'</h2><p>'+t+'</p></section>').join('')}

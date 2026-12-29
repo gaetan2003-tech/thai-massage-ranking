@@ -1,3 +1,12 @@
+function shopPhone(shop,lang='ja'){
+ const value=String(shop.phone??'').normalize('NFKC').trim();
+ if(!/^0[0-9]+(?:-[0-9]+){0,2}$/.test(value))return '';
+ const n=value.replaceAll('-','');
+ if(!/^(?:0[5789]0[0-9]{8}|(?!0[5789]0)0[1-9][0-9]{8})$/.test(n))return '';
+ const label={ja:'電話する',en:'Call','zh-Hant':'撥打電話','zh-Hans':'拨打电话',ko:'전화하기',th:'โทรเลย'}[lang]||'電話する';
+ const name=String(shop.name||'').replaceAll('&','&amp;').replaceAll('"','&quot;').replaceAll('<','&lt;').replaceAll('>','&gt;');
+ return ' <a class="shop-call" href="tel:+81'+n.slice(1)+'" aria-label="'+label+' '+name+' '+value+'"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.24c1.12.37 2.33.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.26.2 2.47.57 3.6a1 1 0 0 1-.25 1z"/></svg>'+label+' <bdi>'+value+'</bdi></a>';
+}
 // Keep editorial/booking links distinct from verified salon websites.
 function shopLink(shop,lang='ja'){
  const labels={
@@ -20,6 +29,7 @@ function shopLink(shop,lang='ja'){
  const url=allowed?official:info;
  const type=allowed?0:!info?3:info.hostname==='beauty.hotpepper.jp'?1:info.hostname.endsWith('reserveinjp.com')?4:2;
  const href=(url?.href||map).replaceAll('&','&amp;').replaceAll('"','&quot;').replaceAll('<','&lt;');
- return `<a class="official shop-destination" data-kind="${type}" href="${href}" rel="noopener noreferrer" target="_blank">${labels[type]}</a>`;
+ return `<a class="official shop-destination" data-kind="${type}" href="${href}" rel="noopener noreferrer" target="_blank">${labels[type]}</a>`+shopPhone(shop,lang);
 }
+shopLink.phone=shopPhone;
 if(typeof module!=='undefined')module.exports=shopLink;

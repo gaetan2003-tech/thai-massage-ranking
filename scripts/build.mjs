@@ -3378,9 +3378,8 @@ ${comparisonGuides(root,shops,esc,SITE)}
 for(const slug of [...Object.keys(cities),'en','en/yokohama']){
   const file=join(root,slug,'index.html');
   const page=readFileSync(file,'utf8');
-  if(page.includes('class="shop-social"')){
-    writeFileSync(file,page.replace('</head>', '<link rel="stylesheet" href="/social.css"><script defer src="/social.js"></script></head>'));
-  }
+  const assets='<link rel="stylesheet" href="/phone.css">'+(page.includes('class="shop-social"')?'<link rel="stylesheet" href="/social.css"><script defer src="/social.js"></script>':'');
+  writeFileSync(file,page.replace('</head>',assets+'</head>'));
 }
 buildAreas(root,cities,sitemap,esc);
 buildBanners(root,cities,esc);

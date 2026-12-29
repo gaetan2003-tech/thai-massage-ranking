@@ -1,0 +1,11 @@
+body a.shop-call,body .meta a.shop-call {
+  box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;
+  flex-wrap:wrap;gap:2px 7px;min-height:44px;max-width:100%;margin:5px 0;
+  background:#fff5dc;color:#603900;border:1px solid #bc8228;border-radius:10px;
+  padding:9px 13px;font:700 14px/1.45 system-ui,sans-serif;
+  text-decoration:none;vertical-align:middle;
+}
+body a.shop-call bdi {white-space:nowrap;font-variant-numeric:tabular-nums}
+body a.shop-call:hover,body .meta a.shop-call:hover {background:#ffe6a6}
+body a.shop-call:focus-visible {outline:3px solid #3574bb;outline-offset:3px}
+@media(max-width:600px){body a.shop-call,body .meta a.shop-call{width:100%}}
