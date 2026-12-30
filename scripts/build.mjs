@@ -25,7 +25,7 @@ const yokohama = shops
 .filter((s) => /^(神奈川県)?横浜市/.test(s.address || ""))
 .sort((a, b) => (a.rank ?? 999) - (b.rank ?? 999));
 const tokyo = shops
-.filter((s) => (s.area ?? "").startsWith("東京"))
+.filter((s) => (s.area ?? "").startsWith("東京") && !/^(東京都)?町田市/.test(s.address || ""))
 .sort((a, b) => (a.rank ?? 999) - (b.rank ?? 999));
 const osaka = shops
 .filter((s) => (s.area ?? "").startsWith("大阪"))
@@ -524,6 +524,7 @@ ${sideDecorCss}${likeBtnCss}
 <div class="wrap">
 <nav class="crumbs" aria-label="パンくずリスト"><a href="/">全国タイマッサージおすすめランキング</a> ＞ 東京</nav>
 <h1>東京のタイマッサージおすすめランキング</h1>
+<p>多摩地域で探す方は<a href="/machida/">町田駅周辺のタイ古式マッサージ比較</a>へ。JRと小田急線の出口別に探せます。</p>
 <p>浅草・銀座・六本木・赤坂・渋谷・恵比寿・新橋・蒲田で本格タイ古式マッサージを受けられる人気店を、Google口コミの評価と件数で比較しました。口コミ3,000件超の満点評価店から、仕事帰りに寄りやすい駅近の店まで${tokyo.length}店を紹介します。</p>
 <p class="updated">最終更新：${y}年${Number(m)}月${Number(today.split("-")[2])}日（評価・口コミ件数は2026年12月10日時点の調査）</p>
 </div>
@@ -2796,6 +2797,8 @@ ${path==='en/yokohama'?`<link rel="stylesheet" href="/coupons.css"><script defer
 for(const [slug,city,intro,tips] of [
  ["naha","那覇","ゆいレールの駅から歩いて行ける店と、車で向かいやすい天久の店舗を比較。夜の予約は、最終受付と希望コースの長さを合わせて確認しましょう。",
  [["旭橋駅からは住所も確認","ガネーシャの2店舗はどちらも駅から徒歩約7分。久米の那覇店は1階、西の那覇2号店は2階です。予約先と地図の住所を照らし合わせましょう。"],["国際通り周辺か、新都心か","県庁前駅からは久茂地のアジエスタへ徒歩3分。新都心ではおもろまち駅から歩けるラクサーと、天久で駐車場を備えるアロエが候補です。"]]],
+ ["machida","町田","町田駅周辺のタイ古式マッサージを、JR横浜線・小田急線からの行き方、60分の料金、夜の受付時間で比較。原町田と中町の店舗を紹介します。",
+ [["小田急線の北口とJRの北口に注意","中町のみんなのタイ古式は小田急線北口から徒歩6分。原町田のラダスパはJR北口または小田急線東口から徒歩5分です。同じ北口でも路線によって場所が違うので、待ち合わせは路線名まで決めておくと安心です。"],["21時以降の予約は何時まで？","ラダスパは21時が最終受付。ASIESTAは電話受付が22時までで、23時に閉店します。タイポーウェートの翌2時は施術終了時刻です。着替えの時間も見込んで、希望するコースが何時に終わるか確認しましょう。"]]],
  ["kanazawa","金沢","金沢駅周辺、西金沢駅方面、金沢東インター周辺の店舗を比較。施術時間にヘッドスパや足湯が含まれる場合もあるので、内訳を確認して選べます。",
  [["金沢駅と西金沢駅を区別","駅から歩いて向かうなら金沢駅から徒歩7分の花乃。サンティとモンシェリーの案内にある約5分は、西金沢駅から車で移動した場合の目安です。"],["車での移動と営業時間","金沢東インター近くの乃はす金澤は朝9時から。福久東の蓮は平日と日祝で閉店時間が異なり、神田のモンシェリーは16時閉店です。"]]],
  ["kawasaki","川崎","川崎駅の東口・西口から行けるタイ古式マッサージを比較。駅の出口と最終受付を先に確認すると、移動や帰りの予定を立てやすくなります。",
@@ -2803,13 +2806,13 @@ for(const [slug,city,intro,tips] of [
  ["chiba","千葉市","千葉中央・稲毛・幕張本郷でタイ古式マッサージを探す方へ。駅近の店舗や朝から予約できる店を、利用条件の違いも含めて比較します。",
  [["千葉中央駅の近く","チバソムは朝9時から。シスターは60分と90分の両方を掲載しています。再来限定と通常メニューを区別して選びましょう。"],["稲毛と幕張本郷","稲毛東と園生町では最寄りの交通機関が異なります。幕張本郷の予約なら、海浜幕張との駅名の違いにもご注意ください。"]]]
 ]){
- const cityPattern={kawasaki:/^(神奈川県)?川崎市/,chiba:/^(千葉県)?千葉市/,naha:/^(沖縄県)?那覇市/,kanazawa:/^(石川県)?金沢市/};
+ const cityPattern={machida:/^(東京都)?町田市/,kawasaki:/^(神奈川県)?川崎市/,chiba:/^(千葉県)?千葉市/,naha:/^(沖縄県)?那覇市/,kanazawa:/^(石川県)?金沢市/};
  const list=shops.filter(s=>cityPattern[slug].test(s.address)).sort((a,b)=>a.rank-b.rank);
  cities[slug]=[city,list];
  guide(slug,"ja",`${city}のタイ古式マッサージおすすめ${list.length}店｜料金・アクセス比較`,intro,
  `<section><h2>${city}で通いやすい店を選ぶ</h2>${tips.map(([t,p])=>`<h3>${t}</h3><p>${p}</p>`).join("")}</section>
  <h2>料金と営業時間の早見表</h2><nav class="routes">${list.map((s,i)=>`<a href="#shop-${i+1}"><b>${i+1}　${esc(s.name)}</b><small>${esc(s.price||"料金要確認")}</small><small>${esc(s.hours||"営業時間要確認")}</small></a>`).join("")}</nav>
- <h2>${city}のタイマッサージランキング</h2><p>全国順位から市内の店舗を抽出しています。ホットペッパービューティーの評価と件数は2026年12月${["naha","kanazawa"].includes(slug)?"28":"25"}日調査。最新料金と予約条件は各店舗のリンク先でご確認ください。</p>
+ <h2>${city}のタイマッサージランキング</h2><p>全国順位から市内の店舗を抽出しています。ホットペッパービューティーの評価と件数は2026年12月${slug==="machida"?"30":["naha","kanazawa"].includes(slug)?"28":"25"}日調査。最新料金と予約条件は各店舗のリンク先でご確認ください。</p>
  ${list.map(shopCard).join("")}
  <p><a href="/about/">選定基準</a> ・ <a href="/guide/60-or-90/">コースの選び方</a> ・ <a href="/yokohama/">横浜</a> ・ <a href="/tokyo/">東京</a> ・ <a href="/${slug==="chiba"?"kawasaki":"chiba"}/">${slug==="chiba"?"川崎":"千葉市"}</a></p>`);
 }
@@ -3370,6 +3373,7 @@ const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
 <url><loc>${SITE}/en/yokohama/</loc></url>
 <url><loc>${SITE}/guide/60-or-90/</loc></url>
 <url><loc>${SITE}/naha/</loc></url>
+<url><loc>${SITE}/machida/</loc></url>
 <url><loc>${SITE}/kanazawa/</loc></url>
 ${generate({root,SITE,esc,enTop,yokohama,locations})}
 ${comparisonGuides(root,shops,esc,SITE)}
@@ -3383,7 +3387,7 @@ for(const slug of [...Object.keys(cities),'en','en/yokohama']){
   const assets='<link rel="stylesheet" href="/phone.css">'+(page.includes('class="shop-social"')?'<link rel="stylesheet" href="/social.css"><script defer src="/social.js"></script>':'');
   writeFileSync(file,page.replace('</head>',assets+'</head>'));
 }
-buildAreas(root,cities,sitemap,esc);
+buildAreas(root,cities,sitemap,esc,shops.length);
 buildBanners(root,cities,esc);
 writeFileSync(join(root, "sitemap.xml"), sitemap);
 

@@ -11,7 +11,7 @@ const regions = [
 ];
 
 // Use the same ordered shop arrays as the city pages, including newly added guides.
-export function buildAreas(root, cities, sitemap, esc) {
+export function buildAreas(root, cities, sitemap, esc, shopCount) {
   const groups = regions.map(()=>[]);
   for(const [slug,[name,list]] of Object.entries(cities)){
     if(!list.length) continue;
@@ -44,5 +44,8 @@ ${rows.join('\n')}
   const html=readFileSync(path,'utf8');
   const pattern=/<!-- areas:start -->[\s\S]*?<!-- areas:end -->/;
   if(!pattern.test(html)) throw Error('Missing area navigation');
-  writeFileSync(path,html.replace(pattern,()=>section));
+  writeFileSync(path,html.replace(pattern,()=>section)
+    .replace(/人気店TOP\d+/g,'人気店TOP'+shopCount)
+    .replace(/<b id="statShops">\d+店/,'<b id="statShops">'+shopCount+'店')
+    .replace(/<b>\d+エリア<\/b><span>対象エリア/,'<b>'+total+'エリア</b><span>対象エリア'));
 }
