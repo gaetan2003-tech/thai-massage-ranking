@@ -1,3 +1,4 @@
+import {localGuides} from './local-guides.mjs';
 import {comparisonGuides} from './comparison-guides.mjs';
 import shopLink from '../shop-link.js';
 import shopSocial from '../social.js';
@@ -1594,7 +1595,7 @@ ${sendai.map(shopCard).join("\n")}
 <h3>エリアで選ぶ：仙台駅前・一番町</h3>
 <p>仙台駅前は出張や乗り換えのついで、一番町・錦町は買い物の前後に寄りやすいエリアです。宮城野幸町は地元で通いやすい完全個室店があります。</p>
 <h3>営業時間で選ぶ：23時まで開いているお店も</h3>
-<p>仙台には23時まで営業する駅前・一番町の店があり、仕事帰りや飲み会の後でも利用できます。遅い時間に行きたい方は、営業時間の欄をチェックしてから予約するのがおすすめです。</p>
+<p>一番町店の公式案内は23時まで。仙台駅前店は公式と予約サイトで閉店時刻が異なるため、夜の予約は店舗に直接ご確認ください。遅い時間に行きたい方は、営業時間の欄をチェックしてから予約するのがおすすめです。</p>
 <h3>口コミ評価と件数をあわせて見る</h3>
 <p>評価が高いだけでなく、口コミの件数が多いお店ほど安定した満足度が期待できます。このページでは評価と件数を両方明記しているので、バランスを見て選んでください。</p>
 </section>
@@ -3372,6 +3373,7 @@ const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
 <url><loc>${SITE}/kanazawa/</loc></url>
 ${generate({root,SITE,esc,enTop,yokohama,locations})}
 ${comparisonGuides(root,shops,esc,SITE)}
+${localGuides(root,shops,esc,SITE)}
 </urlset>
 `;
 // Only load social assets on generated pages containing social links.
