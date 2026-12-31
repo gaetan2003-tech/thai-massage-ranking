@@ -1200,7 +1200,7 @@
       "hpUrl": "https://beauty.hotpepper.jp/kr/slnH000748173/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%83%8F%E3%83%AB%E3%83%88%20%E5%A4%A9%E6%96%87%E9%A4%A8%E5%BA%97%28HARUTO%29%20%E9%B9%BF%E5%85%90%E5%B3%B6%E3%83%BB%E5%A4%A9%E6%96%87%E9%A4%A8",
       "officialUrl": "https://www.haruto-10.com/shoplist/tenmonkan/",
-      "rank": 41
+      "rank": 42
     },
     {
       "name": "アジエスタ 名古屋錦二丁目店",
@@ -1208,8 +1208,8 @@
       "en": "ASIESTA Nagoya Nishiki 2-chome",
       "region": "chubu",
       "area": "愛知・名古屋 錦・丸の内",
-      "rating": 4.7,
-      "reviews": 271,
+      "rating": 4.73,
+      "reviews": 266,
       "source": "ホットペッパービューティー口コミ",
       "point": "丸の内駅徒歩2分の完全個室店で、セラピストは全員女性・タイ王国政府認定ライセンス保有と公式サイトに記載。タイ古式マッサージのほかアロマリンパ、ヘッドスパ、足つぼも受けられます。",
       "address": "愛知県名古屋市中区錦2-4-8 宮崎錦ビル3A",
@@ -1220,9 +1220,9 @@
       "featured": false,
       "officialUrl": "https://asiesta.net/nagoya/",
       "youtubeUrl": "https://www.youtube.com/@OfficialASIESTA/",
-      "rank": 42,
-      "hpRating": 4.7,
-      "hpReviews": 271,
+      "rank": 41,
+      "hpRating": 4.73,
+      "hpReviews": 266,
       "hpUrl": "https://beauty.hotpepper.jp/kr/slnH000675312/review/",
       "googleRating": 4.9,
       "googleReviews": 963
@@ -1303,22 +1303,22 @@
     {
       "phone": "052-291-4749",
       "en": "シーエム タイマッサージ アンド スパ",
-      "price": "",
+      "price": "タイ古式90分 9,900円／120分 13,200円",
       "name": "CM Thai massage & Spa",
-      "rank": 47,
+      "rank": 49,
       "area": "愛知・名古屋 栄",
       "placeLabel": "",
       "featured": false,
       "url": "https://beauty.hotpepper.jp/kr/slnH000607880/review/",
-      "hours": "",
-      "point": "栄駅13番出口から徒歩4分。ホットペッパーの口コミ170件で平均4.99とほぼ満点。",
+      "hours": "13:00〜23:00（21:00開始まで・月曜休み）",
+      "point": "栄駅13番出口から徒歩4分。半個室3室で、タイ古式単独とアロマオイルを組み合わせたコースがあります。",
       "region": "chubu",
       "address": "愛知県名古屋市中区栄4-15-23 ライオンズマンション久屋公園218号室",
       "source": "ホットペッパービューティー口コミ",
-      "reviews": 170,
-      "rating": 4.99,
-      "hpRating": 5.0,
-      "hpReviews": 163,
+      "reviews": 159,
+      "rating": 5,
+      "hpRating": 5,
+      "hpReviews": 159,
       "hpUrl": "https://beauty.hotpepper.jp/kr/slnH000607880/review/",
       "googleRating": 4.7,
       "googleReviews": 13
@@ -1329,17 +1329,17 @@
       "en": "Temomi Shokunin Nishiki Sakae",
       "region": "chubu",
       "area": "愛知・名古屋 錦・栄",
-      "rating": 4.57,
-      "reviews": 271,
+      "rating": 4.58,
+      "reviews": 267,
       "source": "ホットペッパービューティー口コミ",
-      "point": "栄・錦三丁目で365日24時間営業。タイ古式のほか、もみほぐし・ヘッドスパ・足つぼも受けられ、ペアルームも完備。ホットペッパービューティー評価4.57・口コミ271件。",
+      "point": "栄駅1番出口から徒歩5分。ペアルームを希望する場合は予約時に空きを確認してください。23時〜翌6時は18歳未満の利用不可。",
       "address": "愛知県名古屋市中区錦3-20-17 メイプル錦ビル7階",
       "hours": "24時間営業（年中無休）",
       "price": "タイ古式80分 8,660円〜",
       "url": "https://beauty.hotpepper.jp/kr/slnH000551855/",
       "featured": false,
-      "hpRating": 4.57,
-      "hpReviews": 271,
+      "hpRating": 4.58,
+      "hpReviews": 267,
       "hpUrl": "https://beauty.hotpepper.jp/kr/slnH000551855/",
       "googleNote": "集計確認中",
       "placeLabel": "",
@@ -1348,7 +1348,7 @@
       "instagramUrl": "https://www.instagram.com/temomisyokunin/",
       "youtubeUrl": "https://youtube.com/channel/UCV_UHN4bUFeKQUE1cU-mlgQ",
       "lineUrl": "https://page.line.me/978bzwkq",
-      "rank": 48
+      "rank": 47
     },
     {
       "name": "アジアンリラクゼーション ヴィラ 大宮店",
@@ -1375,7 +1375,7 @@
       "facebookUrl": "https://www.facebook.com/villa.relaxation",
       "instagramUrl": "https://www.instagram.com/villa_the_office/",
       "youtubeUrl": "https://www.youtube.com/@villa-office-yt",
-      "rank": 49
+      "rank": 48
     },
     {
       "name": "タイ古式アンドもみほぐし 上土店",
@@ -1933,22 +1933,22 @@
       "en": "Ganesha Nagoya Kamimaezu",
       "region": "chubu",
       "area": "愛知・名古屋 上前津",
-      "rating": 5.0,
-      "reviews": 94,
+      "rating": 5,
+      "reviews": 93,
       "source": "ホットペッパービューティー口コミ",
-      "point": "上前津駅徒歩2分の完全個室。タイ政府認定セラピストによるタイ古式・タイオイルが受けられ、ホットペッパービューティーは評価5.00・口コミ94件。",
+      "point": "上前津駅徒歩2分の完全個室。タイ古式とタイオイルのメニューがあります。",
       "address": "愛知県名古屋市中区上前津1-14-11 サンコート上前津902",
       "hours": "10:00〜24:00",
       "price": "タイ古式60分 7,000円〜／90分 10,000円〜",
       "url": "https://beauty.hotpepper.jp/kr/slnH000642261/",
       "featured": false,
-      "hpRating": 5.0,
-      "hpReviews": 94,
+      "hpRating": 5,
+      "hpReviews": 93,
       "hpUrl": "https://beauty.hotpepper.jp/kr/slnH000642261/",
       "googleNote": "集計確認中",
       "placeLabel": "",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%AC%E3%83%8D%E3%83%BC%E3%82%B7%E3%83%A3%20%E5%90%8D%E5%8F%A4%E5%B1%8B%E4%B8%8A%E5%89%8D%E6%B4%A5%20%E6%84%9B%E7%9F%A5%E3%83%BB%E5%90%8D%E5%8F%A4%E5%B1%8B%20%E4%B8%8A%E5%89%8D%E6%B4%A5",
-      "rank": 72
+      "rank": 74
     },
     {
       "name": "ラダシア 浦和店(LADASIA)",
@@ -1973,7 +1973,7 @@
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%83%A9%E3%83%80%E3%82%B7%E3%82%A2%20%E6%B5%A6%E5%92%8C%E5%BA%97%28LADASIA%29%20%E5%9F%BC%E7%8E%89%E3%83%BB%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%20%E6%B5%A6%E5%92%8C",
       "officialUrl": "https://ladasia.com/salon/urawa/",
       "youtubeUrl": "https://www.youtube.com/@ladasialsia",
-      "rank": 73
+      "rank": 72
     },
     {
       "name": "乃はす金澤",
@@ -1999,7 +1999,7 @@
       "officialUrl": "https://www.salon.hasutore.com/",
       "instagramUrl": "https://www.instagram.com/nohasusalon/",
       "lineUrl": "https://page.line.me/374xxnrj",
-      "rank": 74
+      "rank": 73
     },
     {
       "name": "ラクサー おもろまち",
@@ -2347,17 +2347,17 @@
       "en": "Utatane Thai Massage Nagoya",
       "region": "chubu",
       "area": "愛知・名古屋 名駅",
-      "rating": 4.71,
-      "reviews": 80,
+      "rating": 4.78,
+      "reviews": 82,
       "source": "ホットペッパービューティー口コミ",
-      "point": "名古屋駅近くの半個室サロンで16周年を迎える老舗。本場タイで修業したスタッフによるタイ古式が受けられ、ホットペッパービューティー評価4.71・口コミ80件。",
+      "point": "名古屋駅から徒歩5分。名駅前東海ビル3階の半個室サロンで、支払いは現金のみ。",
       "address": "愛知県名古屋市中村区名駅4-16-24 名駅前東海ビル3F",
       "hours": "10:30〜24:00（最終受付22:30）",
       "price": "タイ古式60分 5,500円〜／90分 7,700円〜",
       "url": "https://beauty.hotpepper.jp/kr/slnH000215728/",
       "featured": false,
-      "hpRating": 4.71,
-      "hpReviews": 80,
+      "hpRating": 4.78,
+      "hpReviews": 82,
       "hpUrl": "https://beauty.hotpepper.jp/kr/slnH000215728/",
       "googleNote": "集計確認中",
       "placeLabel": "",
@@ -2434,7 +2434,7 @@
       "hpReviews": 65,
       "hpUrl": "https://beauty.hotpepper.jp/kr/slnH000687641/",
       "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E3%83%97%E3%82%A2%E3%83%88%E3%83%AD%28Puatoro%29%20%E5%B2%A1%E5%B1%B1%E3%83%BB%E8%8A%B1%E5%B0%BB%EF%BC%88%E5%8C%97%E5%8C%BA%EF%BC%89",
-      "rank": 92
+      "rank": 93
     },
     {
       "name": "アジアンリラクゼーション ヴィラ 名古屋黒川店",
@@ -2442,17 +2442,17 @@
       "en": "asian relaxation villa Nagoya Kurokawa",
       "region": "chubu",
       "area": "愛知・名古屋 黒川",
-      "rating": 4.77,
-      "reviews": 68,
+      "rating": 4.78,
+      "reviews": 71,
       "source": "ホットペッパービューティー口コミ",
-      "point": "黒川エリアの全室完全個室サロン。タイ古式・バリ式リンパ・もみほぐし・ヘッドスパまでメニューが豊富で、ホットペッパービューティー評価4.77・口コミ68件。",
+      "point": "黒川駅から徒歩4分。店舗裏の橋本駐車場に専用区画6台分があり、個室も利用できます。",
       "address": "愛知県名古屋市北区黒川本通1-22",
       "hours": "平日11:00〜21:00／土日祝10:00〜20:00",
-      "price": "タイ古式60分 5,310円〜",
+      "price": "タイ古式60分 女性4,960円・男性5,310円／90分 女性7,440円・男性7,960円",
       "url": "https://beauty.hotpepper.jp/kr/slnH000522905/",
       "featured": false,
-      "hpRating": 4.77,
-      "hpReviews": 68,
+      "hpRating": 4.78,
+      "hpReviews": 71,
       "hpUrl": "https://beauty.hotpepper.jp/kr/slnH000522905/",
       "googleNote": "集計確認中",
       "placeLabel": "",
@@ -2461,7 +2461,7 @@
       "facebookUrl": "https://www.facebook.com/villa.relaxation",
       "instagramUrl": "https://www.instagram.com/villa_the_office/",
       "youtubeUrl": "https://www.youtube.com/@villa-office-yt",
-      "rank": 93
+      "rank": 92
     },
     {
       "name": "アロマスパ 花乃",
@@ -3153,7 +3153,7 @@
     {
       "city": "名古屋",
       "shop": "CM Thai massage & Spa",
-      "note": "口コミ平均4.99（170件）。栄・久屋大通公園のすぐそば。"
+      "note": "栄駅13番出口から徒歩4分。タイ古式90分と120分の料金を掲載。"
     },
     {
       "city": "京都",
