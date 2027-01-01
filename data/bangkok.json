@@ -1,0 +1,77 @@
+{
+  "shops": [
+    {
+      "name": "Kura Thai Massage",
+      "area": "プロンポン",
+      "station": "BTS プロンポン駅",
+      "address": "1/14 Soi Sukhumvit 39, Watthana, Bangkok",
+      "hours": "10:00〜22:00",
+      "phone": "+66 93 631 2244",
+      "min60": "350",
+      "min90": "500",
+      "min120": "650",
+      "note": "スクンビット通りのソイ39にあります。公式サイトの「Thai massage」を選ぶと、LINEから予約できます。",
+      "officialUrl": "https://www.kurathaimassage.com/en",
+      "lineUrl": "https://lin.ee/HOF7kTI",
+      "checked": "2027-01-01"
+    },
+    {
+      "name": "Proud Thai Massage（Charoen Krung 42/1）",
+      "area": "バーンラック",
+      "station": "BTS サパーンタクシン駅",
+      "address": "1450/2 Charoen Krung Road, Bang Rak, Bangkok",
+      "hours": "09:30〜24:00",
+      "phone": "+66 2 630 9713",
+      "min60": "350",
+      "min90": "550",
+      "min120": "700",
+      "note": "川沿いのホテルから向かうなら、住所の1450/2が目印です。公式ページには別店舗の電話番号もあるので、予約時に「Charoen Krung 42/1」と伝えましょう。",
+      "officialUrl": "https://proudmassage.com/treatments/thai-massage/",
+      "instagramUrl": "https://www.instagram.com/proudthaimassage/",
+      "checked": "2027-01-01"
+    },
+    {
+      "name": "Lek Massage Silom",
+      "area": "シーロム",
+      "station": "BTS サラデーン駅・MRT シーロム駅",
+      "address": "30 Soi Silom 2/1, Bang Rak, Bangkok",
+      "hours": "09:30〜23:30",
+      "phone": "+66 91 739 5549",
+      "min60": "550〜",
+      "min90": "",
+      "min120": "",
+      "note": "シーロム・コンプレックスの向かい、ソイ2/1にあります。予約なしでも受け付けていますが、開始時間を決めたい場合は支店ページから事前予約できます。",
+      "officialUrl": "https://lekmassagebangkok.com/branches/lek-massage-silom.html",
+      "checked": "2027-01-01"
+    },
+    {
+      "name": "Let's Relax Spa Silom Edge",
+      "area": "シーロム",
+      "station": "BTS サラデーン駅5番出口・MRT シーロム駅2番出口",
+      "address": "Silom Edge 3F, Unit 3U001, 2 Si Lom Road, Bang Rak, Bangkok",
+      "hours": "11:00〜24:00",
+      "phone": "+66 2 115 1249",
+      "min60": "",
+      "min90": "",
+      "min120": "1,300",
+      "note": "商業施設シーロム・エッジの3階です。通常のタイ古式は「Thai Massage」。施術者2人が担当する「Four-Hands Thai Massage」とは料金が異なります。",
+      "officialUrl": "https://letsrelaxspa.com/branches/bangkok-silom-edge/",
+      "checked": "2027-01-01"
+    },
+    {
+      "name": "Health Land Asoke",
+      "area": "アソーク",
+      "station": "BTS アソーク駅1番出口・MRT スクンビット駅3番出口",
+      "address": "55/5 Sukhumvit 21 Road, Watthana, Bangkok",
+      "hours": "09:00〜23:00",
+      "phone": "+66 2 261 1110",
+      "min60": "",
+      "min90": "",
+      "min120": "700",
+      "note": "BTSアソーク駅から徒歩約5分。公式共通メニューの「Traditional Thai Massage」の料金です。夜や週末は店舗が事前予約を勧めています。",
+      "officialUrl": "https://www.healthlandspa.com/en/location/bangkok/asoke",
+      "priceUrl": "https://www.healthlandspa.com/en/spa-%26-massage/treatments",
+      "checked": "2027-01-01"
+    }
+  ]
+}

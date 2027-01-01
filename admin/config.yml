@@ -97,3 +97,27 @@ collections:
               - { name: "city", label: "都市名", widget: "string" }
               - { name: "shop", label: "イチオシ店名", widget: "string" }
               - { name: "note", label: "ひとこと", widget: "text" }
+      - name: "bangkok_data"
+        label: "タイ現地・バンコク（バーツ）"
+        file: "data/bangkok.json"
+        fields:
+          - name: "shops"
+            label: "バンコクの店舗"
+            widget: "list"
+            summary: "{{fields.area}}｜{{fields.name}}"
+            fields:
+              - { name: "name", label: "店舗名・支店", widget: "string" }
+              - { name: "area", label: "エリア", widget: "string" }
+              - { name: "station", label: "最寄駅・出口", widget: "string" }
+              - { name: "address", label: "英語住所", widget: "string" }
+              - { name: "hours", label: "営業時間（現地時間）", widget: "string" }
+              - { name: "phone", label: "電話番号（+66から）", widget: "string" }
+              - { name: "min60", label: "60分（バーツ）", widget: "string", required: false }
+              - { name: "min90", label: "90分（バーツ）", widget: "string", required: false }
+              - { name: "min120", label: "120分（バーツ）", widget: "string", required: false }
+              - { name: "note", label: "アクセス・予約の注意点", widget: "text" }
+              - { name: "officialUrl", label: "公式サイト", widget: "string" }
+              - { name: "lineUrl", label: "公式LINE", widget: "string", required: false }
+              - { name: "instagramUrl", label: "公式Instagram", widget: "string", required: false }
+              - { name: "priceUrl", label: "公式料金表", widget: "string", required: false }
+              - { name: "checked", label: "確認日（YYYY-MM-DD）", widget: "string" }

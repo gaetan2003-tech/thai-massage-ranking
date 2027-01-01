@@ -1,3 +1,4 @@
+import {bangkok} from './bangkok.mjs';
 import {localGuides} from './local-guides.mjs';
 import {comparisonGuides} from './comparison-guides.mjs';
 import shopLink from '../shop-link.js';
@@ -3378,6 +3379,7 @@ const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
 ${generate({root,SITE,esc,enTop,yokohama,locations})}
 ${comparisonGuides(root,shops,esc,SITE)}
 ${localGuides(root,shops,esc,SITE)}
+${bangkok(root,guide,esc,SITE)}
 </urlset>
 `;
 // Only load social assets on generated pages containing social links.
