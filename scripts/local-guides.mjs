@@ -4,6 +4,163 @@ import shopLink from '../shop-link.js';
 
 const guides=[
   {
+    "city": "saitama",
+    "label": "さいたま",
+    "key": "villa-omiya",
+    "short": "ヴィラ大宮店の駐車場と受付時間",
+    "title": "ヴィラ大宮店のタイ古式｜駐車場4台の場所と45・60・90分の料金",
+    "intro": "大宮駅西口から徒歩で行く場合と車で行く場合の目印、男女別のタイ古式単独料金、20時以降に予約する際の注意点をまとめました。",
+    "head": [
+      "タイ古式",
+      "女性料金",
+      "男性料金"
+    ],
+    "rows": [
+      [
+        "45分",
+        "3,900円",
+        "4,300円"
+      ],
+      [
+        "60分",
+        "5,300円",
+        "5,700円"
+      ],
+      [
+        "90分",
+        "7,800円",
+        "8,500円"
+      ]
+    ],
+    "notes": [
+      [
+        "駐車場は店舗前と少し離れた場所に各2台",
+        "大成町にある店舗の前に2台、徒歩約1分の場所にさらに2台分あります。店舗前が埋まっていたら、もう一方の区画の位置と空き状況を店舗に確認してください。"
+      ],
+      [
+        "徒歩なら大宮駅西口から約15分",
+        "西口のアルシェとマルイの間から大栄橋西の交差点方面へ向かいます。鉄道博物館駅からは徒歩約13分です。大宮駅東口にある別のサロンと混同しないよう、地図では大成町2丁目の住所を確認しましょう。"
+      ],
+      [
+        "20時15分の枠を60分コースに使える？",
+        "20時15分は45分コースの最終受付です。60分なら20時、90分なら19時30分に始めても、施術だけで閉店の21時になります。これは計算上の目安です。希望する施術を選んでから予約画面の開始時刻を確認してください。"
+      ]
+    ],
+    "shops": [
+      [
+        "アジアンリラクゼーション ヴィラ 大宮店",
+        "予約サイトは12月30日〜1月3日を年末年始休業と案内しています。表の金額にはリンパなどのセットメニューを含めていません。"
+      ]
+    ],
+    "date": "2027年1月1日"
+  },
+  {
+    "city": "saitama",
+    "label": "さいたま",
+    "key": "arun-urawa",
+    "short": "アルン浦和の東口・西口を見分ける",
+    "title": "アルン浦和は東口と西口のどちら？予約先の住所・部屋・日祝の営業時間",
+    "intro": "浦和駅近くにあるアルン2店は、同じ70分コースでも駅からの道順と日曜・祝日の閉店時刻が異なります。予約メールにある住所と建物を照合できます。",
+    "head": [
+      "確認する点",
+      "西口のアルン",
+      "アルン浦和東口"
+    ],
+    "rows": [
+      [
+        "住所の目印",
+        "仲町・西山ビル3階",
+        "東仲町・503号室"
+      ],
+      [
+        "駅から",
+        "西口徒歩7分",
+        "東口徒歩2分"
+      ],
+      [
+        "日曜・祝日",
+        "11時〜19時40分",
+        "11時〜20時"
+      ]
+    ],
+    "notes": [
+      [
+        "改札を出る前に町名を確認",
+        "「仲町」なら西口から裏門通り沿いへ。「東仲町」なら中央改札から東口に出て、ロータリーを左へ進みます。予約変更の連絡も予約した支店へ。下の店舗ごとの電話ボタンで番号を確認できます。"
+      ],
+      [
+        "同じ70分でも、退出時刻には余裕を",
+        "どちらも通常6,000円の70分コースに足浴10分が含まれています。18時30分開始ならコース終了は19時40分。日祝の西口ではちょうど閉店時刻になるので、着替えや精算まで含めた退店予定を予約前に聞いておきましょう。"
+      ],
+      [
+        "部屋の希望があるとき",
+        "西口の設備欄は半個室4室、東口には個室ありの記載があります。壁や扉で仕切られた部屋を希望する場合は、希望時間にその部屋を使えるか確認してください。"
+      ]
+    ],
+    "shops": [
+      [
+        "タイ古式マッサージ アルン",
+        "西口側。平日と土曜は東口側より1時間40分遅い21時40分までの営業です。"
+      ],
+      [
+        "アルン 浦和東口(Arun)",
+        "東口側。予約サイトには当日キャンセル料100％の案内があります。申し込み時に最新の条件をご確認ください。"
+      ]
+    ],
+    "date": "2027年1月1日"
+  },
+  {
+    "city": "guide",
+    "label": "ガイド",
+    "key": "pair-booking",
+    "short": "2人で予約するときの確認方法",
+    "title": "タイ古式マッサージを2人で予約するには？同時施術・同室・合計料金の確認方法",
+    "intro": "ペアで受けたいときは、2人分の予約枠と部屋の条件を別々に確かめます。料金の読み方と、時間の違うコースを選んだときの待ち時間も例で紹介します。",
+    "head": [
+      "希望",
+      "確認すること",
+      "予約時の聞き方"
+    ],
+    "rows": [
+      [
+        "同時開始",
+        "担当者が2人いるか",
+        "同じ時刻に2人とも始められますか"
+      ],
+      [
+        "同じ部屋",
+        "ペアルームの空き",
+        "2人が同室になる予約ですか"
+      ],
+      [
+        "別々の施術",
+        "終了時刻の差",
+        "先に終わった人はどこで待てますか"
+      ]
+    ],
+    "notes": [
+      [
+        "「1名様」の金額は2人分に直す",
+        "名古屋の手もみ職人では、タイ古式80分のペアコースに1名8,110円と記載されています。2人なら16,220円です。予約サイトにはペア利用を電話で確認するよう案内があります。オンラインで1人分を確保しただけで2人分の予約が成立したとは判断できません。"
+      ],
+      [
+        "終了時刻を合わせたい場合",
+        "たとえば15時から60分と90分を同時に受けると、終了は16時と16時30分。待ち時間を減らしたいなら、短い方を15時30分開始にできるか相談しましょう。着替えや会計の時間は別に見込んでください。"
+      ],
+      [
+        "電話でそのまま使える確認例",
+        "「土曜日の15時に2人でタイ古式80分を希望しています。同時に同じ部屋で受けられますか。2人分の合計額と、当日1人だけ行けなくなった場合の料金を教えてください」。予約後は確認メールの人数、支店、開始時刻を2人で共有しておきましょう。"
+      ]
+    ],
+    "shops": [
+      [
+        "手もみ職人 錦・栄本店",
+        "上記のペア料金はこの店舗の掲載例です。下の料金目安は通常の利用時の参考です。"
+      ]
+    ],
+    "date": "2027年1月1日"
+  },
+  {
     "city": "nagoya",
     "label": "名古屋",
     "key": "sakae",
@@ -186,7 +343,7 @@ export function localGuides(root,shops,esc,site){
       if(!s)throw Error('掲載店の照合が必要です '+name);
       const hp=s.hpUrl?.match(/^https:\/\/beauty\.hotpepper\.jp\/kr\/slnH\d+\//)?.[0];
       return `<section><h2>${esc(name)}</h2><p>${note}</p><dl>${[['料金',s.price],['営業時間',s.hours],['所在地・対応地域',s.address]].map(([k,v])=>'<dt>'+k+'</dt><dd>'+esc(v||'要確認')+'</dd>').join('')}</dl>${shopLink(s)}
-      ${hp?'<p><a href="'+hp+'review/">ホットペッパービューティーの口コミを読む</a>'+(g.city==="nagoya"?' ・ <a href="'+hp+'coupon/">コースと料金</a> ・ <a href="'+hp+'map/">地図と営業時間</a>':"")+'</p>':''}</section>`;
+      ${hp?'<p><a href="'+hp+'review/">ホットペッパービューティーの口コミを読む</a>'+(["nagoya","saitama","guide"].includes(g.city)?' ・ <a href="'+hp+'coupon/">コースと料金</a> ・ <a href="'+hp+'map/">地図と営業時間</a>':"")+'</p>':''}</section>`;
     }).join('');
     const dir=join(root,g.city,g.key);
     mkdirSync(dir,{recursive:true});
@@ -200,16 +357,16 @@ h1,h2{font-family:serif;line-height:1.5}h1{font-size:clamp(1.55rem,4vw,2.3rem)}h
 section,aside,table{background:white;border:1px solid #d6e2d9;border-radius:14px;margin:18px 0}section,aside{padding:20px}
 table{border-spacing:0;width:100%;table-layout:fixed;font-size:clamp(.84rem,2vw,1rem)}th,td{text-align:left;padding:10px 7px}th{color:#805712}td{border-top:1px solid #d6e2d9}
 dt{font-weight:700}dd{margin:0 0 10px}.shop-destination,aside a{display:inline-block;padding:10px 8px}small{color:#53675b}
-</style></head><body><header><nav><a href="/">全国ランキング</a>　/　<a href="/${g.city}/">${g.label}の店舗一覧</a></nav></header>
+</style></head><body><header><nav><a href="/">全国ランキング</a>　/　<a href="/${g.city}/">${g.city==="guide"?"ガイド一覧":g.label+"の店舗一覧"}</a></nav></header>
 <main><h1>${g.title}</h1><p>${g.intro}</p><table aria-label="${g.short}"><thead><tr>${g.head.map(x=>'<th scope="col">'+x+'</th>').join('')}</tr></thead><tbody>${g.rows.map(r=>'<tr>'+r.map(x=>'<td>'+x+'</td>').join('')+'</tr>').join('')}</tbody></table>
-<small>比較・試算は2026年12月${g.city==="nagoya"?"31":"30"}日時点。最新の料金、受付時間、休業日は店舗へご確認ください。</small>
+<small>比較・試算は${g.date || (g.city==="nagoya"?"2026年12月31日":"2026年12月30日")}時点。最新の料金、受付時間、休業日は店舗へご確認ください。</small>
 ${g.notes.map(([h,t])=>'<section><h2>'+h+'</h2><p>'+t+'</p></section>').join('')}${cards}
-<aside><h2>あわせて確認</h2>${guides.filter(x=>x.city===g.city&&x!==g).map(link).join('')}<a href="/guide/price-check/">料金表の読み方</a><a href="/${g.city}/">${g.label}のランキングに戻る</a></aside></main></body></html>`);
+<aside><h2>あわせて確認</h2>${guides.filter(x=>x!==g && (x.city===g.city || (["guide","saitama"].includes(g.city) && ["guide","saitama"].includes(x.city)))).map(link).join('')}<a href="/guide/price-check/">料金表の読み方</a><a href="/${g.city}/">${g.city==="guide"?"ガイド一覧に戻る":g.label+"のランキングに戻る"}</a></aside></main></body></html>`);
   }
-  for(const city of ['sendai','yokohama','hiroshima','nagoya']){
+  for(const city of ['sendai','yokohama','hiroshima','nagoya','saitama','guide']){
     const f=join(root,city,'index.html'),html=readFileSync(f,'utf8'),marker='<main class="wrap">';
     if(!html.includes(marker))throw Error(city);
-    const panel=city==='hiroshima'?`<aside class="toc"><h2>紙屋町・本通で60分と90分を比べるとき</h2>
+    const panel=city==="guide"?'<aside style="padding:12px 0">'+guides.filter(g=>g.city===city).map(link).join("")+'</aside>':city==='hiroshima'?`<aside class="toc"><h2>紙屋町・本通で60分と90分を比べるとき</h2>
     <p>紙屋町シャレオの<a href="https://chai.jp/course-price/hiroshima/">Chai公式料金表</a>ではタイ式ボディ60分が6,600円、90分が9,900円。30分延ばす場合の差額は3,300円です。20時閉店のため、90分なら18時30分開始でも施術だけで閉店時刻になります。</p>
     <p>本通のラストリゾートの掲載料金は初回限定、段原のヴィラは複数施術の組み合わせです。通常料金だけで比べるときは対象から外しましょう。宮内串戸のNeruは広島市外の廿日市市にあります。</p></aside>`:
       '<aside class="toc"><strong>目的から探す</strong>'+guides.filter(g=>g.city===city).map(g=>'<p>'+link(g)+'</p>').join('')+'</aside>';
